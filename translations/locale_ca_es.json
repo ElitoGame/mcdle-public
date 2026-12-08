@@ -1363,7 +1363,11 @@
 		"sulfur": "Sofre",
 		"sulfur_spike": "Pics de sofre",
 		"shelf_mushroom": "Bolet de prestatge",
-		"straw_bed": "Llit de palla"
+		"straw_bed": "Llit de palla",
+		"snow_bricks": "Maons de neu",
+		"icicle": "Caramell",
+		"ice_crystal": "Cristall de gel",
+		"chiseled_soulshale": "Lutita d'ànimes cisellada"
 	},
 	"items": {
 		"boat": "Barca d'acàcia",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Galleda amb cub de sofre",
 		"cushion": "Coixí",
 		"explorer_map": "Mapa d'exploració",
-		"straw_bed": "Llit de palla"
+		"straw_bed": "Llit de palla",
+		"ice_ball": "Bola de gel"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Nautilus",
 		"parched": "Assedegat",
 		"zombie_nautilus": "Zombie Nautilus",
-		"sulfur_cube": "Cub de Sofre"
+		"sulfur_cube": "Cub de Sofre",
+		"frostbite": "Zombi gebre",
+		"ice_ball": "Bola de gel"
 	}
 }

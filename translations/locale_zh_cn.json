@@ -1365,7 +1365,11 @@
 		"sulfur": "硫黄",
 		"sulfur_spike": "硫黄尖锥",
 		"shelf_mushroom": "层孔菇",
-		"straw_bed": "麦秆床"
+		"straw_bed": "麦秆床",
+		"snow_bricks": "雪砖",
+		"icicle": "冰锥",
+		"ice_crystal": "冰晶",
+		"chiseled_soulshale": "雕纹灵魂页岩"
 	},
 	"items": {
 		"boat": "橡木船",
@@ -1569,7 +1573,8 @@
 		"sulfur_cube_bucket": "硫方怪桶",
 		"cushion": "黑色坐垫 TODO",
 		"explorer_map": "沼泽探险家地图 TODO",
-		"straw_bed": "麦秆床"
+		"straw_bed": "麦秆床",
+		"ice_ball": "冰球"
 	},
 	"mobs": {
 		"allay": "悦灵",
@@ -1660,6 +1665,8 @@
 		"nautilus": "鹦鹉螺",
 		"parched": "焦骸",
 		"zombie_nautilus": "僵尸鹦鹉螺",
-		"sulfur_cube": "硫方怪"
+		"sulfur_cube": "硫方怪",
+		"frostbite": "冻尸",
+		"ice_ball": "冰球"
 	}
 }

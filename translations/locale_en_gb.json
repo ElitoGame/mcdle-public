@@ -1363,7 +1363,11 @@
 		"sulfur": "Sulphur",
 		"sulfur_spike": "Sulphur Spike",
 		"shelf_mushroom": "Shelf Mushroom",
-		"straw_bed": "Straw Bed"
+		"straw_bed": "Straw Bed",
+		"snow_bricks": "Snow Bricks",
+		"icicle": "Icicle",
+		"ice_crystal": "Ice Crystal",
+		"chiseled_soulshale": "Chiselled Soulshale"
 	},
 	"items": {
 		"boat": "Boat",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Bucket of Sulphur Cube",
 		"cushion": "Cushion",
 		"explorer_map": "Explorer Map",
-		"straw_bed": "Straw Bed"
+		"straw_bed": "Straw Bed",
+		"ice_ball": "Ice Ball"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Nautilus",
 		"parched": "Parched",
 		"zombie_nautilus": "Zombie Nautilus",
-		"sulfur_cube": "Sulphur Cube"
+		"sulfur_cube": "Sulphur Cube",
+		"frostbite": "Frostbite",
+		"ice_ball": "Ice Ball"
 	}
 }

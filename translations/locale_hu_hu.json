@@ -1363,7 +1363,11 @@
 		"sulfur": "Kén",
 		"sulfur_spike": "Kéntüske",
 		"shelf_mushroom": "Taplógomba",
-		"straw_bed": "Szalmaágy"
+		"straw_bed": "Szalmaágy",
+		"snow_bricks": "Hótégla",
+		"icicle": "Jégcsap",
+		"ice_crystal": "Jégkristály",
+		"chiseled_soulshale": "Csiszolt lélekpala"
 	},
 	"items": {
 		"boat": "Akáciafa csónak",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Kénkocka vödörben",
 		"cushion": "Fekete párna TODO",
 		"explorer_map": "Mocsári kunyhó térképe TODO",
-		"straw_bed": "Szalmaágy"
+		"straw_bed": "Szalmaágy",
+		"ice_ball": "Jéggolyó"
 	},
 	"mobs": {
 		"allay": "Nyugtancs",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Nautilusz",
 		"parched": "Perzselt",
 		"zombie_nautilus": "Zautilusz",
-		"sulfur_cube": "Kénkocka"
+		"sulfur_cube": "Kénkocka",
+		"frostbite": "Dermedt",
+		"ice_ball": "Jéggolyó"
 	}
 }

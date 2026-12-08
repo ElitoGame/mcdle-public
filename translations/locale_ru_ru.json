@@ -1363,7 +1363,11 @@
 		"sulfur": "Сера",
 		"sulfur_spike": "Серный шип",
 		"shelf_mushroom": "Трутовик",
-		"straw_bed": "Соломенная кровать"
+		"straw_bed": "Соломенная кровать",
+		"snow_bricks": "Снежные кирпичи",
+		"icicle": "Сосулька",
+		"ice_crystal": "Ледяной кристалл",
+		"chiseled_soulshale": "Резной сланец душ"
 	},
 	"items": {
 		"boat": "Лодка",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Серный куб в ведре",
 		"cushion": "Чёрная подушка TODO",
 		"explorer_map": "Карта исследователя болот TODO",
-		"straw_bed": "Соломенная кровать"
+		"straw_bed": "Соломенная кровать",
+		"ice_ball": "Ледышка"
 	},
 	"mobs": {
 		"allay": "Тихоня",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Наутилус",
 		"parched": "Пустынник",
 		"zombie_nautilus": "Наутилус-зомби",
-		"sulfur_cube": "Серный куб"
+		"sulfur_cube": "Серный куб",
+		"frostbite": "Мерзляк",
+		"ice_ball": "Ледышка"
 	}
 }

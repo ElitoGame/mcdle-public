@@ -1361,7 +1361,11 @@
 		"sulfur": "Azufre",
 		"sulfur_spike": "Azufre puntiagudo",
 		"shelf_mushroom": "Políporo",
-		"straw_bed": "Cama de paja"
+		"straw_bed": "Cama de paja",
+		"snow_bricks": "Ladrillos de nieve",
+		"icicle": "Carámbano",
+		"ice_crystal": "Cristal de hielo",
+		"chiseled_soulshale": "Roca de almas cincelada"
 	},
 	"items": {
 		"boat": "Barca",
@@ -1565,7 +1569,8 @@
 		"sulfur_cube_bucket": "Cubo con cubo de azufre",
 		"cushion": "Cojín",
 		"explorer_map": "Mapa de cabaña de pantano TODO",
-		"straw_bed": "Cama de paja"
+		"straw_bed": "Cama de paja",
+		"ice_ball": "Bola de hielo"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1656,6 +1661,8 @@
 		"nautilus": "Nautilo",
 		"parched": "Momificado",
 		"zombie_nautilus": "Nautilo zombi",
-		"sulfur_cube": "Cubo de azufre"
+		"sulfur_cube": "Cubo de azufre",
+		"frostbite": "Escarchado",
+		"ice_ball": "Bola de hielo"
 	}
 }

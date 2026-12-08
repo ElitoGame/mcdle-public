@@ -1363,7 +1363,11 @@
 		"sulfur": "Soufre",
 		"sulfur_spike": "Pointe de soufre",
 		"shelf_mushroom": "Polypore",
-		"straw_bed": "Lit de paille"
+		"straw_bed": "Lit de paille",
+		"snow_bricks": "Briques de neige",
+		"icicle": "Pointe de glace",
+		"ice_crystal": "Cristal de glace",
+		"chiseled_soulshale": "Schiste des âmes sculpté"
 	},
 	"items": {
 		"boat": "Bateau",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Cube de soufre dans un seau",
 		"cushion": "Coussin",
 		"explorer_map": "Carte d'exploration",
-		"straw_bed": "Lit de paille"
+		"straw_bed": "Lit de paille",
+		"ice_ball": "Boule de glace"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Nautile",
 		"parched": "Desséché",
 		"zombie_nautilus": "Nautile-zombie",
-		"sulfur_cube": "Cube de soufre"
+		"sulfur_cube": "Cube de soufre",
+		"frostbite": "Givré",
+		"ice_ball": "Boule de glace"
 	}
 }

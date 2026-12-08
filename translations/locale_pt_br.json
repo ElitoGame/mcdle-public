@@ -1363,7 +1363,11 @@
 		"sulfur": "Enxofre",
 		"sulfur_spike": "Espeleotema de Enxofre",
 		"shelf_mushroom": "Políporo",
-		"straw_bed": "Cama de Palha"
+		"straw_bed": "Cama de Palha",
+		"snow_bricks": "Tijolos de Neve",
+		"icicle": "Pingente de Gelo",
+		"ice_crystal": "Cristal de Gelo",
+		"chiseled_soulshale": "Folhelho das Almas Cinzelado"
 	},
 	"items": {
 		"boat": "Bote",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Balde com Cubo de Enxofre",
 		"cushion": "Almofada Preta TODO",
 		"explorer_map": "Mapa de Exploração do Pântano TODO",
-		"straw_bed": "Cama de Palha"
+		"straw_bed": "Cama de Palha",
+		"ice_ball": "Bola de Gelo"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Náutilo",
 		"parched": "Ressecado",
 		"zombie_nautilus": "Náutilo-Zumbi",
-		"sulfur_cube": "Cubo de Enxofre"
+		"sulfur_cube": "Cubo de Enxofre",
+		"frostbite": "Gélido",
+		"ice_ball": "Bola de Gelo"
 	}
 }

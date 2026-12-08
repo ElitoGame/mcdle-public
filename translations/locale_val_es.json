@@ -1363,7 +1363,11 @@
 		"sulfur": "Sofre",
 		"sulfur_spike": "Pic de sofre",
 		"shelf_mushroom": "Fong de prestatgeria",
-		"straw_bed": "Llit de palla"
+		"straw_bed": "Llit de palla",
+		"snow_bricks": "Rajoles de neu",
+		"icicle": "Canelló",
+		"ice_crystal": "Cristall de gel",
+		"chiseled_soulshale": "Esquist d'ànimes cisellat"
 	},
 	"items": {
 		"boat": "Barca",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Poal amb cub de sofre",
 		"cushion": "Coixí",
 		"explorer_map": "Mapa d'exploració de pantà TODO",
-		"straw_bed": "Llit de palla"
+		"straw_bed": "Llit de palla",
+		"ice_ball": "Bola de gel"
 	},
 	"mobs": {
 		"allay": "Allay",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Nautilus",
 		"parched": "Esquelet de les arenes",
 		"zombie_nautilus": "Nautilus zombi",
-		"sulfur_cube": "Cub de sofre"
+		"sulfur_cube": "Cub de sofre",
+		"frostbite": "Zombi de les neus",
+		"ice_ball": "Bola de gel"
 	}
 }

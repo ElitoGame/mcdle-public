@@ -1363,7 +1363,11 @@
 		"sulfur": "Siarka",
 		"sulfur_spike": "Siarkowy kolec",
 		"shelf_mushroom": "Huba",
-		"straw_bed": "Słomiane łóżko"
+		"straw_bed": "Słomiane łóżko",
+		"snow_bricks": "Śnieżne cegły",
+		"icicle": "Sopel",
+		"ice_crystal": "Lodowy kryształ",
+		"chiseled_soulshale": "Rzeźbiony duszołupek"
 	},
 	"items": {
 		"boat": "Łódka",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Wiadro z kostką siarki",
 		"cushion": "Czarna poduszka TODO",
 		"explorer_map": "Mapa eksploracyjna do bagien TODO",
-		"straw_bed": "Słomiane łóżko"
+		"straw_bed": "Słomiane łóżko",
+		"ice_ball": "Kula lodu"
 	},
 	"mobs": {
 		"allay": "Otuszek",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Łodzik",
 		"parched": "Oschlak",
 		"zombie_nautilus": "Łodzik-zombie",
-		"sulfur_cube": "Kostka siarki"
+		"sulfur_cube": "Kostka siarki",
+		"frostbite": "Zmarzlak",
+		"ice_ball": "Kula lodu"
 	}
 }

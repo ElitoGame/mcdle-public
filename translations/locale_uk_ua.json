@@ -1363,7 +1363,11 @@
 		"sulfur": "Сірка",
 		"sulfur_spike": "Сірчаний шип",
 		"shelf_mushroom": "Трутовик",
-		"straw_bed": "Солом'яне ліжко"
+		"straw_bed": "Солом'яне ліжко",
+		"snow_bricks": "Снігова цегла",
+		"icicle": "Бурулька",
+		"ice_crystal": "Льодяний кристал",
+		"chiseled_soulshale": "Різьблений душосланець"
 	},
 	"items": {
 		"boat": "Акацієвий човен",
@@ -1567,7 +1571,8 @@
 		"sulfur_cube_bucket": "Відро із сіркокубом",
 		"cushion": "Чорна подушка TODO",
 		"explorer_map": "Мапа дослідника болота TODO",
-		"straw_bed": "Солом'яне ліжко"
+		"straw_bed": "Солом'яне ліжко",
+		"ice_ball": "Льодяна куля"
 	},
 	"mobs": {
 		"allay": "Збирик",
@@ -1658,6 +1663,8 @@
 		"nautilus": "Навтилус",
 		"parched": "Засушень",
 		"zombie_nautilus": "Зомбонавтилус",
-		"sulfur_cube": "Сіркокуб"
+		"sulfur_cube": "Сіркокуб",
+		"frostbite": "Заморозень",
+		"ice_ball": "Льодяна куля"
 	}
 }
