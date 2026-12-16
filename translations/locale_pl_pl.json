@@ -349,717 +349,717 @@
         "description": "Zgadniesz dzisiejszy blok?"
       },
       "quick_help": {
-        "look_for": "Are you still looking for a better explanation? Look for the",
-        "tooltip": "How to play",
-        "click_here": "icon below the game title or click here!"
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj",
+        "tooltip": "Jak grać",
+        "click_here": "pod logiem MCdle lub kliknij tutaj!”"
       },
       "help": {
-        "title": "How to play",
+        "title": "Jak grać?",
         "intro": {
-          "goal": "The goal of this game is to guess a Minecraft block. Every day a new block is chosen, and by continuing to guess the block of the day, you can build up a win-streak!",
-          "enter_guesses": "Begin by typing the name of any block in the search field. Based on your search, up to 10 results will pop up. Click on any of these blocks, or navigate to them with your arrow keys and press Enter to lock your guess in.",
-          "field_explanation": "The properties of your chosen block will be compared to today's block and will be marked green if matching, yellow for partial matches, and red if incorrect. Behind incorrect number/version fields, you will also find an arrow indicating whether you should guess higher or lower."
+          "goal": "Celem tej gry jest zgadnięcie bloku z Minecrafta. Każdego dnia nowy blok jest wybrany, a odgadując blok dzień po dniu możesz odblokować passę!",
+          "enter_guesses": "Zacznij poprzez wpisanie nazwy dowlonego bloku w polu wyszukiwania. Podczas wpisywania pojawi się do 10 wyników. Kliknij któryś z tych bloków albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego bloku zostaną porównane z dzisiejszym blokiem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
         },
         "example": {
-          "title": "Example",
-          "intro": "Let's look at an example game. First we'll try an arbitrary block.",
-          "table_interpretation_1": "We've learned that the block, like most others, is stackable until 64, and it is not flammable. It was not added in the versions pre-alpha and can't be mined with a Pickaxe. So let's try a different, newer, block.",
-          "table_interpretation_2": "We've discovered the block's version! Time to look for a block added in Beta 1.8. Additionally, we got a partial match on the tool, so it can be broken by an Axe and some other tool. Also, the block is neither transparent (\"Yes\") nor non-transparent (\"No\"), so it must be partially transparent. Let's look for a block that matches all of these properties.",
-          "table_interpretation_3": "There we go! We've discovered that the block was a block of melon, what a delight!"
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym blokiem.",
+          "table_interpretation_1": "Dowiedzieliśmy się, że ten blok, tak jak większość innych, układa się w stosy do 64 sztuk i nie jest łatwopalny. Nie został dodany w wersji pre-alpha i nie da się go wykopać kilofem. Spróbujmy więc innego, nowszego bloku.",
+          "table_interpretation_2": "Znamy już wersję bloku! Czas poszukać bloku dodanego w Becie 1.8. Dodatkowo mamy częściowe trafienie w narzędziu, więc blok można zniszczyć siekierą i jeszcze jakimś innym narzędziem. Poza tym blok nie jest ani przezroczysty („Tak”), ani nieprzezroczysty („Nie”), więc musi być częściowo przezroczysty. Poszukajmy bloku, który spełnia wszystkie te warunki.",
+          "table_interpretation_3": "Udało się! Okazało się, że to blok arbuza, co za przysmak!"
         },
         "partial_matches": {
-          "title": "Partial Match explanation",
-          "intro": "Let's look at partial matches in detail, 'cause these are probably the most confusing of the tile colors.",
-          "explanation": "A partial match can only appear in fields that consist of a list (e.g. Tools). If you guessed a block that can be broken with at least one tool that matches the actual block, you will get a partial match. Here's an example for leaves:"
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. Narzędzia). Jeśli wybrany przez Ciebie blok można zniszczyć co najmniej jednym narzędziem, które pasuje do szukanego bloku, otrzymasz częściowe trafienie. Oto przykład dla liści:"
         },
         "tips": {
-          "title": "Tips",
-          "not_all_blocks": "MCdle does not contain every type of block. All the colored variants of concrete, terracotta, wool, etc. are merged into one representative block like \"Concrete\" or \"Wool\". This also applies to the different wood types, walls, stairs, etc.",
-          "utilize_the_search": "Make good use of the search bar! Looking through the suggestions will help you narrow down your search.",
-          "use_the_wiki": "Feel free to use the Minecraft wiki. As soon as you've determined the version of the block, you can use the wiki to find the blocks that were added in that version, which will help you narrow down your search drastically."
+          "title": "Wskazówki",
+          "not_all_blocks": "MCdle nie zawiera każdego rodzaju bloku. Wszystkie kolorowe warianty betonu, terakoty, wełny itp. zostały połączone w jeden reprezentatywny blok, np. „Beton” lub „Wełna”. Dotyczy to też różnych rodzajów drewna, murków, schodków itd.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję bloku, możesz na wiki sprawdzić, jakie bloki zostały dodane w tej wersji, co znacznie zawęzi poszukiwania."
         }
       }
     },
     "item": {
-      "title": "Gamemode: Guess today's Item!",
+      "title": "Tryb gry: Zgadnij dzisiejszy przedmiot!",
       "sub_title_menus": {
         "stats": {
-          "title": "Stats",
-          "tooltip": "Stats"
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
         },
         "streak": {
-          "title": "Transfer progress",
-          "tooltip": "Win-Streak"
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
         },
         "help": {
-          "tooltip": "How to play"
+          "tooltip": "Jak grać"
         },
         "bestiary": {
-          "tooltip": "Bestiary"
+          "tooltip": "Bestiariusz"
         }
       },
       "table": {
         "header": {
-          "title": "Item",
-          "initial_release": "Release",
-          "stack_size": "Stack size",
-          "rarity": "Rarity",
-          "inventory_categories": "Creative Inv. Category",
-          "renewable": "Renewable",
-          "usage": "Usage count",
-          "source": "Source count",
-          "recipe": "Recipe",
-          "loot": "Loot"
+          "title": "Przedmiot",
+          "initial_release": "Wydanie",
+          "stack_size": "Rozmiar stosu",
+          "rarity": "Rzadkość",
+          "inventory_categories": "Kategoria w ekwipunku kreatywnym",
+          "renewable": "Odnawialny",
+          "usage": "Liczba zastosowań",
+          "source": "Liczba źródeł",
+          "recipe": "Receptura",
+          "loot": "Łup"
         },
         "data": {
           "rarity": {
-            "common": "Common",
-            "uncommon": "Uncommon",
-            "rare": "Rare",
-            "epic": "Epic",
-            "mixed": "Mixed"
+            "common": "Pospolity",
+            "uncommon": "Niepospolity",
+            "rare": "Rzadki",
+            "epic": "Epicki",
+            "mixed": "Mieszany"
           },
           "inventory_category": {
-            "tools_and_utilities": "Tools & Utilities",
-            "redstone_blocks": "Redstone Blocks",
-            "functional_blocks": "Functional Blocks",
-            "natural_blocks": "Natural Blocks",
-            "ingredients": "Ingredients",
-            "combat": "Combat",
-            "food_and_drinks": "Food & Drinks",
-            "none": "None",
-            "spawn_eggs": "Spawn Eggs",
-            "operator_utilities": "Operator Utilities"
+            "tools_and_utilities": "Narzędzia i przedmioty użytkowe",
+            "redstone_blocks": "Bloki czerwonego kamienia",
+            "functional_blocks": "Bloki funkcjonalne",
+            "natural_blocks": "Bloki naturalne",
+            "ingredients": "Składniki",
+            "combat": "Walka",
+            "food_and_drinks": "Jedzenie i napoje",
+            "none": "Brak",
+            "spawn_eggs": "Jajka przywołujące",
+            "operator_utilities": "Narzędzia operatora"
           },
           "recipe": {
-            "crafting_table": "Crafting Table",
-            "furnace": "Furnace",
-            "brewing_stand": "Brewing Stand",
-            "none": "None"
+            "crafting_table": "Stół rzemieślniczy",
+            "furnace": "Piec",
+            "brewing_stand": "Statyw alchemiczny",
+            "none": "Brak"
           },
           "loot": {
-            "container": "Container",
+            "container": "Pojemnik",
             "mob": "Mob",
-            "fishing": "Fishing",
-            "trading": "Trades",
-            "none": "None"
+            "fishing": "Wędkowanie",
+            "trading": "Handel",
+            "none": "Brak"
           }
         }
       },
       "loose": {
-        "title": "You've failed to discover today's item",
-        "subtitle": "Better luck tomorrow! (or disable the guess limit in the settings)"
+        "title": "Nie udało Ci się odkryć dzisiejszego przedmiotu",
+        "subtitle": "Może jutro się uda! (albo wyłącz limit prób w ustawieniach)"
       },
       "win": {
-        "title": "Item discovered!",
-        "subtitle": "Today's item was {{name}}!"
+        "title": "Przedmiot odkryty!",
+        "subtitle": "Dzisiejszy przedmiot to {{name}}!"
       },
       "intro": {
-        "description": "Guess today's Minecraft item!",
-        "start_help": "Type below to start!"
+        "description": "Zgadnij dzisiejszy przedmiot z Minecrafta!",
+        "start_help": "Wpisz poniżej, aby zacząć!"
       },
       "limited_attempts": {
         "warning": {
-          "zero": "{{remaining}} guesses remaining!",
-          "one": "{{remaining}} guess remaining!",
-          "two-four": "{{remaining}} guesses remaining!",
-          "many": "{{remaining}} guesses remaining!"
+          "zero": "Pozostało {{remaining}} prób!",
+          "one": "Pozostała {{remaining}} próba!",
+          "two-four": "Pozostały {{remaining}} próby!",
+          "many": "Pozostało {{remaining}} prób!"
         }
       },
       "search": {
         "placeholder": {
-          "initial": "Search for an item",
-          "new_tomorrow": "New item tomorrow!",
-          "no_more_guesses": "Ran out of guesses!"
+          "initial": "Wyszukaj przedmiot",
+          "new_tomorrow": "Nowy przedmiot jutro!",
+          "no_more_guesses": "Skończyły się próby!"
         },
         "submit": {
-          "aria_label": "Try this item"
+          "aria_label": "Wypróbuj ten przedmiot"
         },
         "ambiguous_result": {
-          "description": "Ambiguous item discovered! Further incorrect ambiguous items will be crossed out in red.",
-          "image_alt": "Treasure hunter - close call"
+          "description": "Znaleziono niejednoznaczny przedmiot! Kolejne błędne niejednoznaczne przedmioty zostaną przekreślone na czerwono.",
+          "image_alt": "Łowca skarbów – niewiele brakowało"
         }
       },
       "midnight_timer": {
-        "next_thing": "Reload the page to get the next one!",
-        "next_in": "Next item in {{time}}"
+        "next_thing": "Odśwież stronę, aby zobaczyć następny!",
+        "next_in": "Następny przedmiot za {{time}}"
       },
       "yesterday_info": {
-        "description": "Yesterday's item was {{name}}!"
+        "description": "Wczorajszy przedmiot to {{name}}!"
       },
       "next_game": {
-        "name": "Items",
-        "description": "Ready to guess today's item too?"
+        "name": "Przedmioty",
+        "description": "Gotowy zgadnąć też dzisiejszy przedmiot?"
       },
       "quick_help": {
-        "look_for": "Are you still looking for a better explanation? Look for the",
-        "tooltip": "How to play",
-        "click_here": "icon below the game title or click here!"
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj ikony",
+        "tooltip": "Jak grać",
+        "click_here": "pod tytułem gry albo kliknij tutaj!"
       },
       "help": {
-        "title": "How to play",
+        "title": "Jak grać",
         "intro": {
-          "goal": "The goal of this game is to guess a Minecraft item. Every day a new item is chosen, and by continuing to guess the item of the day, you can build up a win-streak.",
-          "enter_guesses": "Begin by typing the name of any item in the search field. Based on your search, up to 10 results will pop up. Click on any of these items, or navigate to them with your arrow keys and press Enter to lock your guess in.",
-          "field_explanation": "The properties of your chosen item will be compared to today's item and will be marked green if matching, yellow for partial matches, and red if incorrect. Behind incorrect number/version fields, you will also find an arrow indicating whether you should guess higher or lower."
+          "goal": "Celem gry jest odgadnięcie przedmiotu z Minecrafta. Każdego dnia wybierany jest nowy przedmiot, a odgadując przedmiot dnia dzień po dniu, możesz zbudować serię zwycięstw.",
+          "enter_guesses": "Zacznij od wpisania nazwy dowolnego przedmiotu w pole wyszukiwania. Na podstawie wpisanego tekstu pojawi się do 10 wyników. Kliknij któryś z tych przedmiotów albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego przedmiotu zostaną porównane z dzisiejszym przedmiotem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
         },
         "example": {
-          "title": "Example",
-          "intro": "Let's look at an example game. First we'll try an arbitrary item.",
-          "table_interpretation_1": "We've learned that the item, like most others, is stackable until 64. It's newer than Beta 1.2, has Common rarity, is renewable, it is not craftable, and can't be looted from containers or be obtained from trading. It's inventory category tells us that we are not looking for a Item in the \"Ingredient\" category. Let's try a different item.",
-          "table_interpretation_2": "We've discovered the items version! Time to look for an item added in Beta 1.8 that's in the \"Food & Drinks\" creative inventory category. We also know that it cannot be obtained via a crafting or smelting recipe and that it doesn't drop as loot from a mob.",
-          "table_interpretation_3": "There we go! We've discovered that the item was a melon slice, what a joy!"
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym przedmiotem.",
+          "table_interpretation_1": "Dowiedzieliśmy się, że ten przedmiot, tak jak większość innych, układa się w stosy do 64 sztuk. Jest nowszy niż Beta 1.2, ma pospolitą rzadkość, jest odnawialny, nie można go wytworzyć, nie znajdziemy go w pojemnikach ani nie zdobędziemy w handlu. Jego kategoria w ekwipunku mówi nam, że nie szukamy przedmiotu z kategorii „Składniki”. Spróbujmy innego przedmiotu.",
+          "table_interpretation_2": "Znamy już wersję przedmiotu! Czas poszukać przedmiotu dodanego w Becie 1.8, który należy do kategorii „Jedzenie i napoje” w ekwipunku kreatywnym. Wiemy też, że nie można go zdobyć z receptury rzemieślniczej ani z wypalania i że nie wypada jako łup z mobów.",
+          "table_interpretation_3": "Udało się! Okazało się, że to kawałek arbuza, co za radość!"
         },
         "partial_matches": {
-          "title": "Partial Match explanation",
-          "intro": "Let's look at partial matches in detail, 'cause these are probably the most confusing of the tile colors.",
-          "explanation": "A partial match can only appear in fields that consist of a list (e.g. the inventory category). If you guessed an item that is in at least one inventory category that matches the actual item, you will get a partial match. Here's an example for string:"
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. kategoria w ekwipunku). Jeśli wybrany przez Ciebie przedmiot należy do co najmniej jednej kategorii, która pasuje do szukanego przedmiotu, otrzymasz częściowe trafienie. Oto przykład dla nici:"
         },
         "tips": {
-          "title": "Tips",
-          "not_all_items": "MCdle does not contain every type of item. The list is taken from the Minecraft wiki and hence does not contain the item forms of various blocks or too similar items, like all the armor/tool variants.",
-          "utilize_the_search": "Make good use of the search bar! Looking through the suggestions will help you narrow down your search.",
-          "use_the_wiki": "Feel free to use the Minecraft wiki. As soon as you've determined the version of the item, you can use the wiki to find the items that were added in that version, which will help you narrow down your search drastically.",
-          "usage_and_source_explanation": "If you are curious how the Usage count/Source count is calculated, check the item's wiki page and scroll to \"Obtaining\" and \"Usage\". The headers of these sections have been used to count their different usecases. If they were missing, I, the developer, have added them manually."
+          "title": "Wskazówki",
+          "not_all_items": "MCdle nie zawiera każdego rodzaju przedmiotu. Lista pochodzi z wiki Minecrafta, więc nie ma na niej przedmiotowych form różnych bloków ani zbyt podobnych przedmiotów, np. wszystkich wariantów zbroi i narzędzi.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję przedmiotu, możesz na wiki sprawdzić, jakie przedmioty zostały dodane w tej wersji, co znacznie zawęzi poszukiwania.",
+          "usage_and_source_explanation": "Jeśli ciekawi Cię, jak liczona jest liczba zastosowań i źródeł, wejdź na stronę przedmiotu na wiki i przewiń do sekcji „Obtaining” i „Usage”. Ich nagłówki posłużyły do zliczenia różnych sposobów użycia. Jeśli ich brakowało, ja, twórca, dodałem je ręcznie."
         }
       }
     },
     "mob": {
-      "title": "Gamemode: Guess today's Mob!",
+      "title": "Tryb gry: Zgadnij dzisiejszego moba!",
       "sub_title_menus": {
         "stats": {
-          "title": "Stats",
-          "tooltip": "Stats"
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
         },
         "streak": {
-          "title": "Transfer progress",
-          "tooltip": "Win-Streak"
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
         },
         "help": {
-          "tooltip": "How to play"
+          "tooltip": "Jak grać"
         },
         "bestiary": {
-          "tooltip": "Bestiary"
+          "tooltip": "Bestiariusz"
         }
       },
       "table": {
         "header": {
           "title": "Mob",
-          "initial_release": "Release",
-          "health": "Health",
-          "height": "Height",
-          "behavior": "Behavior",
-          "spawn": "Spawn",
-          "classification": "Class<wbr>ification"
+          "initial_release": "Wydanie",
+          "health": "Zdrowie",
+          "height": "Wysokość",
+          "behavior": "Zachowanie",
+          "spawn": "Pojawianie się",
+          "classification": "Klasy<wbr>fikacja"
         },
         "data": {
           "behavior": {
-            "passive": "Passive",
-            "neutral": "Neutral",
-            "hostile": "Hostile",
-            "defensive": "Defensive"
+            "passive": "Pasywny",
+            "neutral": "Neutralny",
+            "hostile": "Wrogi",
+            "defensive": "Obronny"
           },
           "classification": {
-            "none": "None",
-            "animal": "Animal",
-            "aquatic": "Aquatic",
-            "arthropod": "Arthropod",
-            "undead": "Undead",
+            "none": "Brak",
+            "animal": "Zwierzę",
+            "aquatic": "Wodny",
+            "arthropod": "Stawonóg",
+            "undead": "Nieumarły",
             "illager": "Illager",
             "golem": "Golem",
             "boss": "Boss"
           },
           "spawn": {
-            "structure": "Structure",
+            "structure": "Struktura",
             "spawner": "Spawner",
-            "breeding": "Breeding",
-            "biome": "Biome",
-            "light_level": "Light level",
-            "block": "Block",
-            "grass": "Grass",
-            "nether": "The Nether",
-            "projectile": "Projectile",
-            "conversion": "Conversion",
-            "lightning": "Lightning",
-            "the_end": "The End",
-            "summon": "Summon",
-            "raids": "Raids",
-            "command": "Command",
+            "breeding": "Rozmnażanie",
+            "biome": "Biom",
+            "light_level": "Poziom światła",
+            "block": "Blok",
+            "grass": "Trawa",
+            "nether": "Nether",
+            "projectile": "Pocisk",
+            "conversion": "Przemiana",
+            "lightning": "Piorun",
+            "the_end": "Kres",
+            "summon": "Przywołanie",
+            "raids": "Najazdy",
+            "command": "Komenda",
             "overworld": "Overworld",
-            "hatching": "Hatching",
-            "jockey": "Jockey",
-            "duplication": "Duplication",
-            "magic": "Magic",
-            "reinforcements": "Reinforcements",
-            "sieges": "Sieges"
+            "hatching": "Wylęganie",
+            "jockey": "Jeździec",
+            "duplication": "Powielanie",
+            "magic": "Magia",
+            "reinforcements": "Posiłki",
+            "sieges": "Oblężenia"
           }
         }
       },
       "loose": {
-        "title": "You've failed to discover today's mob",
-        "subtitle": "Better luck tomorrow! (or disable the guess limit in the settings)"
+        "title": "Nie udało Ci się odkryć dzisiejszego moba",
+        "subtitle": "Może jutro się uda! (albo wyłącz limit prób w ustawieniach)"
       },
       "win": {
-        "title": "Mob discovered!",
-        "subtitle": "Today's mob was {{name}}!"
+        "title": "Mob odkryty!",
+        "subtitle": "Dzisiejszy mob to {{name}}!"
       },
       "intro": {
-        "description": "Guess today's Minecraft mob!",
-        "start_help": "Type below to start!"
+        "description": "Zgadnij dzisiejszego moba z Minecrafta!",
+        "start_help": "Wpisz poniżej, aby zacząć!"
       },
       "limited_attempts": {
         "warning": {
-          "zero": "{{remaining}} guesses remaining!",
-          "one": "{{remaining}} guess remaining!",
-          "two-four": "{{remaining}} guesses remaining!",
-          "many": "{{remaining}} guesses remaining!"
+          "zero": "Pozostało {{remaining}} prób!",
+          "one": "Pozostała {{remaining}} próba!",
+          "two-four": "Pozostały {{remaining}} próby!",
+          "many": "Pozostało {{remaining}} prób!"
         }
       },
       "search": {
         "placeholder": {
-          "initial": "Search for a mob",
-          "new_tomorrow": "New mob tomorrow!",
-          "no_more_guesses": "Ran out of guesses!"
+          "initial": "Wyszukaj moba",
+          "new_tomorrow": "Nowy mob jutro!",
+          "no_more_guesses": "Skończyły się próby!"
         },
         "submit": {
-          "aria_label": "Try this mob"
+          "aria_label": "Wypróbuj tego moba"
         },
         "ambiguous_result": {
-          "description": "Ambiguous mob discovered! Further incorrect ambiguous mobs will be crossed out in red.",
-          "image_alt": "Treasure hunter - close call"
+          "description": "Znaleziono niejednoznacznego moba! Kolejne błędne niejednoznaczne moby zostaną przekreślone na czerwono.",
+          "image_alt": "Łowca skarbów – niewiele brakowało"
         }
       },
       "midnight_timer": {
-        "next_thing": "Reload the page to get the next one!",
-        "next_in": "Next mob in {{time}}"
+        "next_thing": "Odśwież stronę, aby zobaczyć następnego!",
+        "next_in": "Następny mob za {{time}}"
       },
       "yesterday_info": {
-        "description": "Yesterday's mob was {{name}}!"
+        "description": "Wczorajszy mob to {{name}}!"
       },
       "next_game": {
-        "name": "Mobs",
-        "description": "Wanna give today's mob a shot?"
+        "name": "Moby",
+        "description": "Chcesz spróbować odgadnąć dzisiejszego moba?"
       },
       "quick_help": {
-        "look_for": "Are you still looking for a better explanation? Look for the",
-        "tooltip": "How to play",
-        "click_here": "icon below the game title or click here!"
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj ikony",
+        "tooltip": "Jak grać",
+        "click_here": "pod tytułem gry albo kliknij tutaj!"
       },
       "help": {
-        "title": "How to play",
+        "title": "Jak grać",
         "intro": {
-          "goal": "The goal of this game is to guess a Minecraft mob. Every day a new mob is chosen, and by continuing to guess the mob of the day, you can build up a win-streak.",
-          "enter_guesses": "Begin by typing the name of any mob in the search field. Based on your search, up to 10 results will pop up. Click on any of these mobs, or navigate to them with your arrow keys and press Enter to lock your guess in.",
-          "field_explanation": "The properties of your chosen mob will be compared to today's mob and will be marked green if matching, yellow for partial matches, and red if incorrect. Behind incorrect number/version fields, you will also find an arrow indicating whether you should guess higher or lower."
+          "goal": "Celem gry jest odgadnięcie moba z Minecrafta. Każdego dnia wybierany jest nowy mob, a odgadując moba dnia dzień po dniu, możesz zbudować serię zwycięstw.",
+          "enter_guesses": "Zacznij od wpisania nazwy dowolnego moba w pole wyszukiwania. Na podstawie wpisanego tekstu pojawi się do 10 wyników. Kliknij któregoś z tych mobów albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego moba zostaną porównane z dzisiejszym mobem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
         },
         "example": {
-          "title": "Example",
-          "intro": "Let's look at an example game. First we'll try an arbitrary mob.",
-          "table_interpretation_1": "From this guess, we can see that the mob we're looking for was added after version 1.6.1, doesn't have a lot of health, is less then 1.6 blocks tall, and might be passive, hostile, or a mix of the two. It's not summoned by lightning and it's not undead either.",
-          "table_interpretation_2": "Alright, still newer than 1.13, but we got the health: we're looking for a mob with 10 HP, aka 5 hearts. It's less than 0.6 blocks tall, so we're looking for a small mob. The mob's behavior is still a partial match, so it's very likely passive, but could still be hostile & neutral. Both the spawn and classification fields got a partial match, so the mob's spawn origins would be biome and something else, and the mob would be classified as either animal, aquatic, and maybe something else in addition to one of these two possibilities.",
-          "table_interpretation_3": "Let's go! Look who hopped into this tutorial. We've found a little frog!"
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym mobem.",
+          "table_interpretation_1": "Z tej próby wynika, że szukany mob został dodany po wersji 1.6.1, nie ma dużo zdrowia, mierzy mniej niż 1,6 bloku wysokości i może być pasywny, wrogi albo mieć oba zachowania naraz. Nie jest przywoływany piorunem i nie jest też nieumarłym.",
+          "table_interpretation_2": "Dobrze, wciąż jest nowszy niż 1.13, ale mamy już zdrowie: szukamy moba z 10 punktami zdrowia, czyli 5 serduszkami. Ma mniej niż 0,6 bloku wysokości, więc szukamy małego moba. Jego zachowanie to nadal częściowe trafienie, więc bardzo prawdopodobnie jest pasywny, ale może też być wrogi i neutralny. Pola pojawiania się i klasyfikacji także dały częściowe trafienie, więc mob pojawia się w biomie i w jeszcze jakimś miejscu, a jego klasyfikacja to zwierzę albo wodny, a być może także coś jeszcze obok jednej z tych dwóch możliwości.",
+          "table_interpretation_3": "Jedziemy! Zobacz, kto wskoczył do tego samouczka. Znaleźliśmy małą żabkę!"
         },
         "partial_matches": {
-          "title": "Partial Match explanation",
-          "intro": "Let's look at partial matches in detail, 'cause these are probably the most confusing of the tile colors.",
-          "explanation": "A partial match can only appear in fields that consist of a list (e.g. the spawn, classification, or behavior fields). If you guessed a mob with at least one list element that matches the actual mob, you will get a partial match. Here's an example for horses:"
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. pojawianie się, klasyfikacja lub zachowanie). Jeśli wybrany przez Ciebie mob ma co najmniej jeden element listy zgodny z szukanym mobem, otrzymasz częściowe trafienie. Oto przykład dla koni:"
         },
         "tips": {
-          "title": "Tips",
-          "not_all_blocks": "MCdle does not contain every type of entity. Only living entities, like pigs or zombies, are included. Armor stands, projectiles, or similar non-living entities are not included. The list is taken from the Minecraft wiki, so if it's not on there in the mob list, it's not in this game.",
-          "utilize_the_search": "Make good use of the search bar! Looking through the suggestions will help you narrow down your search.",
-          "use_the_wiki": "Feel free to use the Minecraft wiki. As soon as you've determined the version of the mob, you can use the wiki to find the mobs that were added in that version, which will help you narrow down your search drastically.",
-          "health_measuring": "Keep in mind that health is measured in health points, aka half hearts, so 10 HP is 5 hearts."
+          "title": "Wskazówki",
+          "not_all_blocks": "MCdle nie zawiera każdego rodzaju bytu. Są tylko istoty żywe, takie jak świnie czy zombie. Stojaki na zbroję, pociski i podobne nieożywione byty nie są uwzględnione. Lista pochodzi z wiki Minecrafta, więc jeśli moba nie ma na niej na liście mobów, nie ma go też w tej grze.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję moba, możesz na wiki sprawdzić, jakie moby zostały dodane w tej wersji, co znacznie zawęzi poszukiwania.",
+          "health_measuring": "Pamiętaj, że zdrowie mierzy się w punktach zdrowia, czyli połówkach serduszek, więc 10 punktów zdrowia to 5 serduszek."
         }
       }
     },
     "crafting": {
-      "title": "Gamemode: Crafting Bee",
+      "title": "Tryb gry: Crafting Bee",
       "sub_title_menus": {
         "stats": {
-          "title": "Stats",
-          "tooltip": "Stats"
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
         },
         "streak": {
-          "title": "Transfer progress",
-          "tooltip": "Win-Streak"
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
         },
         "help": {
-          "tooltip": "How to play"
+          "tooltip": "Jak grać"
         },
         "bestiary": {
-          "tooltip": "Bestiary"
+          "tooltip": "Bestiariusz"
         },
         "editor": {
-          "tooltip": "Editor"
+          "tooltip": "Edytor"
         }
       },
       "regular": {
         "notifications": {
-          "already_crafted": "Item already crafted!",
+          "already_crafted": "Przedmiot już wykonany!",
           "other_game_running": {
-            "description": "You have another game saved but are trying to play a new one via a custom link",
-            "prev_game": "Your saved game:",
-            "prev_game_discovered": "{{discoveredCount}}/{{availableRecipes}} discovered already.",
-            "overwrite": "Overwrite",
-            "return": "Return to saved game"
+            "description": "Masz zapisaną inną grę, ale próbujesz zagrać w nową przez własny link",
+            "prev_game": "Twoja zapisana gra:",
+            "prev_game_discovered": "Odkryto już {{discoveredCount}}/{{availableRecipes}}.",
+            "overwrite": "Nadpisz",
+            "return": "Wróć do zapisanej gry"
           }
         },
         "copy_message": {
           "timer": {
             "all": {
-              "long": "I have discovered all {{discoveredCount}} recipes in {{time}} in the following #MCdle #CraftingBee riddle!",
-              "short": "I found all {{discoveredCount}} recipes in {{time}} #MCdle #CraftingBee"
+              "long": "Odkryłem wszystkie {{discoveredCount}} receptury w {{time}} w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem wszystkie {{discoveredCount}} receptury w {{time}} #MCdle #CraftingBee"
             },
             "partial": {
-              "long": "I have managed to discover {{discoveredCount}}/{{availableRecipes}} recipes in {{time}} in the following #MCdle #CraftingBee riddle!",
-              "short": "I found {{discoveredCount}}/{{availableRecipes}} recipes in {{time}} #MCdle #CraftingBee"
+              "long": "Udało mi się odkryć {{discoveredCount}}/{{availableRecipes}} receptur w {{time}} w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem {{discoveredCount}}/{{availableRecipes}} receptur w {{time}} #MCdle #CraftingBee"
             }
           },
           "no_timer": {
             "all": {
-              "long": "I have discovered all {{discoveredCount}} recipes in the following #MCdle #CraftingBee riddle!",
-              "short": "I found all {{discoveredCount}} recipes in this #MCdle #CraftingBee"
+              "long": "Odkryłem wszystkie {{discoveredCount}} receptury w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem wszystkie {{discoveredCount}} receptury w tym #MCdle #CraftingBee"
             },
             "partial": {
-              "long": "I have managed to discover {{discoveredCount}}/{{availableRecipes}} recipes in the following #MCdle #CraftingBee riddle!",
-              "short": "I found {{discoveredCount}}/{{availableRecipes}} recipes in this #MCdle #CraftingBee"
+              "long": "Udało mi się odkryć {{discoveredCount}}/{{availableRecipes}} receptur w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem {{discoveredCount}}/{{availableRecipes}} receptur w tym #MCdle #CraftingBee"
             }
           },
           "copy_button": {
-            "copy": "Copy Riddle",
-            "copied": "Copied!"
+            "copy": "Kopiuj zagadkę",
+            "copied": "Skopiowano!"
           },
           "share_button": {
-            "share": "Share Riddle",
-            "shared": "Shared!"
+            "share": "Udostępnij zagadkę",
+            "shared": "Udostępniono!"
           }
         },
         "game_state_box": {
-          "start_playing": "Begin by clicking/dragging items from below into the crafting grid!",
-          "discover_status": "Discovered {{discoveredCount}}/{{availableRecipes}}",
+          "start_playing": "Zacznij od kliknięcia lub przeciągnięcia przedmiotów z dołu do siatki craftingu!",
+          "discover_status": "Odkryto {{discoveredCount}}/{{availableRecipes}}",
           "timer": "{{remainingTime}}"
         },
         "game_complete_box": {
-          "congrats": "Congratulations!",
-          "discovered": "You have discovered all {{discoveredCount}} recipes with the current items!",
-          "discovered_time": "You have discovered all {{discoveredCount}} recipes in {{time}} with the current items!",
+          "congrats": "Gratulacje!",
+          "discovered": "Odkryłeś wszystkie {{discoveredCount}} receptury z obecnymi przedmiotami!",
+          "discovered_time": "Odkryłeś wszystkie {{discoveredCount}} receptury w {{time}} z obecnymi przedmiotami!",
           "regenerate": {
-            "description": "Click the button below to reset the game and get new items.",
-            "button": "Regenerate",
+            "description": "Kliknij przycisk poniżej, aby zresetować grę i dostać nowe przedmioty.",
+            "button": "Wygeneruj ponownie",
             "popup": {
-              "title": "New random items?",
-              "hints": "Show remaining recipe hints?",
-              "description": "Click below to randomize the items in the hexagons and start a new game!",
-              "confirm": "Confirm"
+              "title": "Nowe losowe przedmioty?",
+              "hints": "Pokazać podpowiedzi o pozostałych recepturach?",
+              "description": "Kliknij poniżej, aby wylosować nowe przedmioty w heksagonach i zacząć nową grę!",
+              "confirm": "Potwierdź"
             }
           },
-          "more_crafting_riddles": "or find custom ones on our ",
-          "discord_link": "Discord",
+          "more_crafting_riddles": "albo znajdź własne zagadki na naszym ",
+          "discord_link": "Discordzie",
           "more_crafting_riddles_2": "!",
           "replay": {
-            "button": "Replay",
+            "button": "Zagraj ponownie",
             "popup": {
-              "title": "Replay the current game?",
-              "description": "Click below to play the game again with the same items!"
+              "title": "Zagrać ponownie w obecną grę?",
+              "description": "Kliknij poniżej, aby zagrać jeszcze raz z tymi samymi przedmiotami!"
             }
           }
         },
         "tools": {
-          "eraser": "Eraser",
+          "eraser": "Gumka",
           "clear": {
-            "button": "Clear",
+            "button": "Wyczyść",
             "popup": {
-              "title": "Clear the Crafting table?",
-              "description": "Click below to remove all items from the crafting table.",
-              "confirm": "Confirm"
+              "title": "Wyczyścić stół rzemieślniczy?",
+              "description": "Kliknij poniżej, aby usunąć wszystkie przedmioty ze stołu rzemieślniczego.",
+              "confirm": "Potwierdź"
             }
           }
         },
         "quick_settings": {
-          "title": "Quick Settings",
-          "hints": "Show remaining recipe hints?",
-          "timer": "Include timer?",
-          "regenerate": "Generate new Riddle",
-          "auto_craft": "Auto craft?",
-          "shadow_hint": "Show Silhouettes hint?",
+          "title": "Szybkie ustawienia",
+          "hints": "Pokazać podpowiedzi o pozostałych recepturach?",
+          "timer": "Dodać licznik czasu?",
+          "regenerate": "Wygeneruj nową zagadkę",
+          "auto_craft": "Automatyczny crafting?",
+          "shadow_hint": "Pokazać podpowiedź z sylwetkami?",
           "hint_popup": {
-            "greeting": "Hi, need a ",
-            "hint": "hint",
+            "greeting": "Cześć, potrzebujesz ",
+            "hint": "podpowiedzi",
             "closing": "?",
-            "pointing_to_hints": "You can also find these hints below!"
+            "pointing_to_hints": "Znajdziesz je też poniżej!"
           }
         },
-        "try_editor": "Check out the editor!"
+        "try_editor": "Wypróbuj edytor!"
       },
       "daily": {
-        "title": "Crafting Bee Daily",
-        "description": "Each day, 7 random items are generated. Can you remember all the items craftable with them?",
+        "title": "Crafting Bee – codzienne",
+        "description": "Każdego dnia losowanych jest 7 przedmiotów. Czy zapamiętasz wszystko, co da się z nich wykonać?",
         "game_complete_box": {
-          "more_tomorrow": "Come back tomorrow for a new daily riddle, or play ",
-          "infinite_link": "infinitely",
+          "more_tomorrow": "Wróć jutro po nową codzienną zagadkę albo zagraj ",
+          "infinite_link": "bez ograniczeń",
           "more_tomorrow_2": "!",
-          "more_crafting_riddles": "You can also find player-created riddles on our ",
-          "discord_link": "Discord",
+          "more_crafting_riddles": "Zagadki stworzone przez graczy znajdziesz też na naszym ",
+          "discord_link": "Discordzie",
           "more_crafting_riddles_2": "!"
         }
       },
       "index": {
         "daily": {
-          "title": "Daily",
-          "description": "7 Items each day, with streaks"
+          "title": "Codzienne",
+          "description": "Codziennie 7 przedmiotów, z seriami zwycięstw"
         },
         "regular": {
-          "title": "Unlimited",
-          "description": "7 items, unlimited replay with custom games, and randomization."
+          "title": "Bez limitu",
+          "description": "7 przedmiotów, nieograniczone powtórki z własnymi grami i losowaniem."
         },
         "editor": {
-          "title": "Editor",
-          "description": "Create your own Crafting Bee riddles!"
+          "title": "Edytor",
+          "description": "Twórz własne zagadki Crafting Bee!"
         }
       },
       "editor": {
-        "title": "Crafting Bee Editor",
-        "description": "Editor for the Crafting Bee gamemode",
+        "title": "Edytor Crafting Bee",
+        "description": "Edytor do trybu Crafting Bee",
         "share_creation": {
-          "before_link": "Share your creation on our",
-          "link": "Discord",
+          "before_link": "Pochwal się swoim dziełem na naszym",
+          "link": "Discordzie",
           "after_link": "!"
         },
         "test_creation": {
-          "before_link": "When you're done,",
-          "link": "test your riddle",
-          "after_link": "or"
+          "before_link": "Gdy skończysz,",
+          "link": "przetestuj swoją zagadkę",
+          "after_link": "albo"
         },
         "copy_creation": {
-          "copy": "Copy riddle link",
-          "copied": "Copied!"
+          "copy": "Kopiuj link do zagadki",
+          "copied": "Skopiowano!"
         },
-        "search_items": "Search for items...",
+        "search_items": "Szukaj przedmiotów...",
         "table": {
           "header": {
-            "item": "Item",
-            "individual_usage": "Individual Item Usage",
-            "recipes_with_item": "Recipes Using Item"
+            "item": "Przedmiot",
+            "individual_usage": "Użycie pojedynczego przedmiotu",
+            "recipes_with_item": "Receptury z tym przedmiotem"
           }
         },
-        "found_recipes": "Found recipes: {{count}}",
-        "delete_item": "Delete",
+        "found_recipes": "Znalezione receptury: {{count}}",
+        "delete_item": "Usuń",
         "import": {
-          "title": "Game Import",
-          "unlimited_button": "Import Unlimited Game",
+          "title": "Import gry",
+          "unlimited_button": "Importuj grę z trybu bez limitu",
           "popup": {
-            "title": "Import Game From the Unlimited Mode?",
-            "description": "Click below to import the current game from Unlimited Mode. Note that this will overwrite your current editor progress.",
-            "confirm": "Confirm"
+            "title": "Zaimportować grę z trybu bez limitu?",
+            "description": "Kliknij poniżej, aby zaimportować obecną grę z trybu bez limitu. Pamiętaj, że nadpisze to Twój obecny postęp w edytorze.",
+            "confirm": "Potwierdź"
           }
         },
-        "return_to_unlimited": "Return to the game!"
+        "return_to_unlimited": "Wróć do gry!"
       },
       "midnight_timer": {
-        "next_thing": "Reload the page to get the next one!",
-        "next_in": "Next ingredients in {{time}}"
+        "next_thing": "Odśwież stronę, aby zobaczyć następne!",
+        "next_in": "Następne składniki za {{time}}"
       },
       "next_game": {
         "name": "Crafting Bee",
-        "description": "Can you remember all craftable items with today's ingredients"
+        "description": "Czy zapamiętasz wszystko, co da się wykonać z dzisiejszych składników?"
       },
       "help": {
-        "title": "How to play",
+        "title": "Jak grać",
         "intro": {
-          "goal": "The goal of this game is to craft as many items as possible with the 7 items provided in the hexagons. This gamemode has a daily mode, as well as an unlimited mode paired with an editor. By completing the daily mode, you can build up a win-streak. By playing unlimited, you get to learn how to play the game, recipes, and play riddles that other players created using the editor!",
-          "entering_items": "To begin playing, select an item in the hexagons and then click a slot in the crafting table grid, where clicking multiple slots will \"paint\" these slots. Repeat this process until you see your desired recipe in the output slot. Then, click the resulting item to craft! Alternatively, you can also drag-and-drop items from the hexagons or from one slot to another. Additionally, you could also be a \"Keyboard Wizard\" and select the hexagons with the number keys, WASD or arrow keys for the crafting table slots, Space to place, and Enter to craft. Keybinds can be configured in the settings located to the left of the MCdle title."
+          "goal": "Celem gry jest wykonanie jak największej liczby przedmiotów z 7 przedmiotów podanych w heksagonach. Ten tryb ma wersję codzienną oraz wersję bez limitu połączoną z edytorem. Ukończenie trybu codziennego pozwala zbudować serię zwycięstw. Grając bez limitu, nauczysz się grać, poznasz receptury i zagrasz w zagadki stworzone przez innych graczy w edytorze!",
+          "entering_items": "Aby zacząć grać, wybierz przedmiot w heksagonach, a następnie kliknij pole w siatce stołu rzemieślniczego. Kliknięcie kilku pól „zamaluje” je tym przedmiotem. Powtarzaj to, aż w polu wyniku zobaczysz wybraną recepturę. Potem kliknij powstały przedmiot, aby go wykonać! Możesz też przeciągać przedmioty z heksagonów albo z jednego pola na drugie. Możesz też zostać „Klawiaturowym Czarodziejem”: wybieraj heksagony klawiszami numerycznymi, poruszaj się po polach stołu rzemieślniczego za pomocą WASD lub strzałek, umieszczaj przedmioty spacją, a wykonuj je klawiszem Enter. Skróty klawiszowe można skonfigurować w ustawieniach, na lewo od tytułu MCdle."
         },
         "example": {
-          "title": "Example",
-          "intro": "Let's look at some examples! From a single diamond, we can craft 5 individual items!",
-          "try_example": "Try this example",
-          "hint_info": "Feeling stuck? You can enable hints in the box below the delete/clear buttons. The hints will appear above the individual hexagons and tell you how many items you have remaining to craft with that ingredient! From there, you can visit the",
-          "mc_wiki": "Minecraft Wiki",
-          "hint_info_2": "to look up recipes.",
-          "test_hints": "Test toggling the hint system"
+          "title": "Przykład",
+          "intro": "Spójrzmy na kilka przykładów! Z jednego diamentu możemy wykonać aż 5 różnych przedmiotów!",
+          "try_example": "Wypróbuj ten przykład",
+          "hint_info": "Utknąłeś? Możesz włączyć podpowiedzi w polu pod przyciskami usuwania i czyszczenia. Podpowiedzi pojawią się nad poszczególnymi heksagonami i powiedzą, ile przedmiotów zostało jeszcze do wykonania z danego składnika! Stamtąd możesz zajrzeć na",
+          "mc_wiki": "wiki Minecrafta",
+          "hint_info_2": ", aby sprawdzić receptury.",
+          "test_hints": "Przetestuj włączanie systemu podpowiedzi"
         },
         "tips": {
-          "title": "Tips",
-          "individual_results_only": "The game only counts individual results, not individual recipes. For example, both bamboo and planks make sticks, but once you crafted sticks with either, that's it!",
-          "where_help": "Use the hint system if you are stuck. The wiki pairs well with it, just search for the item you are missing!",
-          "not_all_recipes": "Crafting Bee does not contain every craftable recipe. Only standard shaped and shapeless recipes inside the crafting table are included. Non standard recipes, like custom fireworks, decorated pots, or similar are not included."
+          "title": "Wskazówki",
+          "individual_results_only": "Gra liczy tylko poszczególne wyniki, a nie poszczególne receptury. Na przykład zarówno bambus, jak i deski dają patyki, ale gdy raz wykonasz patyki z któregokolwiek z nich, to już zaliczone!",
+          "where_help": "Skorzystaj z systemu podpowiedzi, jeśli utkniesz. Dobrze łączy się z wiki, wystarczy wyszukać przedmiot, którego brakuje!",
+          "not_all_recipes": "Crafting Bee nie zawiera wszystkich możliwych receptur. Uwzględniono tylko standardowe receptury z układem i bez układu wykonywane na stole rzemieślniczym. Niestandardowe receptury, takie jak własne fajerwerki, dekorowane dzbany i podobne, nie są uwzględnione."
         }
       }
     },
     "bestiary": {
       "index": {
-        "title": "Bestiary",
+        "title": "Bestiariusz",
         "books": {
           "blocks": {
-            "title": "The Book of Blocks",
-            "cover_alt_text": "Block Book Cover"
+            "title": "Księga bloków",
+            "cover_alt_text": "Okładka księgi bloków"
           },
           "items": {
-            "title": "The Book of Items",
-            "cover_alt_text": "Item Book Cover"
+            "title": "Księga przedmiotów",
+            "cover_alt_text": "Okładka księgi przedmiotów"
           },
           "mobs": {
-            "title": "The Book of Mobs",
-            "cover_alt_text": "Mob Book Cover"
+            "title": "Księga mobów",
+            "cover_alt_text": "Okładka księgi mobów"
           },
           "crafting": {
-            "title": "The Book of Crafting",
-            "cover_alt_text": "Crafting Bee Book Cover"
+            "title": "Księga craftingu",
+            "cover_alt_text": "Okładka księgi Crafting Bee"
           }
         }
       },
       "blocks": {
-        "title": "Block Bestiary",
-        "description": "For all the Blocks you might encounter in MCdle."
+        "title": "Bestiariusz bloków",
+        "description": "Wszystkie bloki, które możesz spotkać w MCdle."
       },
       "items": {
-        "title": "Item Bestiary",
-        "description": "For all the Items you might encounter in MCdle."
+        "title": "Bestiariusz przedmiotów",
+        "description": "Wszystkie przedmioty, które możesz spotkać w MCdle."
       },
       "mobs": {
-        "title": "Mob Bestiary",
-        "description": "For all the Mobs you might encounter in MCdle."
+        "title": "Bestiariusz mobów",
+        "description": "Wszystkie moby, które możesz spotkać w MCdle."
       },
       "crafting": {
-        "title": "Crafting Bee Bestiary",
-        "description": "For all the items you can craft in MCdle's Crafting Bee.",
+        "title": "Bestiariusz Crafting Bee",
+        "description": "Wszystkie przedmioty, które możesz wykonać w Crafting Bee w MCdle.",
         "entry": {
           "discovered": {
-            "label": "Discovered in",
-            "daily": "Daily Challenge",
-            "random": "Random Game",
-            "custom": "Custom Game"
+            "label": "Odkryto w",
+            "daily": "Wyzwaniu codziennym",
+            "random": "Grze losowej",
+            "custom": "Grze własnej"
           },
           "recipes": {
-            "label": "Recipes"
+            "label": "Receptury"
           }
         },
         "filters": {
-          "unavailable": "There are currently no filters available."
+          "unavailable": "Obecnie brak dostępnych filtrów."
         }
       },
       "generic": {
         "overview": {
-          "title": "Overview",
-          "library_back": "Back to library",
-          "explanation": "Click on an entry to view its page, use the search icon in the top right to find one, or apply filters that apply to the entire page (not just the search results).",
+          "title": "Przegląd",
+          "library_back": "Wróć do biblioteki",
+          "explanation": "Kliknij wpis, aby zobaczyć jego stronę, użyj ikony wyszukiwania w prawym górnym rogu, aby znaleźć konkretny, albo zastosuj filtry, które obejmują całą stronę (a nie tylko wyniki wyszukiwania).",
           "sorting": {
-            "alphabet_tooltip": "Sort alphabetically",
-            "alphabet_alt": "A-Z Sort",
-            "release_tooltip": "Sort by release",
-            "release_alt": "Release Sort"
+            "alphabet_tooltip": "Sortuj alfabetycznie",
+            "alphabet_alt": "Sortowanie A–Z",
+            "release_tooltip": "Sortuj według wydania",
+            "release_alt": "Sortowanie według wydania"
           }
         },
         "entry": {
-          "overview_back": "Overview",
-          "not_found": "Norbert didn't find any matching entries in your discovered list =(",
-          "try_different": "Try different filters!",
+          "overview_back": "Przegląd",
+          "not_found": "Norbert nie znalazł pasujących wpisów na Twojej liście odkrytych =(",
+          "try_different": "Spróbuj innych filtrów!",
           "discovered": {
-            "first_discovered": "First discovered:",
-            "in": "in",
-            "and": "and",
-            "more": "more!"
+            "first_discovered": "Pierwszy raz odkryto:",
+            "in": "w",
+            "and": "i",
+            "more": "więcej!"
           }
         },
         "filters": {
-          "applied": "Filters applied",
-          "search_placeholder": "Search",
-          "search_alt": "Search icon",
-          "clear": "Clear Filters",
-          "open": "Filters (Global)",
+          "applied": "Zastosowane filtry",
+          "search_placeholder": "Szukaj",
+          "search_alt": "Ikona wyszukiwania",
+          "clear": "Wyczyść filtry",
+          "open": "Filtry (globalne)",
           "min": "Min",
-          "max": "Max"
+          "max": "Maks"
         }
       }
     }
   },
   "components": {
     "quick_help": {
-      "show_button": "Show quick help",
+      "show_button": "Pokaż krótką pomoc",
       "color_explanation": {
-        "title": "Color explanation",
-        "correct": "Correct Field",
-        "incorrect": "Incorrect Field",
-        "partial": "Partially correct Field"
+        "title": "Znaczenie kolorów",
+        "correct": "Pole poprawne",
+        "incorrect": "Pole niepoprawne",
+        "partial": "Pole częściowo poprawne"
       }
     },
     "stats": {
-      "copy_button": "Copy",
-      "copied_confirmation": "Copied!",
-      "share": "Share",
+      "copy_button": "Kopiuj",
+      "copied_confirmation": "Skopiowano!",
+      "share": "Udostępnij",
       "copy_message": {
-        "header_block": "My #MCdle block statistics 🏆",
-        "header_item": "My #MCdle item statistics 🏆",
-        "header_mob": "My #MCdle mob statistics 🏆",
-        "total_wins": "🎉 Games Won {{number}}",
-        "average_guesses": "🧮 Average Guesses {{number}}",
-        "one_shots": "🎯 One-Shots {{number}}",
-        "current_streak": "🚀 Current Streak {{number}}",
-        "max_streak": "📈 Max Streak {{number}}"
+        "header_block": "Moje statystyki bloków w #MCdle 🏆",
+        "header_item": "Moje statystyki przedmiotów w #MCdle 🏆",
+        "header_mob": "Moje statystyki mobów w #MCdle 🏆",
+        "total_wins": "🎉 Wygrane gry {{number}}",
+        "average_guesses": "🧮 Średnia liczba prób {{number}}",
+        "one_shots": "🎯 Za pierwszym razem {{number}}",
+        "current_streak": "🚀 Obecna seria {{number}}",
+        "max_streak": "📈 Najdłuższa seria {{number}}"
       },
       "stat_labels": {
-        "total_wins": "Games Won",
-        "average_guesses": "Average Guesses",
-        "one_shots": "One-Shots",
-        "current_streak": "Current Streak",
-        "max_streak": "Max Streak"
+        "total_wins": "Wygrane gry",
+        "average_guesses": "Średnia liczba prób",
+        "one_shots": "Za pierwszym razem",
+        "current_streak": "Obecna seria",
+        "max_streak": "Najdłuższa seria"
       },
       "chart_labels": {
-        "guesses": "Guesses"
+        "guesses": "Próby"
       }
     },
     "today_guesses": {
-      "loading": "Loading player guesses...",
+      "loading": "Wczytywanie prób graczy...",
       "already_guessed": {
-        "zero": "players already guessed correctly!",
-        "one": "player already guessed correctly!",
-        "two-four": "players already guessed correctly!",
-        "many": "players already guessed correctly!"
+        "zero": "graczy już odgadło poprawnie!",
+        "one": "gracz już odgadł poprawnie!",
+        "two-four": "gracze już odgadli poprawnie!",
+        "many": "graczy już odgadło poprawnie!"
       }
     },
     "share_win": {
-      "copy_button": "Copy",
-      "copied_confirmation": "Copied!",
-      "share": "Share",
-      "all_games": "All Games",
+      "copy_button": "Kopiuj",
+      "copied_confirmation": "Skopiowano!",
+      "share": "Udostępnij",
+      "all_games": "Wszystkie gry",
       "guess_type": {
-        "block": "block",
-        "item": "item",
+        "block": "blok",
+        "item": "przedmiot",
         "mob": "mob"
       },
       "guess_line": {
-        "one": "I discovered {{date}}'s #MCdle {{type}} in {{number}} try! {{emoji}}",
-        "many": "I discovered {{date}}'s #MCdle {{type}} in {{number}} tries! {{emoji}}"
+        "one": "Odkryłem #MCdle z dnia {{date}} ({{type}}) w {{number}} próbie! {{emoji}}",
+        "many": "Odkryłem #MCdle z dnia {{date}} ({{type}}) w {{number}} próbach! {{emoji}}"
       },
       "short_guess_line": {
-        "intro": "I discovered {{date}}'s #MCdle ",
-        "one": "{{type}} in {{number}} try",
-        "many": "{{type}} in {{number}} tries",
-        "conjunction": " and "
+        "intro": "Odkryłem #MCdle z dnia {{date}}: ",
+        "one": "{{type}} w {{number}} próbie",
+        "many": "{{type}} w {{number}} próbach",
+        "conjunction": " oraz "
       }
     },
     "hints": {
       "in_x_guesses": {
-        "one": "in {{number}} guess!",
-        "many": "in {{number}} guesses!"
+        "one": "w {{number}} próbie!",
+        "many": "w {{number}} próbach!"
       },
       "version": {
-        "description": "Release version hint",
-        "solution": "You're looking for a {{version}} release!"
+        "description": "Podpowiedź: wersja wydania",
+        "solution": "Szukasz wydania z wersji {{version}}!"
       },
       "letter": {
-        "description": "Starting letter hint",
-        "solution": "The solution starts with {{letter}}..."
+        "description": "Podpowiedź: pierwsza litera",
+        "solution": "Rozwiązanie zaczyna się na {{letter}}..."
       },
       "image": {
-        "description": "Zoomed image hint",
-        "solution": "Can you see what's hiding in this 8x zoomed in image?"
+        "description": "Podpowiedź: powiększony obraz",
+        "solution": "Czy widzisz, co kryje się na tym obrazku powiększonym 8 razy?"
       }
     },
     "toasts": {
       "patchnotes": {
-        "live": " are now live! Check them out!"
+        "live": " są już dostępne! Sprawdź je!"
       }
     }
   },
