@@ -142,211 +142,211 @@
             "description": "Wybierz #7"
           },
           "crafting.grid.nav.up": {
-            "name": "Navigate Crafting Grid Up",
-            "description": "Move the selector up in the crafting grid"
+            "name": "Siatka craftingu: w górę",
+            "description": "Przesuń selektor w górę w siatce craftingu"
           },
           "crafting.grid.nav.down": {
-            "name": "Navigate Crafting Grid Down",
-            "description": "Move the selector down in the crafting grid"
+            "name": "Siatka craftingu: w dół",
+            "description": "Przesuń selektor w dół w siatce craftingu"
           },
           "crafting.grid.nav.left": {
-            "name": "Navigate Crafting Grid Left",
-            "description": "Move the selector left in the crafting grid"
+            "name": "Siatka craftingu: w lewo",
+            "description": "Przesuń selektor w lewo w siatce craftingu"
           },
           "crafting.grid.nav.right": {
-            "name": "Navigate Crafting Grid Right",
-            "description": "Move the selector right in the crafting grid"
+            "name": "Siatka craftingu: w prawo",
+            "description": "Przesuń selektor w prawo w siatce craftingu"
           },
           "crafting.grid.placeItem": {
-            "name": "Place Item in Grid",
-            "description": "Place the selected item in the crafting grid"
+            "name": "Umieść przedmiot w siatce",
+            "description": "Umieść wybrany przedmiot w siatce craftingu"
           },
           "crafting.grid.craftItem": {
-            "name": "Craft Item",
-            "description": "Craft the item in the crafting output"
+            "name": "Wykonaj przedmiot",
+            "description": "Wykonaj przedmiot z pola wyniku craftingu"
           },
           "crafting.grid.deleteItem": {
-            "name": "Delete Item in Grid",
-            "description": "Delete the item in the crafting grid"
+            "name": "Usuń przedmiot z siatki",
+            "description": "Usuń przedmiot z siatki craftingu"
           },
           "crafting.grid.clear": {
-            "name": "Clear Crafting Grid",
-            "description": "Clear the crafting grid"
+            "name": "Wyczyść siatkę craftingu",
+            "description": "Wyczyść siatkę craftingu"
           },
           "crafting.grid.clearImmediate": {
-            "name": "Clear Grid Immediately",
-            "description": "Clear the crafting grid immediately without confirmation"
+            "name": "Wyczyść siatkę natychmiast",
+            "description": "Natychmiast wyczyść siatkę craftingu bez potwierdzenia"
           },
           "crafting.randomize": {
-            "name": "Play Random Game",
-            "description": "Get 7 random items to play with"
+            "name": "Zagraj w losową grę",
+            "description": "Wylosuj 7 przedmiotów do gry"
           }
         }
       },
       "settings_button": {
-        "image_alt": "Settings button",
-        "tooltip": "Settings"
+        "image_alt": "Przycisk ustawień",
+        "tooltip": "Ustawienia"
       },
-      "title": "Settings"
+      "title": "Ustawienia"
     },
     "language": {
-      "title": "Language",
-      "tooltip": "Language",
+      "title": "Język",
+      "tooltip": "Język",
       "description": {
-        "pre_link": "This website officially supports English & German, but through the community, other languages have been made available via ",
+        "pre_link": "MCdle oficjalnie wspiera język Angielski i Niemiecki, ale dzięki społeczności inne języki są dostępne za pośrednictwem",
         "link": "Github",
-        "post_link": ". There is no guarantee that the unofficial translations are up to date or correct, so if you find any mistakes, feel free to open a pull request!"
+        "post_link": ". Nie ma gwarancji, że nieoficjalne tłumaczenia są aktualne lub poprawne, więc jeśli znajdziesz jakieś błędy, śmiało otwórz pull request!"
       }
     }
   },
   "pages": {
     "404": {
-      "compass_alt": "Compass gif",
-      "message": "You've encountered a 404 end in this cave...",
-      "return_message": "Have a compass to return home!"
+      "compass_alt": "Kompas Gif",
+      "message": "Błąd 404: Trafiłeś na ślepy zaułek w tej jaskini...",
+      "return_message": "Weź kompas, żeby wrócić do domu!"
     },
     "index": {
-      "header": "Choose a gamemode",
+      "header": "Wybierz tryb gry",
       "links": {
         "blocks": {
-          "image_alt": "Blocks icon",
-          "subtitle": "Guess today's minecraft block",
-          "title": "Blocks"
+          "image_alt": "Ikona bloku",
+          "subtitle": "Zgadnij dzisiejszy block z minecraft",
+          "title": "Bloki"
         },
         "items": {
-          "image_alt": "Items icon",
-          "subtitle": "Guess the minecraft item of today",
-          "title": "Items"
+          "image_alt": "Ikona przedmiotu",
+          "subtitle": "Zgadnij dzisiejszy przedmiot z minecraft",
+          "title": "Przedmioty"
         },
         "mobs": {
-          "image_alt": "Mobs icon",
-          "subtitle": "Discover today's minecraft mob",
-          "title": "Mobs"
+          "image_alt": "Ikona bytu",
+          "subtitle": "Zgadnij dzisiejszego moba z minecraft",
+          "title": "Moby"
         },
         "crafting": {
-          "image_alt": "Crafting Bee icon",
-          "subtitle": "Do you know your recipes?",
+          "image_alt": "Ikona Crafting Bee",
+          "subtitle": "Znasz wszystkie receptury na pamięć?",
           "title": "Crafting Bee"
         },
         "goal": {
-          "title": "MCdle Bestiary",
-          "image_alt": "Goal icon"
+          "title": "Bestiariusz MCdle",
+          "image_alt": "Ikona celu"
         },
         "bestiary": {
-          "title": "Bestiary",
-          "image_alt": "Bestiary icon",
-          "subtitle": "Track your progress and start collecting! You can also filter what you've already uncovered!"
+          "title": "Bestiariusz",
+          "image_alt": "Ikona Bestiariusza",
+          "subtitle": "Śledź swój postęp i rozpocznij kolekcję! Możesz filtrować to, co już odkryłeś!"
         },
         "kineticraft": {
-          "title": "Play infinitely on kineticraft.net",
-          "image_alt": "Kineticraft icon",
-          "subtitle": "Mob, Block, and Item gamemodes can be played without delays, but you have to find them in the world! /mcdle"
+          "title": "Graj w nieskończoność na kineticraft.net",
+          "image_alt": "Ikona Kineticraft",
+          "subtitle": "W tryby Mob, Blok, oraz Przedmiot możesz grać bez przerwy, ale musisz je znaleźć na świecie (/mcdle)!"
         }
       }
     },
     "generic": {
       "game": {
         "complete_support": {
-          "start": "If you enjoy MCdle, consider supporting the project on",
+          "start": "Jeśli podoba ci się MCdle, zastanów się nad wsparciem projektu na",
           "end": "!"
         },
-        "see_in_bestiary": "Check it out in the bestiary!"
+        "see_in_bestiary": "Sprawdź to w bestiariuszu!"
       }
     },
     "block": {
-      "title": "Gamemode: Guess today's Block!",
+      "title": "Tryb gry: Zgadnij dzisiejszy Blok!",
       "sub_title_menus": {
         "stats": {
-          "title": "Stats",
-          "tooltip": "Stats"
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
         },
         "streak": {
-          "title": "Transfer progress",
-          "tooltip": "Win-Streak"
+          "title": "Przenieś postęp",
+          "tooltip": "Passa Zwycięstw"
         },
         "help": {
-          "tooltip": "How to play"
+          "tooltip": "Jak grać"
         },
         "bestiary": {
-          "tooltip": "Bestiary"
+          "tooltip": "Bestiariusz"
         }
       },
       "table": {
         "header": {
           "title": "Block",
-          "initial_release": "Release",
-          "stack_size": "Stack size",
-          "tool": "Tool(s)",
-          "blast_resistance": "Blast resis<wbr>tance",
-          "hardness": "Hardness",
-          "flammable": "Flamm<wbr>able",
-          "transparent": "Trans<wbr>parent",
-          "full_block": "Full block"
+          "initial_release": "Wydanie",
+          "stack_size": "Stackowanie",
+          "tool": "Narzędzie(-a)",
+          "blast_resistance": "Odporność na wy<wbr>buchy",
+          "hardness": "Twardość",
+          "flammable": "Łatwo<wbr>palny",
+          "transparent": "Preź<wbr>roczysty",
+          "full_block": "Pełny blok"
         },
         "data": {
           "tool": {
-            "any_tool": "Any",
-            "axe": "Axe",
-            "pickaxe": "Pickaxe",
-            "hoe": "Hoe",
-            "shears": "Shears",
-            "sword": "Sword",
-            "none": "None",
-            "shovel": "Shovel",
-            "bucket": "Bucket",
-            "brush": "Brush"
+            "any_tool": "Dowolne",
+            "axe": "Siekiera",
+            "pickaxe": "Kilof",
+            "hoe": "Motyka",
+            "shears": "Nożyce",
+            "sword": "Miecz",
+            "none": "Brak",
+            "shovel": "Łopata",
+            "bucket": "Wiadro",
+            "brush": "Pędzel"
           },
           "states": {
-            "yes": "Yes",
-            "no": "No",
-            "partial": "Partial"
+            "yes": "Tak",
+            "no": "Nie",
+            "partial": "Częściowo"
           }
         }
       },
       "loose": {
-        "title": "You've failed to discover today's block",
-        "subtitle": "Better luck tomorrow! (or disable the guess limit in the settings)"
+        "title": "Nie udało Ci się odkryć dzisiejszego bloku",
+        "subtitle": "Powodzenia jutro! (albo wyłącz limit prób w ustawieniach)"
       },
       "win": {
-        "title": "Block discovered!",
-        "subtitle": "Today's block was {{name}}!"
+        "title": "Odkryłeś blok!",
+        "subtitle": "Dzisiejszym blokiem był {{name}}!"
       },
       "intro": {
-        "description": "Guess today's Minecraft block!",
-        "start_help": "Type below to start!"
+        "description": "Zgadnij dziejszy Minecraftowy blok!",
+        "start_help": "Zacznij pisać, aby zacząć!"
       },
       "limited_attempts": {
         "warning": {
-          "zero": "{{remaining}} guesses remaining!",
-          "one": "{{remaining}} guess remaining!",
-          "two-four": "{{remaining}} guesses remaining!",
-          "many": "{{remaining}} guesses remaining!"
+          "zero": "Zostało {{remaining}} prób!",
+          "one": "Została {{remaining}} próba!",
+          "two-four": "Zostały {{remaining}} próby!",
+          "many": "Zostało {{remaining}} prób!"
         }
       },
       "search": {
         "placeholder": {
-          "initial": "Search for a block",
-          "new_tomorrow": "New block tomorrow!",
-          "no_more_guesses": "Ran out of guesses!"
+          "initial": "Szukaj bloku",
+          "new_tomorrow": "Nowy blok jutro!",
+          "no_more_guesses": "Skończyły ci się próby!"
         },
         "submit": {
-          "aria_label": "Try this block"
+          "aria_label": "Spróbuj ten blok!"
         },
         "ambiguous_result": {
-          "description": "Ambiguous block discovered! Further incorrect ambiguous blocks will be crossed out in red.",
-          "image_alt": "Treasure hunter - close call"
+          "description": "Znaleziono identyczny blok! Reszta niepoprawnych identycznych bloków będzie przekreślona na czerwono.",
+          "image_alt": "Łowca skarbów – o włos od porażki"
         }
       },
       "midnight_timer": {
-        "next_thing": "Reload the page to get the next one!",
-        "next_in": "Next block in {{time}}"
+        "next_thing": "Odśwież stronę, aby zobaczyć następny!",
+        "next_in": "Następny blok za {{time}}"
       },
       "yesterday_info": {
-        "description": "Yesterday's block was {{name}}!"
+        "description": "Wczorajszym blokiem był {{name}}!"
       },
       "next_game": {
-        "name": "Blocks",
-        "description": "Up for guessing today's block?"
+        "name": "Blok",
+        "description": "Zgadniesz dzisiejszy blok?"
       },
       "quick_help": {
         "look_for": "Are you still looking for a better explanation? Look for the",
