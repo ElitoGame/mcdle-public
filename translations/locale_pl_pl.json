@@ -1,1670 +1,1858 @@
 {
-	"footer": {
-		"links": {
-			"cookie": {
-				"title": "Polityka plików cookie (ciasteczka)"
-			},
-			"patchnotes": {
-				"title": "Aktualizacje"
-			}
-		},
-		"about": {
-			"title": "Na temat",
-			"button_title": "Na temat",
-			"intro": "Mcdle to podobna do Wordle gra logiczna dla treści związanych z Minecraftem. Każdego dnia wybierany jest nowy blok, przedmiot i mob z Minecrafta, a ty musisz go odgadnąć. Wracaj codziennie, aby budować pasmo zwycięstw! Istnieją funkcje udostępniania społecznościowego, dzięki czemu możesz dzielić się swoimi zwycięstwami i pasmami zwycięstw ze znajomymi!",
-			"help_pointer": "Nie wiesz, jak grać? Każda strona gry ma ikonę ? pod tytułem, która otworzy menu pomocy z przykładami i szczegółowymi opisami bieżącego trybu gry.",
-			"suggestions": {
-				"title": "Sugestie",
-				"description": {
-					"pre_link": "Zajmuję się większością sugestii i obsługą błędów/problemów na ",
-					"link": "Discordzie",
-					"post_link": ", zapraszamy do dołączenia i rozmawiania, mamy melony! Mamy również kanały do omawiania dzisiejszych quizów i dzielenia się swoimi zwycięstwami! (Niestety, Discord jest na ten moment wyłącznie po angielsku)"
-				}
-			},
-			"support": {
-				"title": "Pomoc",
-				"description": {
-					"pre_link": "Jeśli chcesz wspomóc tę stronę (n.p. sfinansować domenę, wspomóc nowe funkcje, itd.), sprawdź moje ",
-					"link": "Ko-fi",
-					"post_link": "!"
-				}
-			},
-			"credits": {
-				"title": "Uznania",
-				"description": {
-					"pre_link": "Dane do tej gry są pozyskiwane z aplikacji ",
-					"link": "Minecraft Wiki",
-					"post_link": ". Wiele zdjęć jest właśnie z tamtąd, więc wielkie podziękowania dla nich za ich ciężką pracę nad aktualizacją strony! MCdle nie jest powiązane, wspierane ani sponsorowane przez Mojang Studios. Jest on jednak oparty na Minecrafcie i inspirowany Wordle i LoLdle."
-				},
-				"credit_list": {
-					"kineticraft": {
-						"pre_link": "Podziękowania ",
-						"link": "kineticraft.net",
-						"post_link": " za obraz w tle!"
-					},
-					"vanilla_tweaks": {
-						"pre_link": "Podziękowania ",
-						"link": "Vanilla Tweaks",
-						"post_link": " za ich tekstury łodyg dyni i melona!"
-					},
-					"alldle": {
-						"post_link": "za prezentację MCdle na ich stronie!"
-					}
-				}
-			},
-			"version": {
-				"title": "Wersja",
-				"description": "Dzisiejsza gra to zagadka #{{version}}! Gra będzie wybierać nowy blok, przedmiot i moba każdego dnia o północy UTC."
-			},
-			"supporters": {
-				"title": "Wspierający",
-				"description": {
-					"pre_link": "Dziękuje wszystkim",
-					"post_link": "Wspierającym!"
-				}
-			}
-		},
-		"disclaimer": "TO NIE JEST OFICJALNY PRODUKT MINECRAFT. NIEZATWIERDZONE i NIEZWIĄZANE Z MOJANG ANI MICROSOFT"
-	},
-	"header": {
-		"settings": {
-			"headers": {
-				"mcdle": "🌍Mcdle",
-				"crafting_bee": "🌍Crafting Bee",
-				"general": "🌍General",
-				"guesser": "🌍Mob, Block, and Item Guesser"
-			},
-			"colorblind": {
-				"input_name": "Tryb dla daltonistów",
-				"label": "Tryb dla daltonistów"
-			},
-			"difficulty": {
-				"limit_guesses_6": {
-					"input_name": "Limit prób",
-					"label": "Ogranicz liczbę prób do 6"
-				},
-				"search": {
-					"game_knowledge": {
-						"input_name": "Wiedza o grze",
-						"label": "Wiedza o grze"
-					},
-					"logical": {
-						"input_name": "Logiczne",
-						"label": "Logiczne"
-					},
-					"showcase": {
-						"fallback": "Wybierz trudność wyszukiwania!",
-						"game_knowledge": {
-							"description": "Brak podpowiedzi, musisz się oprzeć na własnej wiedzy o grze!",
-							"image_alt": "Wyszukiwanie w trybie wiedzy o grze"
-						},
-						"logical": {
-							"description": "Wyszukiwanie będzie pokazywało wszystkie dostępne kategorie, zmieniając MCdle w grę logiczną!",
-							"image_alt": "Wyszukiwanie w trybie logicznym"
-						}
-					},
-					"title": "Wyszukiwanie:"
-				},
-				"title": "Trudność"
-			},
-			"streak": {
-				"label": "🌍Display Streak"
-			},
-			"keybinds": {
-				"title": "🌍Key bindings",
-				"binds": {
-					"crafting.selectHex.1": {
-						"name": "🌍Select Hexagon 1",
-						"description": "🌍Select Hex Tile #1"
-					},
-					"crafting.selectHex.2": {
-						"name": "🌍Select Hexagon 2",
-						"description": "🌍Select Hex Tile #2"
-					},
-					"crafting.selectHex.3": {
-						"name": "🌍Select Hexagon 3",
-						"description": "🌍Select Hex Tile #3"
-					},
-					"crafting.selectHex.4": {
-						"name": "🌍Select Hexagon 4",
-						"description": "🌍Select Hex Tile #4"
-					},
-					"crafting.selectHex.5": {
-						"name": "🌍Select Hexagon 5",
-						"description": "🌍Select Hex Tile #5"
-					},
-					"crafting.selectHex.6": {
-						"name": "🌍Select Hexagon 6",
-						"description": "🌍Select Hex Tile #6"
-					},
-					"crafting.selectHex.7": {
-						"name": "🌍Select Hexagon 7",
-						"description": "🌍Select Hex Tile #7"
-					},
-					"crafting.grid.nav.up": {
-						"name": "🌍Navigate Crafting Grid Up",
-						"description": "🌍Move the cursor up in the crafting grid"
-					},
-					"crafting.grid.nav.down": {
-						"name": "🌍Navigate Crafting Grid Down",
-						"description": "🌍Move the cursor down in the crafting grid"
-					},
-					"crafting.grid.nav.left": {
-						"name": "🌍Navigate Crafting Grid Left",
-						"description": "🌍Move the cursor left in the crafting grid"
-					},
-					"crafting.grid.nav.right": {
-						"name": "🌍Navigate Crafting Grid Right",
-						"description": "🌍Move the cursor right in the crafting grid"
-					},
-					"crafting.grid.placeItem": {
-						"name": "🌍Place Item in Grid",
-						"description": "🌍Place the selected item in the crafting grid"
-					},
-					"crafting.grid.craftItem": {
-						"name": "🌍Craft Item",
-						"description": "🌍Craft the item in the crafting grid"
-					},
-					"crafting.grid.deleteItem": {
-						"name": "🌍Delete Item in Grid",
-						"description": "🌍Delete the item in the crafting grid"
-					},
-					"crafting.grid.clear": {
-						"name": "🌍Clear Crafting Grid",
-						"description": "🌍Clear the crafting grid"
-					},
-					"crafting.grid.clearImmediate": {
-						"name": "🌍Clear Grid Immediately",
-						"description": "🌍Clear the crafting grid immediately without confirmation"
-					},
-					"crafting.randomize": {
-						"name": "🌍Play Random Game",
-						"description": "🌍Pick 7 random items to play with"
-					}
-				}
-			},
-			"settings_button": {
-				"image_alt": "przycisk ustawienia",
-				"tooltip": "Ustawienia"
-			},
-			"title": "Ustawienia"
-		},
-		"language": {
-			"title": "Język",
-			"tooltip": "Język",
-			"description": {
-				"pre_link": "Oficjalnie ta strona wspomaga tylko tłumaczenie Angielskie i Niemieckie, ale dzięki społeczności, inne języki są dostępne za pośrednicwem ",
-				"link": "Githuba",
-				"post_link": ". Nie ma gwarancji na to, czy nieoficjalne tłumaczenia są zaaktualizowane lub poprawne, więc jeśli znajdziesz jakiekolwiek pomyłki, nie bój się stworzyć nowego pull requesta (prośby ściągnięcia?)"
-			}
-		}
-	},
-	"pages": {
-		"404": {
-			"compass_alt": "Gif compasu",
-			"message": "Napotkałeś zakończenie 404...",
-			"return_message": "Trzymaj kompas aby wrócić do domu!"
-		},
-		"index": {
-			"header": "Wybierz tryb gry",
-			"links": {
-				"blocks": {
-					"image_alt": "Ikona bloków",
-					"subtitle": "Odgadnij dzisiejszy blok",
-					"title": "Bloki"
-				},
-				"items": {
-					"image_alt": "Ikona przedmiotów",
-					"subtitle": "Odgadnij dzisiejszy przedmiot",
-					"title": "Przedmioty"
-				},
-				"mobs": {
-					"image_alt": "Ikona mobów",
-					"subtitle": "Odgadnij dzisiejszego moba",
-					"title": "Moby"
-				},
-				"crafting": {
-					"image_alt": "🌍Crafting Bee icon",
-					"subtitle": "🌍Do you know your recipes?",
-					"title": "🌍Crafting Bee"
-				},
-				"goal": {
-					"title": "Bestiariusz MCdle",
-					"image_alt": "Ikona celu"
-				},
-				"bestiary": {
-					"title": "Bestiariusz",
-					"image_alt": "Ikona Bestiariusza",
-					"subtitle": "Śledź swój postęp i zacznij kolekcję! Możesz też sortować to, co już odkryłeś!"
-				},
-				"kineticraft": {
-					"title": "Graj ile chcesz na serwerze kineticraft.net",
-					"image_alt": "Ikona Kineticraft",
-					"subtitle": "Tryby Mobów, Bloków i Przedmiotów mogą być grane bez opóźnień, ale musisz znaleść je na świecie! /mcdle"
-				}
-			}
-		},
-		"generic": {
-			"game": {
-				"complete_support": {
-					"start": "Jeśli podoba ci się to co robię, pomyśl nad wspieraniem projektu na",
-					"end": "!"
-				},
-				"see_in_bestiary": "sprawdź w bestiariuszu!"
-			}
-		},
-		"block": {
-			"title": "Tryb gry: zgadnij dzisiejszy blok!",
-			"sub_title_menus": {
-				"stats": {
-					"title": "Statystyki",
-					"tooltip": "Statystyki"
-				},
-				"streak": {
-					"title": "Przenieś postęp",
-					"tooltip": "Zwycięska passa"
-				},
-				"help": {
-					"tooltip": "Jak grać"
-				},
-				"bestiary": {
-					"tooltip": "Bestiariusz"
-				}
-			},
-			"table": {
-				"header": {
-					"title": "Blok",
-					"initial_release": "Wersja dodania",
-					"stack_size": "Wielkość stacka",
-					"tool": "Narzę<wbr>dzie/a",
-					"blast_resistance": "Odporność na wybuchy",
-					"hardness": "Twardość",
-					"flammable": "Łatwo<wbr>palne",
-					"transparent": "Przeźro<wbr>czyste",
-					"full_block": "Pełny Blok"
-				},
-				"data": {
-					"tool": {
-						"any_tool": "Każde",
-						"axe": "Siekiera",
-						"pickaxe": "Kilof",
-						"hoe": "Motyka",
-						"shears": "Norzyce",
-						"sword": "Miecz",
-						"none": "Żadne",
-						"shovel": "Łopata",
-						"bucket": "Wiadro",
-						"brush": "Pędzel"
-					},
-					"states": {
-						"yes": "Tak",
-						"no": "Nie",
-						"partial": "Częściowo"
-					}
-				}
-			},
-			"loose": {
-				"title": "Nie udało ci się zgadnąć dzisiejszego bloku",
-				"subtitle": "Powodznia następnym razem! (lub wyłącz limit w ustawieniach)"
-			},
-			"win": {
-				"title": "Blok znaleziony!",
-				"subtitle": "Dzisiejszym blokiem jest {{name}}!"
-			},
-			"intro": {
-				"description": "Zgadnij dzisiejszy blok z Minecrafta!",
-				"start_help": "Pisz poniżej aby zacząć!"
-			},
-			"limited_attempts": {
-				"warning": {
-					"zero": "pozostało {{remaining}} prób!",
-					"one": "pozostała {{remaining}} próba!",
-					"two-four": "pozostały {{remaining}} próby!",
-					"many": "pozostało {{remaining}} prób!"
-				}
-			},
-			"search": {
-				"placeholder": {
-					"initial": "Szukaj bloku",
-					"new_tomorrow": "Nowy blok już jutro!",
-					"no_more_guesses": "Brak prób!"
-				},
-				"submit": {
-					"aria_label": "Spróbuj tego bloku"
-				},
-				"ambiguous_result": {
-					"description": "Odkryto niejednoznaczny blok! Kolejne niepoprawne niejednoznaczne bloki będą zaznaczane czerwonym.",
-					"image_alt": "Łowca skarbów - było blisko"
-				}
-			},
-			"midnight_timer": {
-				"next_thing": "Odśwież stronę aby zagrać ponownie!",
-				"next_in": "Następny blok za {{time}}"
-			},
-			"yesterday_info": {
-				"description": "Wczorajszy blok to {{name}}!"
-			},
-			"next_game": {
-				"name": "Bloki",
-				"description": "Spróbujesz zgadnąć dzisiejszy blok?"
-			},
-			"quick_help": {
-				"look_for": "Nadal szukasz lepszego wytłumaczenia? Znajdź ikonę ",
-				"tooltip": "Jak grać",
-				"click_here": "pod tytułem gry lub kliknij tutaj!"
-			},
-			"help": {
-				"title": "Jak grać",
-				"intro": {
-					"goal": "Celem gry jest zgadnięcie bloku. każdego dnia nowy blok jest wybierany, a próbując codziennie zgadnąć blok dnia, możesz zbudować passę zwycięstw!",
-					"enter_guesses": "Zacznij wpisując nazwę dowolnego bloku w polu wyszukiwania. Bazując na wyszukanej frazie, wyskoczy (maksymalnie) 10 propozycji bloków. Kliknij w jeden z nich, lub dojdź do nich za pomocą strzałek i kliknij enter aby sprawdzić swój blok.",
-					"field_explanation": "Właściwości wybranego bloku będą porównane do dzisiejszego i zostaną zaznaczone na zielono jeśli są takie same, na żółto jeśli są częściowo zgodne i na czerwono jeśli nie poprawne. Za błędnymi liczbami lub wersjami znajdziesz też strzałkę pokazującą czy podane dane są niższe czy wyższe od tych dzisiejszego bloku."
-				},
-				"example": {
-					"title": "Przykład",
-					"intro": "Popatrzmy na przykładową grę. Najpierw spróbujmy zwykły blok.",
-					"table_interpretation_1": "Dowiedzieliśmy się, że jak wiele innych, może być przetrzymywany do 64 sztuk w ręce, i nie jest łatwopalny (nie pali się). Nie jest to blok dodany przed alfą i nie może być wykopany kilofem (kilof nie jest efektywny). Więc spróbujmy innego, nowszego bloku.",
-					"table_interpretation_2": "Odgadneliśmy wersję dzisiejszego bloku! Pora na szukanie bloku z wersji Beta 1.8. Dodatkowo, mamy częściowo zgodne narzędzia, co oznacza że blok jest niszczony najefektywniej używając siekiery lub innego narzędzia (którego jeszcze nie znamy). Następną informacją jest to, że blok nie jest ani przeźroczysty (\"Tak\") ani nieprzeźroczysty (\"Nie\"), więc musi być częściowo przeźroczysty (nie przeźroczysty, ale przepuszcza światło). Poszukajmy bloku który spełnia wszystkie te łaściwości.",
-					"table_interpretation_3": "Mamy go! Znaleźliśmy przykładowy blok, był nim arbuz, przepysznie!"
-				},
-				"partial_matches": {
-					"title": "Wyjaśnienie częściowej zgodności",
-					"intro": "Przyjżyjmy się częściowym zgodnościom trochę dokładniej, bo są one pewnie najdziwniejszym z możliwych kolorów.",
-					"explanation": "Częściowa zgodność może pojawić się tylko w polach które są listami (n.p. narzędzia). Jeśli próbowałeś zgadnąć blok który może być zepsuty przynajmniej jednym narzędziem które pasuje do tego bloku, dostaniesz częściową zgodność. Tutaj jest przykład z liśćmi:"
-				},
-				"tips": {
-					"title": "Wskazówki",
-					"not_all_blocks": "MCdle nie ma wszystkich wariantów bloków. Wszystkie kolorowe warianty betonu, terakoty, wełny, itd. są zastąpione jednym blokiem reprezętującym je wszystkie, n.p. \"beton\" lub \"Wełna\". To samo dotyczy typów: drewna, desek, schodów, itd.",
-					"utilize_the_search": "Dobrze wykorzystuj pasek wyszukiwania! Patrz na sugestie, mogą ci pomóc zawęzić szukanie.",
-					"use_the_wiki": "Śmiało, nie bój się używać Minecraft wiki. Po znalezieniu wersji bloku możesz użyć wiki aby znaleźć bloki dodane w tej wersji, pomoże ci to zawęzić obszar poszukiwań."
-				}
-			}
-		},
-		"item": {
-			"title": "Tryb gry: zgadnij dzisiejszy przedmiot!",
-			"sub_title_menus": {
-				"stats": {
-					"title": "Statystyki",
-					"tooltip": "Statystyki"
-				},
-				"streak": {
-					"title": "Przenieś postęp",
-					"tooltip": "Zwycięska passa"
-				},
-				"help": {
-					"tooltip": "Jak grać"
-				},
-				"bestiary": {
-					"tooltip": "Bestiariusz"
-				}
-			},
-			"table": {
-				"header": {
-					"title": "Przedmiot",
-					"initial_release": "Wersja dodania",
-					"stack_size": "Wielkość stacka",
-					"rarity": "Rzadkość",
-					"inventory_categories": "Kate<wbr>goria",
-					"renewable": "Odnawialny",
-					"usage": "Liczba użyć",
-					"source": "Liczba źródeł",
-					"recipe": "Do Stworzenia w",
-					"loot": "Drop Z"
-				},
-				"data": {
-					"rarity": {
-						"common": "Zwykły",
-						"uncommon": "Niezwykły",
-						"rare": "Rzadki",
-						"epic": "Epicki",
-						"mixed": "Różny"
-					},
-					"inventory_category": {
-						"tools_and_utilities": "Narzędzia i Przybory",
-						"redstone_blocks": "Mechanizmy redstone",
-						"functional_blocks": "Bloki użytkowe",
-						"natural_blocks": "Bloki naturalne",
-						"ingredients": "Materiały",
-						"combat": "Walka",
-						"food_and_drinks": "Żywność i napoje",
-						"none": "Żadna",
-						"spawn_eggs": "Jaja mobów",
-						"operator_utilities": "Narzędzia operatora"
-					},
-					"recipe": {
-						"crafting_table": "Crafting Table",
-						"furnace": "Piec",
-						"brewing_stand": "Statyw Alchemiczny",
-						"none": "Brak"
-					},
-					"loot": {
-						"container": "Skrzynia",
-						"mob": "Drop Z moba",
-						"fishing": "Łowienie",
-						"trading": "Oferty",
-						"none": "Brak"
-					}
-				}
-			},
-			"loose": {
-				"title": "Nie udało ci się zgadnąć dzisiejszego przedmiotu",
-				"subtitle": "Powodznia następnym razem! (lub wyłącz limit w ustawieniach)"
-			},
-			"win": {
-				"title": "Przedmiot znaleziony!",
-				"subtitle": "Dzisiejszym przedmiotem jest {{name}}!"
-			},
-			"intro": {
-				"description": "Zgadnij dzisiejszy przedmiot z minecrafta!",
-				"start_help": "Pisz poniżej aby zacząć!"
-			},
-			"limited_attempts": {
-				"warning": {
-					"zero": "pozostało {{remaining}} prób!",
-					"one": "pozostała {{remaining}} próba!",
-					"two-four": "pozostały {{remaining}} próby!",
-					"many": "pozostało {{remaining}} prób!"
-				}
-			},
-			"search": {
-				"placeholder": {
-					"initial": "Szukaj przedmiotu",
-					"new_tomorrow": "Nowy przedmiot już jutro!",
-					"no_more_guesses": "Brak pozostałych prób!"
-				},
-				"submit": {
-					"aria_label": "Spróbuj tego przedmiotu"
-				},
-				"ambiguous_result": {
-					"description": "Odkryto niejednoznaczny przedmiot! Kolejne niepoprawne niejednoznaczne przedmioty będą zaznaczane czerwonym.",
-					"image_alt": "Łowca skarbów - było blisko"
-				}
-			},
-			"midnight_timer": {
-				"next_thing": "Odśwież stronę aby zagrać ponownie!",
-				"next_in": "Następny przedmiot za {{time}}"
-			},
-			"yesterday_info": {
-				"description": "Wczorajszy przedmiot to {{name}}!"
-			},
-			"next_game": {
-				"name": "Przedmioty",
-				"description": "Gotowy na zgadywanie dzisiejszego przedmiotu?"
-			},
-			"quick_help": {
-				"look_for": "Nadal szukasz lepszego wytłumaczenia? Znajdź ikonę ",
-				"tooltip": "Jak grać",
-				"click_here": "Pod tytułem gry lub kliknij tutaj!"
-			},
-			"help": {
-				"title": "Jak grać",
-				"intro": {
-					"goal": "Celem gry jest zgadnięcie przedmiotu. każdego dnia nowy przedmiot jest wybierany, a próbując codziennie zgadnąć przedmiot dnia, możesz zbudować Pasmo zwycięstw!",
-					"enter_guesses": "Zacznij wpisując nazwę dowolnego przedmiotu w polu wyszukiwania. Bazując na wyszukanej frazie, wyskoczy (maksymalnie) 10 propozycji tych przedmiotów. Kliknij w jeden z nich, lub dojdź do nich za pomocą strzałek i kliknij enter aby sprawdzić swój przedmiot.",
-					"field_explanation": "Właściwości wybranego przedmiotu będą porównane do dzisiejszego i zostaną zaznaczone na zielono jeśli są takie same, na żółto jeśli są częściowo zgodne i na czerwono jeśli nie poprawne. Za błędnymi liczbami/wersjami znajdziesz też strzałkę pokazującą czy podane dane są niższe czy wyższe od tych dzisiejszego przedmiotu."
-				},
-				"example": {
-					"title": "Przykład",
-					"intro": "Popatrzmy na przykładową grę. Najpierw spróbujmy zwykły przedmiot.",
-					"table_interpretation_1": "Dowiedzieliśmy się, że jak wiele innych, może być przetrzymywany do 64 sztuk w ręce. Jest to przedmiot dodany po becie 1.2, jest zwykły (żadkość), jest odnawialny i jest mniej niż 5 sposobów na jego użycie oraz 6 sposobów na jego zdobycie. Jego kategoria inwentarzu mówi nam że nie szukamy w kategorii \"Materiały\". Spróbujmy innego przedmiotu.",
-					"table_interpretation_2": "Odgadneliśmy wersję dzisiejszego przedmiotu! Pora na szukanie bloku z wersji Beta 1.8 który jest w kategorii \"Żywność i napoje\". Teraz musimy szukać przedmiotu z pasującymi sposobami na ich użycie i zdobycie.",
-					"table_interpretation_3": "Mamy to! znaleźliśmy przykładowy przedmiot, był nim kawałek arbuza, przepysznie!"
-				},
-				"partial_matches": {
-					"title": "Wyjaśnienie częściowej zgodności",
-					"intro": "Przyjżyjmy się częściowym zgodnościom trochę dokładniej, bo są one pewnie najdziwniejszym z możliwych kolorów.",
-					"explanation": "Częściowa zgodność może pojawić się tylko w polach które są listami (n.p. kategorie ekwipunku). Jeśli próbowałeś zgadnąć przedmiot który może być znaleziony w przynajmniej jednej kategorii ekwipunku, dostaniesz częściową zgodność. Tutaj jest przykład z nitką:"
-				},
-				"tips": {
-					"title": "wskazówki",
-					"not_all_items": "MCdle nie zawiera wszystkich wariantów przedmiotów. Lista przedmiotów jest wzięta z wiki i pomija bardzo podobne do siebie przedmioty, takie jak warianty zbroji lub narzędzi.",
-					"utilize_the_search": "Dobrze wykorzystuj pasek wyszukiwania! patrz na sugestie, mogą ci pomóc zawęzić szukanie.",
-					"use_the_wiki": "Śmiało, nie bój się używać Minecraft wiki. Po znalezieniu wersji przedmiotu możesz użyć wiki aby znaleźć przedmioty dodane w tej wersji, pomoże ci to zawęzić obszar poszukiwań.",
-					"usage_and_source_explanation": "Jeśli chcesz się dowiedzieć jak obliczane jest liczenie rodzajów użyć i źródeł, sprawdź stronę przedmiotów na minecraft wiki i zjedź do \"Otrzymywanie\" i \"Używanie\". Nagłówki tych sekcji zostały użyte do zliczenia ich różnych użyć. Jeśli niektórych z nich brakowało, twórca tej strony, Deweloper, dodał je ręcznie."
-				}
-			}
-		},
-		"mob": {
-			"title": "Tryb gry: zgadnij dzisiejszego moba!",
-			"sub_title_menus": {
-				"stats": {
-					"title": "Statystyki",
-					"tooltip": "Statystyki"
-				},
-				"streak": {
-					"title": "Przenieś postęp",
-					"tooltip": "Zwycięska passa"
-				},
-				"help": {
-					"tooltip": "Jak grać"
-				},
-				"bestiary": {
-					"tooltip": "Bestiariusz"
-				}
-			},
-			"table": {
-				"header": {
-					"title": "Mob",
-					"initial_release": "Wersja dodania",
-					"health": "Zdrowie",
-					"height": "Wysokość",
-					"behavior": "Zacho<wbr>wanie",
-					"spawn": "Wystę<wbr>powanie",
-					"classification": "Klasy<wbr>fikacja"
-				},
-				"data": {
-					"behavior": {
-						"passive": "Pasywny",
-						"neutral": "Neutralny",
-						"hostile": "Agresywny",
-						"defensive": "Defensywny"
-					},
-					"classification": {
-						"none": "Żadna",
-						"animal": "Zwierzę",
-						"aquatic": "Morskie",
-						"arthropod": "Stawonóg",
-						"undead": "Nieumarły",
-						"illager": "Illager",
-						"golem": "Golem",
-						"boss": "Boss"
-					},
-					"spawn": {
-						"structure": "Struktura",
-						"spawner": "Spawner",
-						"breeding": "Rozmnażanie",
-						"biome": "Biom",
-						"light_level": "Poziom światła",
-						"block": "Blok",
-						"grass": "Trawa",
-						"nether": "Nether",
-						"projectile": "Pocisk",
-						"conversion": "Przemiana",
-						"lightning": "Piorun",
-						"the_end": "End",
-						"summon": "Przywołanie",
-						"raids": "Raid",
-						"command": "Komenda",
-						"overworld": "Overworld",
-						"hatching": "Wyklucie",
-						"jockey": "Jeźdźca",
-						"duplication": "Duplikacja",
-						"magic": "Magia",
-						"reinforcements": "Wzmocnienia",
-						"sieges": "Oblężenie"
-					}
-				}
-			},
-			"loose": {
-				"title": "Nie udało ci się zgadnąć dzisiejszego moba",
-				"subtitle": "Powodznia następnym razem! (lub wyłącz limit w ustawieniach)"
-			},
-			"win": {
-				"title": "Mob znaleziony!",
-				"subtitle": "Dzisiejszym mobem jest {{name}}!"
-			},
-			"intro": {
-				"description": "Zgadnij dzisiejszego moba z minecrafta!",
-				"start_help": "Pisz poniżej aby zacząć!"
-			},
-			"limited_attempts": {
-				"warning": {
-					"zero": "Pozostało {{remaining}} prób!",
-					"one": "Pozostała {{remaining}} próba!",
-					"two-four": "Pozostały {{remaining}} próby!",
-					"many": "Pozostało {{remaining}} prób!"
-				}
-			},
-			"search": {
-				"placeholder": {
-					"initial": "Szukaj moba",
-					"new_tomorrow": "Nowy mob już jutro!",
-					"no_more_guesses": "Brak pozostałych prób!"
-				},
-				"submit": {
-					"aria_label": "Sprawdź tego moba"
-				},
-				"ambiguous_result": {
-					"description": "Odkryto niejednoznacznego moba! Kolejne niepoprawne niejednoznaczne moby będą zaznaczane czerwonym.",
-					"image_alt": "Łowca skarbów - było blisko"
-				}
-			},
-			"midnight_timer": {
-				"next_thing": "Odśwież stronę aby zagrać ponownie!",
-				"next_in": "Następny mob za {{time}}"
-			},
-			"yesterday_info": {
-				"description": "Wczorajszy mob to {{name}}!"
-			},
-			"next_game": {
-				"name": "Moby",
-				"description": "Spróbujesz zgadnąć dzisiejszego moba?"
-			},
-			"quick_help": {
-				"look_for": "Nadal szukasz lepszego wytłumaczenia? Znajdź ikonę ",
-				"tooltip": "Jak grać",
-				"click_here": "Pod tytułem gry lub kliknij tutaj!"
-			},
-			"help": {
-				"title": "Jak grać",
-				"intro": {
-					"goal": "Celem gry jest zgadnięcie moba dnia. każdego dnia nowy mob jest wybierany, a próbując codziennie zgadnąć moba dnia, możesz zbudować Pasmo zwycięstw!",
-					"enter_guesses": "Zacznij wpisując nazwę dowolnego moba w polu wyszukiwania. Bazując na wyszukanej frazie, wyskoczy (maksymalnie) 10 propozycji mobów. Kliknij w jednego z nich, lub dojdź do nich za pomocą strzałek i kliknij enter aby sprawdzić swojego moba.",
-					"field_explanation": "Właściwości wybranego moba będą porównane do dzisiejszego i zostaną zaznaczone na zielono jeśli są takie same, na żółto jeśli są częściowo zgodne i na czerwono jeśli nie poprawne. Za błędnymi liczbami/wersjami znajdziesz też strzałkę pokazującą czy podane dane są niższe czy wyższe od tych dzisiejszego moba."
-				},
-				"example": {
-					"title": "Przykład",
-					"intro": "Popatrzmy na przykładową grę. Najpierw spróbujmy zwykłego moba.",
-					"table_interpretation_1": "Dowiedzieliśmy się, że mob którego szukamy jest nowszy niż 1.6.1, nie ma zbyt dużo punktów życia, jest niższy niż 1.6 bloków i może być passywny, agresywny, lub mieszaniną tych dwóch. Jest on przywoływany piorunem i nie jest nieumarłym.",
-					"table_interpretation_2": "No dobrze, nadal nowszy niż 1.13, ale mamy jego życie: szukamy moba z punktami życia = 10, czyli 5 serduszkami. Jest mniejszy niż 0.6 bloku wysokości, więc patrzymy na małego moba. Zachowanie moba nadal jest zgodne tylko częściowo, więc najprawdopodobniej jest to mob pasywny, ale nadal może być agresywny lub neutralny. Zarówno Spawn jak i klasyfikacja są częściowo zgodne, a więc pojawianie się w biomie i jakaś inna przyczyna, klasyfikowany jako zwierze lub morskie i może coś innego.",
-					"table_interpretation_3": "Mamy go! popatrz co przeskoczyło przez ten samouczek, znaleźliśmy małą żabkę!"
-				},
-				"partial_matches": {
-					"title": "Wyjaśnienie częściowej zgodności",
-					"intro": "Przyjżyjmy się częściowym zgodnościom trochę dokładniej, bo są one pewnie najdziwniejszym z możliwych kolorów.",
-					"explanation": "Częściowa zgodność może pojawić się tylko w polach które są listami (n.p. spawn, klasyfikacja czy zachowanie). Jeśli próbowałeś zgadnąć moba który może być znaleziony w przynajmniej jednym biomie, dostaniesz częściową zgodność. Tutaj jest przykład z końmi:"
-				},
-				"tips": {
-					"title": "Wskazówki",
-					"not_all_blocks": "MCdle nie ma wszystkich jednostek. Tylko żywe jednostki, jak n.p. świnie czy zombiaki są dodane. Stojaki na zbroje, strzały czy inne podobne nie żyjące jednostki nie są częścią gry. Lista jest wzięta z Minecraft wiki, więc jeśli nie ma jednostki na tej liście, to nie ma jej i tutaj.",
-					"utilize_the_search": "Dobrze wykorzystuj pasek wyszukiwania! Patrz na sugestie, mogą ci pomóc zawęzić szukanie.",
-					"use_the_wiki": "Śmiało, nie bój się używać Minecraft wiki. Po znalezieniu wersji moba możesz użyć wiki aby znaleźć moby dodane w tej wersji, pomoże ci to zawęzić obszar poszukiwań.",
-					"health_measuring": "Pamiętaj, że życie jest liczone w punktach życia, czyli połówkach serduszka, a więc 10hp to 5 serc życia."
-				}
-			}
-		},
-		"crafting": {
-			"title": "🌍Gamemode: Crafting Bee",
-			"sub_title_menus": {
-				"stats": {
-					"title": "🌍Stats",
-					"tooltip": "🌍Stats"
-				},
-				"streak": {
-					"title": "🌍Transfer progress",
-					"tooltip": "🌍Win Streak"
-				},
-				"help": {
-					"tooltip": "🌍How to play"
-				},
-				"bestiary": {
-					"tooltip": "🌍Bestiary"
-				},
-				"editor": {
-					"tooltip": "🌍Editor"
-				}
-			},
-			"regular": {
-				"notifications": {
-					"already_crafted": "🌍Item already crafted!",
-					"other_game_running": {
-						"description": "🌍You have another game saved but are trying to play a new one via a custom link",
-						"prev_game": "🌍Your saved game:",
-						"prev_game_discovered": "🌍{{discoveredCount}}/{{availableRecipes}} discovered already.",
-						"overwrite": "🌍Overwrite",
-						"return": "🌍Return to saved game"
-					}
-				},
-				"copy_message": {
-					"timer": {
-						"all": {
-							"long": "🌍I have discovered all {{discoveredCount}} recipes in {{time}} in the following #MCdle #CraftingBee riddle!",
-							"short": "🌍I found all {{discoveredCount}} recipes in {{time}} #MCdle #CraftingBee"
-						},
-						"partial": {
-							"long": "🌍I have managed to discover {{discoveredCount}}/{{availableRecipes}} recipes in {{time}} in the following #MCdle #CraftingBee riddle!",
-							"short": "🌍I found {{discoveredCount}}/{{availableRecipes}} recipes in {{time}} #MCdle #CraftingBee"
-						}
-					},
-					"no_timer": {
-						"all": {
-							"long": "🌍I have discovered all {{discoveredCount}} recipes in the following #MCdle #CraftingBee riddle!",
-							"short": "🌍I found all {{discoveredCount}} recipes in this #MCdle #CraftingBee"
-						},
-						"partial": {
-							"long": "🌍I have managed to discover {{discoveredCount}}/{{availableRecipes}} recipes in the following #MCdle #CraftingBee riddle!",
-							"short": "🌍I found {{discoveredCount}}/{{availableRecipes}} recipes in this #MCdle #CraftingBee"
-						}
-					},
-					"copy_button": {
-						"copy": "🌍Copy Riddle",
-						"copied": "🌍Copied!"
-					},
-					"share_button": {
-						"share": "🌍Share Riddle",
-						"shared": "🌍Shared!"
-					}
-				},
-				"game_state_box": {
-					"start_playing": "🌍Begin by dragging/clicking items from below into the crafting grid!",
-					"discover_status": "🌍Discovered {{discoveredCount}}/{{availableRecipes}}",
-					"timer": "🌍{{remainingTime}}"
-				},
-				"game_complete_box": {
-					"congrats": "🌍Congratulations!",
-					"discovered": "🌍You have discovered all {{discoveredCount}} recipes with the current items!",
-					"discovered_time": "🌍You have discovered all {{discoveredCount}} recipes in {{time}} with the current items!",
-					"regenerate": {
-						"description": "🌍Click the button below to reset the game and pick new items.",
-						"button": "🌍Regenerate",
-						"popup": {
-							"title": "🌍Pick new random items?",
-							"hints": "🌍Show remaining recipe hints?",
-							"description": "🌍Click below to randomize the items in the hexagons and start a new game!",
-							"confirm": "🌍Confirm"
-						}
-					},
-					"more_crafting_riddles": "🌍or find custom ones on our ",
-					"discord_link": "🌍Discord",
-					"more_crafting_riddles_2": "🌍!",
-					"replay": {
-						"button": "🌍Replay",
-						"popup": {
-							"title": "🌍Replay the current game?",
-							"description": "🌍Click below to play the game again with the same items!"
-						}
-					}
-				},
-				"tools": {
-					"eraser": "🌍Eraser",
-					"clear": {
-						"button": "🌍Clear",
-						"popup": {
-							"title": "🌍Clear the Crafting table?",
-							"description": "🌍Click below to remove all items from the crafting table.",
-							"confirm": "🌍Confirm"
-						}
-					}
-				},
-				"quick_settings": {
-					"title": "🌍Quick Settings",
-					"hints": "🌍Show remaining recipe hints?",
-					"timer": "🌍Include timer?",
-					"regenerate": "🌍Generate new Riddle",
-					"auto_craft": "🌍Auto craft?",
-					"shadow_hint": "🌍Show Silhouettes hint?",
-					"hint_popup": {
-						"greeting": "🌍Hi, need a ",
-						"hint": "🌍hint",
-						"closing": "🌍?",
-						"pointing_to_hints": "🌍You can also find these hints below!"
-					}
-				},
-				"try_editor": "🌍Check out the editor!"
-			},
-			"daily": {
-				"title": "🌍Crafting Bee Daily",
-				"description": "🌍Each day, 7 random items are picked. Can you remember all items you can craft with those?",
-				"game_complete_box": {
-					"more_tomorrow": "🌍Come back tomorrow for a new daily riddle, or play ",
-					"infinite_link": "🌍infinitely",
-					"more_tomorrow_2": "🌍!",
-					"more_crafting_riddles": "🌍You can also find player-created riddles on our ",
-					"discord_link": "🌍Discord",
-					"more_crafting_riddles_2": "🌍!"
-				}
-			},
-			"index": {
-				"daily": {
-					"title": "🌍Daily",
-					"description": "🌍7 Items each day, with streaks"
-				},
-				"regular": {
-					"title": "🌍Regular",
-					"description": "🌍7 items, unlimited replay with custom games and randomization."
-				},
-				"editor": {
-					"title": "🌍Editor",
-					"description": "🌍Create your own Crafting Bee riddles!"
-				}
-			},
-			"editor": {
-				"title": "🌍Crafting Bee Editor",
-				"description": "🌍Editor for the crafting bee gamemode",
-				"share_creation": {
-					"before_link": "🌍Share your creation on our",
-					"link": "🌍Discord",
-					"after_link": "🌍!"
-				},
-				"test_creation": {
-					"before_link": "🌍When you're done,",
-					"link": "🌍test your riddle",
-					"after_link": "🌍or"
-				},
-				"copy_creation": {
-					"copy": "🌍Copy riddle link",
-					"copied": "🌍Copied!"
-				},
-				"search_items": "🌍Search for items...",
-				"table": {
-					"header": {
-						"item": "🌍Item",
-						"individual_usage": "🌍Individual Item Usage",
-						"recipes_with_item": "🌍Recipes Using Item"
-					}
-				},
-				"found_recipes": "🌍Found recipes: {{count}}",
-				"delete_item": "🌍Delete",
-				"import": {
-					"title": "🌍Game Import",
-					"unlimited_button": "🌍Import Unlimited Game",
-					"popup": {
-						"title": "🌍Import Game From the Unlimited Mode?",
-						"description": "🌍Click below to import the current game from the Unlimited Mode. Note that this will overwrite your current editor progress.",
-						"confirm": "🌍Confirm"
-					}
-				},
-				"return_to_unlimited": "🌍Return to the game!"
-			},
-			"midnight_timer": {
-				"next_thing": "🌍Reload the page to get the next one!",
-				"next_in": "🌍Next ingredients in {{time}}"
-			},
-			"next_game": {
-				"name": "🌍Crafting Bee",
-				"description": "🌍Can you remember all recipes with todays items?"
-			},
-			"help": {
-				"title": "🌍How to play",
-				"intro": {
-					"goal": "🌍The goal of this game is to craft as many items as possible with the 7 items provided in the hexagons. This gamemode has a daily mode, as well as an unlimited mode paired with a editor. By completing the daily mode, you can build up a win-streak. By playing unlimited, you get to learn how to play the game, learn recipes better, and play games that other players created using the editor!",
-					"entering_items": "🌍To begin playing, select an item in the hexagons and then click a slot in the crafting table grid, where clicking multiple slots will \"paint\" these slots. Repeat this process until you see the desired recipe in the output slot. Then, click the resulting item to craft! Alternatively, you can also drag-and-drop items from the hexagon or from one slot to another. Additionally, you could also be a \"Keyboard Wizard\" and select the hexagons with the number keys, WASD for the crafting table slots, Space to place, and Enter to craft. Keybinds can be configured in the settings located to the left of the MCdle title."
-				},
-				"example": {
-					"title": "🌍Example",
-					"intro": "🌍Let's look at some examples! From a single diamond, we can craft 5 individual items!",
-					"try_example": "🌍Try this example",
-					"hint_info": "🌍Feeling stuck? You can enable hints in the box below the delete/clear buttons. The hints will appear above the individual hexagons and tell you how many items you have remaining to craft with that ingredient! From there, you can visit the",
-					"mc_wiki": "🌍Minecraft Wiki",
-					"hint_info_2": "🌍to look up recipes.",
-					"test_hints": "🌍Test toggling the hint system"
-				},
-				"tips": {
-					"title": "🌍Tips",
-					"individual_results_only": "🌍The game only counts individual results, not individual recipes. E.g. Both bamboo and planks make sticks, but once you crafted sticks, that's it!",
-					"where_help": "🌍Use the hint system if you are stuck. The wiki is a great pair for that, just search for the item you are missing!",
-					"not_all_recipes": "🌍Crafting Bee does not contain every craftable recipe. Only standard shaped and shapeless recipes inside the crafting table are included. Non standard recipes, like custom fireworks, decorated pots, or similar are not included."
-				}
-			}
-		},
-		"bestiary": {
-			"index": {
-				"title": "Bestiariusz",
-				"books": {
-					"blocks": {
-						"title": "Księga Bloków",
-						"cover_alt_text": "Okładka Księgi Bloków"
-					},
-					"items": {
-						"title": "Księga Przedmiotów",
-						"cover_alt_text": "Okładka Księgi Przedmiotów"
-					},
-					"mobs": {
-						"title": "Księga Mobów",
-						"cover_alt_text": "Okładka Księgi Mobów"
-					},
-					"crafting": {
-						"title": "🌍The Book of Crafting",
-						"cover_alt_text": "🌍Crafting Bee Book Cover"
-					}
-				}
-			},
-			"blocks": {
-				"title": "Kolekcja Bloków",
-				"description": "Dla wszystkich Bloków które spotkasz w MCdle"
-			},
-			"items": {
-				"title": "Kolekcja Przedmiotów",
-				"description": "Dla wszystkich Przedmiotów które spotkasz w MCdle"
-			},
-			"mobs": {
-				"title": "Kolekcja Mobów",
-				"description": "Dla wszystkich Mobów które spotkasz w MCdle"
-			},
-			"crafting": {
-				"title": "🌍Crafting Bee Bestiary",
-				"description": "🌍For all the items you can craft in MCdle's Crafting Bee.",
-				"entry": {
-					"discovered": {
-						"label": "🌍Discovered in",
-						"daily": "🌍Daily Challenge",
-						"random": "🌍Random Game",
-						"custom": "🌍Custom Game"
-					},
-					"recipes": {
-						"label": "🌍Recipes"
-					}
-				},
-				"filters": {
-					"unavailable": "🌍There are currently no filters available."
-				}
-			},
-			"generic": {
-				"overview": {
-					"title": "Omówienie",
-					"library_back": "Powrót do biblioteki",
-					"explanation": "Kliknij na jeden z wpisów księgi aby zobaczyć jego stronę lub użyj wyszukiwania w prawym gówrnym rogu aby znaleść jeden, lub dodaj filtry sortujące wszystkie wpisy (nie tyko wyniki wyszukiwania).",
-					"sorting": {
-						"alphabet_tooltip": "Sortuj alfabetycznie",
-						"alphabet_alt": "Sortowanie A-Z",
-						"release_tooltip": "Sortuj według daty dodania",
-						"release_alt": "Sortowanie datą dodania"
-					}
-				},
-				"entry": {
-					"overview_back": "Omówienie",
-					"not_found": "Norbert nie znalazł żadnych pasujących wpisów w twoich kolekcjach =(",
-					"try_different": "Spróbuj innych filtrów!",
-					"discovered": {
-						"first_discovered": "Poraz pierwszy odkryte :",
-						"in": "w",
-						"and": "i",
-						"more": "więcej!"
-					}
-				},
-				"filters": {
-					"applied": "Filtry w użyciu",
-					"search_placeholder": "Szukaj",
-					"search_alt": "ikona wyszukiwania",
-					"clear": "Wyczyść filtry",
-					"open": "Filtry (Globalnie)",
-					"min": "Min",
-					"max": "Max"
-				}
-			}
-		}
-	},
-	"components": {
-		"quick_help": {
-			"show_button": "Pokaż szybką pomoc",
-			"color_explanation": {
-				"title": "Wyjaśnienie kolorów",
-				"correct": "Poprawne pole",
-				"incorrect": "Niepoprawne pole",
-				"partial": "Częściowo poprawne pole"
-			}
-		},
-		"stats": {
-			"copy_button": "Kopiuj",
-			"copied_confirmation": "Skopiowano!",
-			"share": "Udostępnij",
-			"copy_message": {
-				"header_block": "Moje #MCdle statystyki bloków 🏆",
-				"header_item": "Moje #MCdle statystyki przedmiotów 🏆",
-				"header_mob": "Moje #MCdle statystyki mobów 🏆",
-				"total_wins": "🎉 Wygrane gry: {{number}}",
-				"average_guesses": "🧮 Średnia prób {{number}}",
-				"one_shots": "🎯 strzał w 10 {{number}}",
-				"current_streak": "🚀 aktualna passa Zwycięstw {{number}}",
-				"max_streak": "📈 Największa passa Zwycięstw {{number}}"
-			},
-			"stat_labels": {
-				"total_wins": "Wygrane gry",
-				"average_guesses": "Średnia prób",
-				"one_shots": "🎯 strzał w 10",
-				"current_streak": "aktualna passa Zwycięstw",
-				"max_streak": "Największa passa Zwycięstw"
-			},
-			"chart_labels": {
-				"guesses": "Próby"
-			}
-		},
-		"today_guesses": {
-			"loading": "Wczytywanie prób gracza...",
-			"already_guessed": {
-				"zero": "graczy już zgadło prawidłowo!",
-				"one": "gracz już zgadł prawidłowo!",
-				"two-four": "graczy już zgadło prawidłowo!",
-				"many": "graczy już zgadło prawidłowo!"
-			}
-		},
-		"share_win": {
-			"copy_button": "Kopiuj",
-			"copied_confirmation": "Skopiowane!",
-			"share": "Udostępnij",
-			"all_games": "Wszystkie gry",
-			"guess_type": {
-				"block": "blok",
-				"item": "przedmiot",
-				"mob": "moba"
-			},
-			"guess_line": {
-				"one": "Znalazłem #MCdle {{type}} z {{date}} w {{number}} próbie! {{emoji}}",
-				"many": "Znalazłem #MCdle {{type}} z {{date}} za {{number}} razem! {{emoji}}"
-			},
-			"short_guess_line": {
-				"intro": "Znalazłem #MCdle z {{date}}",
-				"one": "{{type}} w {{number}} próbie!",
-				"many": "{{type}} w {{number}} próbach",
-				"conjunction": " i "
-			}
-		},
-		"hints": {
-			"in_x_guesses": {
-				"one": "za {{number}} próbę!",
-				"many": "za {{number}} próby!"
-			},
-			"version": {
-				"description": "Wskazówka wersji wydania",
-				"solution": "Szukasz elementu {{version}} wersji!"
-			},
-			"letter": {
-				"description": "Wskazówka pierwszej litery",
-				"solution": "Rozwiązanie zaczyna się na literę {{letter}}..."
-			},
-			"image": {
-				"description": "Wskazówka przybliżonej kamery",
-				"solution": "Czy widzisz co się kryje na tym ośmiokrotnie przybliżonym zdjęciu?"
-			}
-		},
-		"toasts": {
-			"patchnotes": {
-				"live": "Są teraz na stronie! Sprawdź je!"
-			}
-		}
-	},
-	"blocks": {
-		"button": "Przycisk",
-		"door": "Drzwi",
-		"fence": "Płot",
-		"fence_gate": "Furtka",
-		"leaves": "Liście",
-		"log": "Pień",
-		"planks": "Deski",
-		"pressure_plate": "Płytka naciskowa",
-		"sapling": "Sadzonka",
-		"sign": "Tabliczka",
-		"slab": "Półblok",
-		"stairs": "Schody",
-		"trapdoor": "Klapa",
-		"wood": "Drewno",
-		"activator_rail": "Tory aktywacyjne",
-		"flower": "Kwiatek",
-		"amethyst_block": "Blok ametystu",
-		"amethyst_cluster": "Kiełkujący ametyst",
-		"ancient_debris": "Pradawne zgliszcza",
-		"andesite": "Andezyt",
-		"wall": "Mur",
-		"anvil": "Kowadło",
-		"azalea": "Azalia",
-		"bamboo": "Bambus",
-		"bamboo_block": "Blok bambusu",
-		"bamboo_mosaic": "Bambusowa mozaika",
-		"barrel": "Beczka",
-		"barrier": "Bariera",
-		"basalt": "Bazalt",
-		"beacon": "Beacon",
-		"bedrock": "Skała macierzysta",
-		"bee_nest": "Gniazdo pszczół",
-		"beehive": "Ul",
-		"beetroots": "Buraki",
-		"bell": "Dzwon",
-		"big_dripleaf": "Wielki spadkoliść",
-		"banner": "Sztandar",
-		"bed": "Łóżko",
-		"candle": "Świeca",
-		"carpet": "Dywan",
-		"concrete": "Beton",
-		"concrete_powder": "Cement",
-		"glazed_terracotta": "Glazurowana terakota",
-		"shulker_box": "Shulkerowa skrzynia",
-		"glass": "Szkło",
-		"glass_pane": "Szyba",
-		"terracotta": "Terakota",
-		"wool": "Wełna",
-		"blackstone": "Czernit",
-		"blast_furnace": "Piec hutniczy",
-		"blue_ice": "Niebieski lód",
-		"bone_block": "Blok kości",
-		"bookshelf": "Biblioteczka",
-		"coral": "Koralowiec",
-		"coral_block": "Blok koralowca",
-		"coral_fan": "Wachlarz koralowca",
-		"brewing_stand": "Statyw alchemiczny",
-		"bricks": "Cegły",
-		"mushroom": "Grzyb",
-		"mushroom_block": "Blok grzyba",
-		"bush": "Krzew",
-		"cactus": "Kaktus",
-		"cactus_flower": "Kwiat kaktusa",
-		"cake": "Ciasto",
-		"calcite": "Kalcyt",
-		"calibrated_sculk_sensor": "Skalibrowany sculkowy czujnik",
-		"campfire": "Ognisko",
-		"carrots": "Marchewki",
-		"cartography_table": "Stół kartograficzny",
-		"cauldron": "Kocioł",
-		"cave_vines": "Jaskiniowe pnącza",
-		"chain": "Łańcuch",
-		"chest": "Skrzynia",
-		"chiseled_bookshelf": "Rzeźbiona biblioteczka",
-		"chorus_flower": "Kwiat chorusu",
-		"chorus_plant": "Łodyga chorusu",
-		"clay": "Glina",
-		"coal_block": "Blok węgla",
-		"coal_ore": "Złoże węgla",
-		"coarse_dirt": "Twarda ziemia",
-		"cobbled_deepslate": "Łupkowy bruk",
-		"cobblestone": "Bruk",
-		"cobweb": "Pajęczyna",
-		"cocoa": "Kakao",
-		"command_block": "Blok poleceń",
-		"comparator": "Komparator redstone",
-		"composter": "Kompostownik",
-		"conduit": "Przewodnia",
-		"copper_block": "Blok miedzi",
-		"copper_bulb": "Miedziana lampa",
-		"copper_door": "Miedziane drzwi",
-		"copper_grate": "Miedziana krata",
-		"copper_ore": "Złożę miedzi",
-		"copper_trapdoor": "Miedziana klapa",
-		"crafter": "Wytwarzacz",
-		"crafting_table": "Stół rzemieślniczy",
-		"creaking_heart": "Trzeszczące serce",
-		"head": "Głowa",
-		"fungus": "Grzyb",
-		"nylium": "Nylium",
-		"roots": "Korzenie",
-		"crying_obsidian": "Płaczący obsydian",
-		"daylight_detector": "Detektor światła dziennego",
-		"dead_bush": "Uschnięty krzak",
-		"decorated_pot": "Dekorowany garniec",
-		"deepslate": "Deepslate",
-		"detector_rail": "Tory z czujnikiem",
-		"diamond_block": "Blok diamentu",
-		"diamond_ore": "Złoże diamentu",
-		"diorite": "Dioryt",
-		"dirt": "Ziemia",
-		"dirt_path": "Ścieżka",
-		"dispenser": "Dozownik",
-		"dragon_egg": "Smocze jajo",
-		"dried_ghast": "Wyschnięty ghast",
-		"dried_kelp_block": "Blok suszonych wodorostów",
-		"dripstone_block": "Blok nacieku",
-		"dropper": "Podajnik",
-		"emerald_block": "Blok szmaragdu",
-		"emerald_ore": "Złoże szmaragdu",
-		"enchanting_table": "Stół do zaklinania",
-		"end_portal_frame": "Rama portalu do Endu",
-		"end_rod": "Endowy słupek",
-		"end_stone": "Kamień Endu",
-		"end_stone_bricks": "Endowe kamienne cegły",
-		"ender_chest": "Skrzynia Endu",
-		"eyeblossom": "Zerkwiat",
-		"farmland": "Pole uprawne",
-		"fern": "Paproć",
-		"fire": "Ogień",
-		"firefly_bush": "Krzew świetlików",
-		"fletching_table": "Stół łuczarski",
-		"flower_pot": "Doniczka",
-		"frogspawn": "Żabi skrzek",
-		"furnace": "Piec",
-		"glow_lichen": "Świecący porost",
-		"glowstone": "Jasnogłaz",
-		"gold_block": "Blok złota",
-		"gold_ore": "Złoże złota",
-		"granite": "Granit",
-		"grass_block": "Blok trawy",
-		"gravel": "Żwir",
-		"grindstone": "Kamień szlifierski",
-		"hanging_roots": "Zwisające korzenie",
-		"hay_block": "Snop siana",
-		"heavy_core": "Ciężki rdzeń",
-		"heavy_weighted_pressure_plate": "Ciężka wagowa płytka naciskowa",
-		"honey_block": "Blok miodu",
-		"honeycomb_block": "Blok plastra miodu",
-		"hopper": "Lej",
-		"ice": "Lód",
-		"infested_block": "Zarobaczony kamień",
-		"iron_bars": "Żelazne kraty",
-		"iron_block": "Blok żelaza",
-		"iron_door": "Żelazne drzwi",
-		"iron_ore": " Złoże żelaza",
-		"iron_trapdoor": "Żelazna klapa",
-		"jack_o_lantern": "Latarnia dyniowa",
-		"jigsaw": "Blok konstrukcyjny",
-		"jukebox": "Szafa grająca",
-		"kelp": "Wodorost",
-		"ladder": "Drabina",
-		"lantern": "Latarenka",
-		"lapis_block": "Blok lazurytu",
-		"lapis_ore": "Złoże lazurytu",
-		"leaf_litter": "Ściółka",
-		"lectern": "Pulpit",
-		"lever": "Dźwignia",
-		"light": "Światło",
-		"lightning_rod": "Piorunochron",
-		"lily_pad": "Lilia wodna",
-		"lodestone": "Magnetyt",
-		"loom": "Krosno",
-		"magma_block": "Blok magmy",
-		"mangrove_propagule": "Siewka namorzynu",
-		"mangrove_roots": "Namorzynowe korzenie",
-		"melon": "Arbuz",
-		"melon_stem": "Łodyga arbuza",
-		"moss_block": "Blok mchu",
-		"moss_carpet": "Warstwa mchu",
-		"mossy_cobblestone": "Zamszony bruk",
-		"mud": "Błoto",
-		"mud_bricks": "Błotne cegły",
-		"muddy_mangrove_roots": "Zabłocone namorzynowe korzenie",
-		"mycelium": "Grzybnia",
-		"nether_bricks": "Netherowe cegły",
-		"nether_gold_ore": "Netherowe złoże złota",
-		"nether_quartz_ore": "Złoże netherowego kwarcu",
-		"nether_sprouts": "Netherowe kiełki",
-		"nether_wart": "Netherowa brodawka",
-		"nether_wart_block": "Blok netherowych brodawek",
-		"netherite_block": "Blok netherytu",
-		"netherrack": "Netherrack",
-		"note_block": "Blok dźwiękowy",
-		"observer": "Detektor",
-		"obsidian": "Obsydian",
-		"froglight": "Żabia lampa",
-		"packed_ice": "Zbity lód",
-		"packed_mud": "Utwardzone błoto",
-		"pale_hanging_moss": "Zwisający blady mech",
-		"pale_moss_block": "Blok bladego mchu",
-		"pale_moss_carpet": "Warstwa bladego mchu",
-		"petrified_oak_slab": "Skamieniała dębowa płyta",
-		"pink_petals": "Różowe kwiatki",
-		"piston": "Tłok",
-		"pitcher_crop": "Plon dzbanecznika",
-		"pitcher_plant": "Dzbanecznik",
-		"podzol": "Bielica",
-		"pointed_dripstone": "Spiczasty naciek",
-		"polished_blackstone": "Wypolerowany czernit",
-		"potatoes": "Ziemniaki",
-		"powder_snow": "Sypki śnieg",
-		"powered_rail": "Zasilane tory",
-		"prismarine": "Pryzmaryn",
-		"pumpkin": "Dynia",
-		"pumpkin_stem": "Łodyga dyni",
-		"purpur_block": "Blok purpuru",
-		"quartz_block": "Blok kwarcu",
-		"rail": "Tory",
-		"raw_copper_block": "Blok rudy miedzi",
-		"raw_gold_block": "Blok surowego złota",
-		"raw_iron_block": "Blok rudy żelaza",
-		"redstone_block": "Blok redstone",
-		"redstone_lamp": "Lampa redstone",
-		"redstone_ore": "Złoże redstone",
-		"redstone_torch": "Pochodnia redstone",
-		"redstone_wire": "Przewód redstone",
-		"reinforced_deepslate": "Zbrojony łupek",
-		"repeater": "Przekaźnik redstone",
-		"resin_block": "Blok żywicy",
-		"resin_bricks": "Żywicowe cegły",
-		"resin_clump": "Gruda żywicy",
-		"respawn_anchor": "Kotwica odrodzenia",
-		"rooted_dirt": "Zakorzeniona ziemia",
-		"sand": "Piasek",
-		"sandstone": "Piaskowiec",
-		"scaffolding": "Rusztowanie",
-		"sculk": "Sculk",
-		"sculk_catalyst": "Sculkowy katalizator",
-		"sculk_sensor": "Sculkowy czujnik",
-		"sculk_shrieker": "Sculkowe wrzeszczydło",
-		"sculk_vein": "Żyły sculku",
-		"sea_lantern": "Latarnia morska",
-		"sea_pickle": "Iskrzyłuda",
-		"seagrass": "Trawa morska",
-		"dry_grass": "Niska sucha",
-		"short_grass": "Niska trawa",
-		"shroomlight": "Światłogrzyb",
-		"slime_block": "Blok szlamu",
-		"small_dripleaf": "Mały spadkoliść",
-		"smithing_table": "Stół kowalski",
-		"smoker": "Wędzarka",
-		"smooth_quartz": "Gładki blok kwarcu",
-		"smooth_stone": "Gładki kamień",
-		"sniffer_egg": "Jajo niuchacza",
-		"snow": "Śnieg",
-		"snow_block": "Blok śniegu",
-		"soul_sand": "Piasek dusz",
-		"soul_soil": "Gleba dusz",
-		"spawner": "Przyzywacz potworów",
-		"sponge": "Gąbka",
-		"spore_blossom": "Pylikwiat",
-		"stone": "Kamień",
-		"stone_bricks": "Kamienne cegły",
-		"stonecutter": "Przecinarka",
-		"structure_block": "Blok struktur",
-		"structure_void": "Pustka strukturalna",
-		"sugar_cane": "Trzcina cukrowa",
-		"suspicious_gravel": "Podejrzany żwir",
-		"sweet_berry_bush": "Krzew słodkich jagód",
-		"target": "Tarcza strzelecka",
-		"test_block": "Blok testowy",
-		"test_instance_block": "Blok instancji testowej",
-		"tinted_glass": "Przyciemnione szkło",
-		"tnt": "TNT",
-		"torch": "Pochodnia",
-		"torchflower": "Ognisty kwiat",
-		"trapped_chest": "Skrzynia-pułapka",
-		"trial_spawner": "Przyzywacz prób",
-		"tripwire": "Linka",
-		"tripwire_hook": "Zaczep na linkę",
-		"tuff": "Tuf",
-		"turtle_egg": "Żółwie jajko",
-		"twisting_vines": "Spaczone pnącza",
-		"vault": "Skarbiec",
-		"vine": "Pnącza",
-		"warped_wart_block": "Blok spaczonych brodawek",
-		"weeping_vines": "Płaczące pnącza",
-		"wheat": "Pszenica",
-		"wildflowers": "Polne kwiaty",
-		"wither_rose": "Witherowa róża",
-		"shelf": "Akacjowa półka TODO",
-		"copper_chest": "Miedziana skrzynia",
-		"copper_golem_statue": "Posąg miedzianego golema",
-		"golden_dandelion": "Złoty mlecz",
-		"cinnabar": "Cynober",
-		"sulfur": "Siarka",
-		"sulfur_spike": "Siarkowy kolec",
-		"shelf_mushroom": "Huba",
-		"straw_bed": "Słomiane łóżko",
-		"snow_bricks": "Śnieżne cegły",
-		"icicle": "Sopel",
-		"ice_crystal": "Lodowy kryształ",
-		"chiseled_soulshale": "Rzeźbiony duszołupek"
-	},
-	"items": {
-		"boat": "Łódka",
-		"chest_boat": "Łódka ze skrzynią",
-		"spawn_egg": "Jajo przyzywające",
-		"amethyst_shard": "Odłamek ametystu",
-		"pottery_sherd": "Odłamek ceramiki",
-		"apple": "Jabłko",
-		"armadillo_scute": "Tarczka pancernika",
-		"armor_stand": "Stojak na zbroję",
-		"arrow": "Strzała",
-		"aquatic_mob_bucket": "Wiadro z rybą/axolotlem",
-		"baked_potato": "Pieczony ziemniak",
-		"beef": "Surowa wołowina",
-		"beetroot": "Burak",
-		"beetroot_seeds": "Nasiona buraka",
-		"beetroot_soup": "Barszcz czerwony",
-		"blaze_powder": "Płomienny proszek",
-		"blaze_rod": "Płomienna różdżka",
-		"bone": "Kość",
-		"bone_meal": "Mączka kostna",
-		"book": "Książka",
-		"bow": "Łuk",
-		"bowl": "Miska",
-		"bread": "Chleb",
-		"breeze_rod": "Wichrowa różdżka",
-		"brick": "Cegła",
-		"brush": "Pędzel",
-		"bucket": "Wiadro",
-		"bundle": "Sakwa",
-		"carrot": "Marchewka",
-		"carrot_on_a_stick": "Marchewka na patyku",
-		"charcoal": "Węgiel drzewny",
-		"chest_minecart": "Wagonik ze skrzynią",
-		"chicken": "Surowy kurczak",
-		"chorus_fruit": "Owoc refrenusu",
-		"clay_ball": "Kulka gliny",
-		"clock": "Zegar",
-		"coal": "Węgiel",
-		"armor_trim_smithing_template": "Szablon kowalski",
-		"cocoa_beans": "Ziarna kakaowe",
-		"cod": "Surowy dorsz",
-		"command_block_minecart": "Wagonik z blokiem poleceń",
-		"compass": "Kompas",
-		"cooked_beef": "Pieczona wołowina",
-		"cooked_chicken": "Pieczony kurczak",
-		"cooked_cod": "Pieczony dorsz",
-		"cooked_mutton": "Pieczona baranina",
-		"cooked_porkchop": "Pieczona wieprzowina",
-		"cooked_rabbit": "Pieczony królik",
-		"cooked_salmon": "Pieczony łosoś",
-		"cookie": "Ciastko",
-		"copper_ingot": "Sztabka miedzi",
-		"banner_pattern": "Wzór sztandaru",
-		"crossbow": "Kusza",
-		"debug_stick": "Patyk debugujący",
-		"diamond": "Diament",
-		"dye": "Barwnik",
-		"axe": "Siekiera",
-		"boots": "Buty",
-		"chestplate": "Napierśnik",
-		"helmet": "Hełm",
-		"hoe": "Motyka",
-		"horse_armor": "Zbroja końska",
-		"leggings": "Nogawice",
-		"pickaxe": "Kilof",
-		"shovel": "Łopata",
-		"sword": "Miecz",
-		"disc_fragment": "Fragment płyty",
-		"dragon_breath": "Oddech smoka",
-		"dried_kelp": "Suszony wodorost",
-		"echo_shard": "Odłamek echa",
-		"egg": "Jajko",
-		"elytra": "Elytry",
-		"emerald": "Szmaragd",
-		"enchanted_book": "Zaklęta książka",
-		"enchanted_golden_apple": "Zaklęte złote jabłko",
-		"end_crystal": "Kryształ Endu",
-		"ender_eye": "Oko Endera",
-		"ender_pearl": "Enderperła",
-		"experience_bottle": "Zaklęta butelka",
-		"feather": "Pióro",
-		"fermented_spider_eye": "Sfermentowane oko pająka",
-		"fire_charge": "Ognista kula",
-		"firework_rocket": "Fajerwerk",
-		"firework_star": "Gwiazdka pirotechniczna",
-		"fishing_rod": "Wędka",
-		"flint": "Krzemień",
-		"flint_and_steel": "Krzesiwo",
-		"furnace_minecart": "Napędzany wagonik",
-		"ghast_tear": "Łza ghasta",
-		"glass_bottle": "Szklana butelka",
-		"glistering_melon_slice": "Kawałek lśniącego arbuza",
-		"glow_berries": "Świecące jagody",
-		"glow_ink_sac": "Torbiel ze świecącym atramentem",
-		"glowstone_dust": "Jasnopył",
-		"goat_horn": "Kozi róg",
-		"gold_ingot": "Sztabka złota",
-		"gold_nugget": "Bryłka złota",
-		"golden_apple": "Złote jabłko",
-		"golden_carrot": "Złota marchewka",
-		"gunpowder": "Proch",
-		"harness": "Uprząż",
-		"heart_of_the_sea": "Serce oceanu",
-		"honey_bottle": "Butelka miodu",
-		"honeycomb": "Plaster miodu",
-		"hopper_minecart": "Wagonik z lejem",
-		"ink_sac": "Torbiel z atramentem",
-		"iron_ingot": "Sztabka żelaza",
-		"iron_nugget": "Bryłka żelaza",
-		"item_frame": "Ramka na przedmiot",
-		"knowledge_book": "Księga wiedzy",
-		"lapis_lazuli": "Lazuryt",
-		"lava_bucket": "Wiadro lawy",
-		"lead": "Smycz",
-		"leather": "Skóra",
-		"lingering_potion": "Trwała mikstura",
-		"mace": "Buzdygan",
-		"magma_cream": "Magmowy krem",
-		"map": "Mapa",
-		"melon_seeds": "Nasiona arbuza",
-		"melon_slice": "Kawałek arbuza",
-		"milk_bucket": "Wiadro mleka",
-		"minecart": "Wagonik",
-		"mushroom_stew": "Zupa grzybowa",
-		"music_disc": "Płyta muzyczna",
-		"mutton": "Surowa baranina",
-		"name_tag": "Znacznik",
-		"nautilus_shell": "Muszla łodzika",
-		"nether_brick": "Netherowa cegła",
-		"nether_star": "Netherowa gwiazda",
-		"nether_wart": "Netherowa brodawka",
-		"netherite_ingot": "Sztabka netherytu",
-		"netherite_scrap": "Odłamek netherytu",
-		"netherite_upgrade_smithing_template": "Szablon kowalski",
-		"ominous_bottle": "Złowieszcza butelka",
-		"painting": "Obraz",
-		"paper": "Papier",
-		"phantom_membrane": "Błona fantoma",
-		"pitcher_plant": "Dzbanecznik",
-		"pitcher_pod": "Strąk dzbanecznika",
-		"poisonous_potato": "Trujący ziemniak",
-		"popped_chorus_fruit": "Prażony owoc refrenusu",
-		"porkchop": "Surowa wieprzowina",
-		"potato": "Ziemniak",
-		"potion": "Mikstura",
-		"powder_snow_bucket": "Wiadro sypkiego śniegu",
-		"prismarine_crystals": "Kryształy pryzmarynu",
-		"prismarine_shard": "Odłamek pryzmarynu",
-		"pufferfish": "Rozdymka",
-		"pumpkin_pie": "Placek dyniowy",
-		"pumpkin_seeds": "Nasiona dyni",
-		"quartz": "Netherowy kwarc",
-		"rabbit": "Surowy królik",
-		"rabbit_foot": "Królicza łapka",
-		"rabbit_hide": "Królicza skóra",
-		"rabbit_stew": "Potrawka z królika",
-		"raw_copper": "Ruda miedzi",
-		"raw_gold": "Surowe złoto",
-		"raw_iron": "Ruda żelaza",
-		"recovery_compass": "Kompas powrotny",
-		"redstone": "Sproszkowany redstone",
-		"resin_brick": "Żywicowa cegła",
-		"rotten_flesh": "Zgniłe mięso",
-		"saddle": "Siodło",
-		"salmon": "Surowy łosoś",
-		"shears": "Nożyce",
-		"shield": "Tarcza",
-		"shulker_shell": "Skorupa shulkera",
-		"slime_ball": "Kula szlamu",
-		"snowball": "Śnieżka",
-		"spectral_arrow": "Widmowa strzała",
-		"spider_eye": "Oko pająka",
-		"splash_potion": "Mikstura miotana",
-		"spyglass": "Luneta",
-		"stick": "Patyk",
-		"string": "Nić",
-		"sugar": "Cukier",
-		"suspicious_stew": "Podejrzana potrawka",
-		"sweet_berries": "Słodkie jagody",
-		"tipped_arrow": "Strzała z miksturą",
-		"tnt_minecart": "Wagonik z TNT",
-		"torchflower_seeds": "Nasiona ognistego kwiatu",
-		"totem_of_undying": "Totem nieśmiertelności",
-		"trial_key": "Klucz próby",
-		"trident": "Trójząb",
-		"tropical_fish": "Ryba tropikalna",
-		"turtle_scute": "Tarczka żółwia",
-		"warped_fungus_on_a_stick": "Spaczony grzyb na patyku",
-		"water_bucket": "Wiadro wody",
-		"wheat": "Pszenica",
-		"wheat_seeds": "Nasiona pszenicy",
-		"wind_charge": "Wietrzna kula",
-		"wolf_armor": "Wilcza zbroja",
-		"writable_book": "Książka z piórem",
-		"written_book": "Zapisana książka",
-		"kelp": "Wodorost",
-		"copper_nugget": "Bryłka miedzi",
-		"spear": "Drewniana włócznia TODO",
-		"nautilus_armor": "Netherytowa zbroja łodzika TODO",
-		"bucket_of_sulfur_cube": "Wiadro z kostką siarki",
-		"cushion": "Czarna poduszka TODO",
-		"explorer_map": "Mapa eksploracyjna do bagien TODO",
-		"straw_bed": "Słomiane łóżko",
-		"ice_ball": "Kula lodu"
-	},
-	"mobs": {
-		"allay": "Otuszek",
-		"armadillo": "Pancernik",
-		"axolotl": "Aksolotl",
-		"bat": "Nietoperz",
-		"bee": "Pszczoła",
-		"blaze": "Płomyk",
-		"bogged": "Bagniak",
-		"breeze": "Wichrzyk",
-		"camel": "Wielbłąd",
-		"cat": "Kot",
-		"cave_spider": "Pająk jaskiniowy",
-		"chicken": "Kura",
-		"cod": "Dorsz",
-		"cow": "Krowa",
-		"creaking": "Trzeszcz",
-		"creeper": "Creeper",
-		"dolphin": "Delfin",
-		"donkey": "Osioł",
-		"drowned": "Utopiec",
-		"elder_guardian": "Prastrażnik",
-		"ender_dragon": "Smok Endu",
-		"enderman": "Enderman",
-		"endermite": "Endermit",
-		"evoker": "Przywoływacz",
-		"fox": "Lis",
-		"frog": "Żaba",
-		"ghast": "Ghast",
-		"giant": "Olbrzym",
-		"glow_squid": "Świecąca kałamarnica",
-		"goat": "Koza",
-		"guardian": "Strażnik",
-		"happy_ghast": "Wesoły ghast",
-		"hoglin": "Hoglin",
-		"horse": "Koń",
-		"husk": "Posuch",
-		"illusioner": "Iluzjoner",
-		"iron_golem": "Żelazny Golem",
-		"llama": "Lama",
-		"magma_cube": "Kostka magmy",
-		"mooshroom": "Mooshroom",
-		"mule": "Muł",
-		"ocelot": "Ocelot",
-		"panda": "Panda",
-		"parrot": "Papuga",
-		"phantom": "Fantom",
-		"pig": "Świnia",
-		"piglin": "Piglin",
-		"piglin_brute": "Piglin okrutnik",
-		"pillager": "Rozbójnik",
-		"polar_bear": "Niedźwiedź polarny",
-		"pufferfish": "Rozdymka",
-		"rabbit": "Królik",
-		"ravager": "Dewastator",
-		"salmon": "Łosoś",
-		"sheep": "Owca",
-		"shulker": "Shulker",
-		"silverfish": "Rybik cukrowy",
-		"skeleton": "Szkielet",
-		"skeleton_horse": "Koń-szkielet",
-		"slime": "Szlam",
-		"sniffer": "Niuchacz",
-		"snow_golem": "Śnieżny Golem",
-		"spider": "Pająk",
-		"squid": "Kałamarnica",
-		"stray": "Tułacz",
-		"strider": "Magmołaz",
-		"tadpole": "Kijanka",
-		"tropical_fish": "Ryba tropikalna",
-		"turtle": "Żółw",
-		"vex": "Dręczyciel",
-		"villager": "Osadnik",
-		"vindicator": "Obrońca",
-		"wandering_trader": "Wędrowny handlarz",
-		"warden": "Nadzorca",
-		"witch": "Wiedźma",
-		"wither": "Wither",
-		"wither_skeleton": "Witherowy szkielet",
-		"wolf": "Wilk",
-		"zoglin": "Zoglin",
-		"zombie": "Zombie",
-		"zombie_horse": "Koń-zombie",
-		"zombie_villager": "Osadnik-zombie",
-		"zombified_piglin": "Zzombifikowany piglin",
-		"copper_golem": "Miedziany golem",
-		"camel_husk": "Wielbłąd-posuch",
-		"nautilus": "Łodzik",
-		"parched": "Oschlak",
-		"zombie_nautilus": "Łodzik-zombie",
-		"sulfur_cube": "Kostka siarki",
-		"frostbite": "Zmarzlak",
-		"ice_ball": "Kula lodu"
-	}
+  "footer": {
+    "links": {
+      "cookie": {
+        "title": "Polityka plików Cookies"
+      },
+      "patchnotes": {
+        "title": "Aktualizacje"
+      }
+    },
+    "about": {
+      "title": "O grze",
+      "button_title": "O grze",
+      "intro": "Mcdle to gra logiczna w stylu Wordle, oparta na zawartości Minecrafta. Każdego dnia wybierany jest nowy blok, przedmiot i mob, a Twoim zadaniem jest odgadnąć, co to takiego. Wracaj codziennie, aby budować serię zwycięstw! Dostępne są funkcje udostępniania w mediach społecznościowych, dzięki którym możesz dzielić się wygranymi i seriami zwycięstw ze znajomymi!",
+      "help_pointer": "Nie wiesz, jak grać? Na każdej stronie gry, pod tytułem, znajduje się ikona ?, która otwiera menu pomocy z przykładami i szczegółowym opisem aktualnego trybu gry.",
+      "suggestions": {
+        "title": "Sugestie/Błędy",
+        "description": {
+          "pre_link": "Zajmuję się większością sugestii oraz obsługą zgłoszeń błędów i problemów na ",
+          "link": "Discordzie",
+          "post_link": ", Dołącz do nas i zostań na dłużej (mamy arbuzy!). Mamy też kanały do omawiania dzisiejszych quizów i dzielenia się seriami zwycięstw!"
+        }
+      },
+      "support": {
+        "title": "Wsparcie",
+        "description": {
+          "pre_link": "Jeśli chciałbyś wspomóc projekt (np. pomóc opłacić domenę, wesprzeć dodawanie nowych funkcji itp.), wejdź na ",
+          "link": "Ko-fi",
+          "post_link": "!"
+        }
+      },
+      "credits": {
+        "title": "Podziękowania",
+        "description": {
+          "pre_link": "Dane do tej gry pochodzą z ",
+          "link": "Minecraft Wiki",
+          "post_link": ". Wiele obrazów również jest tam hostowanych, dlatego ogromne podziękowania dla twórców wiki za ich ciężką pracę przy utrzymywaniu jej w aktualnym stanie! MCdle nie jest powiązane z Mojang Studios ani przez nie wspierane czy sponsorowane. Oczywiście jednak opiera się na Minecrafcie i jest inspirowane grami Wordle oraz LoLdle."
+        },
+        "credit_list": {
+          "kineticraft": {
+            "pre_link": "Dziękujemy serwerowi ",
+            "link": "kineticraft.net",
+            "post_link": " za zdjęcie do tła!"
+          },
+          "vanilla_tweaks": {
+            "pre_link": "Dziekujemy ",
+            "link": "Vanilla Tweaks",
+            "post_link": " za ich tekstury łodyg melona oraz dyni"
+          },
+          "alldle": {
+            "post_link": "za umieszczenie MCdle na ich stronie!"
+          }
+        }
+      },
+      "version": {
+        "title": "MCdle",
+        "description": "Dzisiejsza gra to łamigłówka nr 1182! Każdego dnia o północy UTC gra wybiera nowy blok, przedmiot i moba."
+      },
+      "supporters": {
+        "title": "Wspierający",
+        "description": {
+          "pre_link": "Dziękuję moim wszystkim",
+          "post_link": " wspierającym!"
+        }
+      }
+    },
+    "disclaimer": "TO NIE JEST OFICJALNY PRODUKT MINECRAFT. NIE ZOSTAŁ ZATWIERDZONY PRZEZ MOJANG ANI MICROSOFT I NIE JEST Z NIMI POWIĄZANY"
+  },
+  "header": {
+    "settings": {
+      "headers": {
+        "mcdle": "MCdle",
+        "crafting_bee": "Crafting Bee",
+        "general": "Ogólne",
+        "guesser": "Moby, bloki i przedmioty"
+      },
+      "colorblind": {
+        "input_name": "Tryb dla daltonistów",
+        "label": "Tryb dla daltonistów"
+      },
+      "difficulty": {
+        "limit_guesses_6": {
+          "input_name": "Limitowane próby",
+          "label": "Limituje liczbę prób do 6"
+        },
+        "search": {
+          "game_knowledge": {
+            "input_name": "Wiedza o grze",
+            "label": "Wiedza o grze"
+          },
+          "logical": {
+            "input_name": "Logiczna",
+            "label": "Logiczna"
+          },
+          "showcase": {
+            "fallback": "Wybierz poziom trudności dla twoich wyszukiwań!",
+            "game_knowledge": {
+              "description": "Brak podpowiedzi podczas wyszukiwania, jesteś sam ze swoją wiedzą o grze!",
+              "image_alt": "Poziom trudności - Wiedza o grze"
+            },
+            "logical": {
+              "description": "Wyszukiwanie pokaże ci wszystkie dostępne informacje, robiąc z MCdle gre logiczną!",
+              "image_alt": "Poziom trudności - Gra logiczna"
+            }
+          },
+          "title": "Wyszukiwanie:"
+        },
+        "title": "Poziom trudności"
+      },
+      "streak": {
+        "label": "Wyświetl passę"
+      },
+      "keybinds": {
+        "title": "Skróty klawiszowe",
+        "binds": {
+          "crafting.selectHex.1": {
+            "name": "Wybierz heksagon nr. 1",
+            "description": "Wybierz #1"
+          },
+          "crafting.selectHex.2": {
+            "name": "Wybierz heksagon nr. 2",
+            "description": "Wybierz #2"
+          },
+          "crafting.selectHex.3": {
+            "name": "Wybierz heksagon nr. 3",
+            "description": "Wybierz #3"
+          },
+          "crafting.selectHex.4": {
+            "name": "Wybierz heksagon nr. 4",
+            "description": "Wybierz #4"
+          },
+          "crafting.selectHex.5": {
+            "name": "Wybierz heksagon nr. 5",
+            "description": "Wybierz #5"
+          },
+          "crafting.selectHex.6": {
+            "name": "Wybierz heksagon nr. 6",
+            "description": "Wybierz #6"
+          },
+          "crafting.selectHex.7": {
+            "name": "Wybierz heksagon nr. 7",
+            "description": "Wybierz #7"
+          },
+          "crafting.grid.nav.up": {
+            "name": "Siatka craftingu: w górę",
+            "description": "Przesuń selektor w górę w siatce craftingu"
+          },
+          "crafting.grid.nav.down": {
+            "name": "Siatka craftingu: w dół",
+            "description": "Przesuń selektor w dół w siatce craftingu"
+          },
+          "crafting.grid.nav.left": {
+            "name": "Siatka craftingu: w lewo",
+            "description": "Przesuń selektor w lewo w siatce craftingu"
+          },
+          "crafting.grid.nav.right": {
+            "name": "Siatka craftingu: w prawo",
+            "description": "Przesuń selektor w prawo w siatce craftingu"
+          },
+          "crafting.grid.placeItem": {
+            "name": "Umieść przedmiot w siatce",
+            "description": "Umieść wybrany przedmiot w siatce craftingu"
+          },
+          "crafting.grid.craftItem": {
+            "name": "Wykonaj przedmiot",
+            "description": "Wykonaj przedmiot z pola wyniku craftingu"
+          },
+          "crafting.grid.deleteItem": {
+            "name": "Usuń przedmiot z siatki",
+            "description": "Usuń przedmiot z siatki craftingu"
+          },
+          "crafting.grid.clear": {
+            "name": "Wyczyść siatkę craftingu",
+            "description": "Wyczyść siatkę craftingu"
+          },
+          "crafting.grid.clearImmediate": {
+            "name": "Wyczyść siatkę natychmiast",
+            "description": "Natychmiast wyczyść siatkę craftingu bez potwierdzenia"
+          },
+          "crafting.randomize": {
+            "name": "Zagraj w losową grę",
+            "description": "Wylosuj 7 przedmiotów do gry"
+          }
+        }
+      },
+      "settings_button": {
+        "image_alt": "Przycisk ustawień",
+        "tooltip": "Ustawienia"
+      },
+      "title": "Ustawienia"
+    },
+    "language": {
+      "title": "Język",
+      "tooltip": "Język",
+      "description": {
+        "pre_link": "MCdle oficjalnie wspiera język Angielski i Niemiecki, ale dzięki społeczności inne języki są dostępne za pośrednictwem",
+        "link": "Github",
+        "post_link": ". Nie ma gwarancji, że nieoficjalne tłumaczenia są aktualne lub poprawne, więc jeśli znajdziesz jakieś błędy, śmiało otwórz pull request!"
+      }
+    }
+  },
+  "pages": {
+    "404": {
+      "compass_alt": "Kompas Gif",
+      "message": "Błąd 404: Trafiłeś na ślepy zaułek w tej jaskini...",
+      "return_message": "Weź kompas, żeby wrócić do domu!"
+    },
+    "index": {
+      "header": "Wybierz tryb gry",
+      "links": {
+        "blocks": {
+          "image_alt": "Ikona bloku",
+          "subtitle": "Zgadnij dzisiejszy block z minecraft",
+          "title": "Bloki"
+        },
+        "items": {
+          "image_alt": "Ikona przedmiotu",
+          "subtitle": "Zgadnij dzisiejszy przedmiot z minecraft",
+          "title": "Przedmioty"
+        },
+        "mobs": {
+          "image_alt": "Ikona bytu",
+          "subtitle": "Zgadnij dzisiejszego moba z minecraft",
+          "title": "Moby"
+        },
+        "crafting": {
+          "image_alt": "Ikona Crafting Bee",
+          "subtitle": "Znasz wszystkie receptury na pamięć?",
+          "title": "Crafting Bee"
+        },
+        "goal": {
+          "title": "Bestiariusz MCdle",
+          "image_alt": "Ikona celu"
+        },
+        "bestiary": {
+          "title": "Bestiariusz",
+          "image_alt": "Ikona Bestiariusza",
+          "subtitle": "Śledź swój postęp i rozpocznij kolekcję! Możesz filtrować to, co już odkryłeś!"
+        },
+        "kineticraft": {
+          "title": "Graj w nieskończoność na kineticraft.net",
+          "image_alt": "Ikona Kineticraft",
+          "subtitle": "W tryby Mob, Blok, oraz Przedmiot możesz grać bez przerwy, ale musisz je znaleźć na świecie (/mcdle)!"
+        }
+      }
+    },
+    "generic": {
+      "game": {
+        "complete_support": {
+          "start": "Jeśli podoba ci się MCdle, zastanów się nad wsparciem projektu na",
+          "end": "!"
+        },
+        "see_in_bestiary": "Sprawdź to w bestiariuszu!"
+      }
+    },
+    "block": {
+      "title": "Tryb gry: Zgadnij dzisiejszy Blok!",
+      "sub_title_menus": {
+        "stats": {
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
+        },
+        "streak": {
+          "title": "Przenieś postęp",
+          "tooltip": "Passa Zwycięstw"
+        },
+        "help": {
+          "tooltip": "Jak grać"
+        },
+        "bestiary": {
+          "tooltip": "Bestiariusz"
+        }
+      },
+      "table": {
+        "header": {
+          "title": "Block",
+          "initial_release": "Wydanie",
+          "stack_size": "Stackowanie",
+          "tool": "Narzędzie(-a)",
+          "blast_resistance": "Odporność na wy<wbr>buchy",
+          "hardness": "Twardość",
+          "flammable": "Łatwo<wbr>palny",
+          "transparent": "Preź<wbr>roczysty",
+          "full_block": "Pełny blok"
+        },
+        "data": {
+          "tool": {
+            "any_tool": "Dowolne",
+            "axe": "Siekiera",
+            "pickaxe": "Kilof",
+            "hoe": "Motyka",
+            "shears": "Nożyce",
+            "sword": "Miecz",
+            "none": "Brak",
+            "shovel": "Łopata",
+            "bucket": "Wiadro",
+            "brush": "Pędzel"
+          },
+          "states": {
+            "yes": "Tak",
+            "no": "Nie",
+            "partial": "Częściowo"
+          }
+        }
+      },
+      "loose": {
+        "title": "Nie udało Ci się odkryć dzisiejszego bloku",
+        "subtitle": "Powodzenia jutro! (albo wyłącz limit prób w ustawieniach)"
+      },
+      "win": {
+        "title": "Odkryłeś blok!",
+        "subtitle": "Dzisiejszym blokiem był {{name}}!"
+      },
+      "intro": {
+        "description": "Zgadnij dziejszy Minecraftowy blok!",
+        "start_help": "Zacznij pisać, aby zacząć!"
+      },
+      "limited_attempts": {
+        "warning": {
+          "zero": "Zostało {{remaining}} prób!",
+          "one": "Została {{remaining}} próba!",
+          "two-four": "Zostały {{remaining}} próby!",
+          "many": "Zostało {{remaining}} prób!"
+        }
+      },
+      "search": {
+        "placeholder": {
+          "initial": "Szukaj bloku",
+          "new_tomorrow": "Nowy blok jutro!",
+          "no_more_guesses": "Skończyły ci się próby!"
+        },
+        "submit": {
+          "aria_label": "Spróbuj ten blok!"
+        },
+        "ambiguous_result": {
+          "description": "Znaleziono identyczny blok! Reszta niepoprawnych identycznych bloków będzie przekreślona na czerwono.",
+          "image_alt": "Łowca skarbów – o włos od porażki"
+        }
+      },
+      "midnight_timer": {
+        "next_thing": "Odśwież stronę, aby zobaczyć następny!",
+        "next_in": "Następny blok za {{time}}"
+      },
+      "yesterday_info": {
+        "description": "Wczorajszym blokiem był {{name}}!"
+      },
+      "next_game": {
+        "name": "Blok",
+        "description": "Zgadniesz dzisiejszy blok?"
+      },
+      "quick_help": {
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj",
+        "tooltip": "Jak grać",
+        "click_here": "pod logiem MCdle lub kliknij tutaj!”"
+      },
+      "help": {
+        "title": "Jak grać?",
+        "intro": {
+          "goal": "Celem tej gry jest zgadnięcie bloku z Minecrafta. Każdego dnia nowy blok jest wybrany, a odgadując blok dzień po dniu możesz odblokować passę!",
+          "enter_guesses": "Zacznij poprzez wpisanie nazwy dowlonego bloku w polu wyszukiwania. Podczas wpisywania pojawi się do 10 wyników. Kliknij któryś z tych bloków albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego bloku zostaną porównane z dzisiejszym blokiem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
+        },
+        "example": {
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym blokiem.",
+          "table_interpretation_1": "Dowiedzieliśmy się, że ten blok, tak jak większość innych, układa się w stosy do 64 sztuk i nie jest łatwopalny. Nie został dodany w wersji pre-alpha i nie da się go wykopać kilofem. Spróbujmy więc innego, nowszego bloku.",
+          "table_interpretation_2": "Znamy już wersję bloku! Czas poszukać bloku dodanego w Becie 1.8. Dodatkowo mamy częściowe trafienie w narzędziu, więc blok można zniszczyć siekierą i jeszcze jakimś innym narzędziem. Poza tym blok nie jest ani przezroczysty („Tak”), ani nieprzezroczysty („Nie”), więc musi być częściowo przezroczysty. Poszukajmy bloku, który spełnia wszystkie te warunki.",
+          "table_interpretation_3": "Udało się! Okazało się, że to blok arbuza, co za przysmak!"
+        },
+        "partial_matches": {
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. Narzędzia). Jeśli wybrany przez Ciebie blok można zniszczyć co najmniej jednym narzędziem, które pasuje do szukanego bloku, otrzymasz częściowe trafienie. Oto przykład dla liści:"
+        },
+        "tips": {
+          "title": "Wskazówki",
+          "not_all_blocks": "MCdle nie zawiera każdego rodzaju bloku. Wszystkie kolorowe warianty betonu, terakoty, wełny itp. zostały połączone w jeden reprezentatywny blok, np. „Beton” lub „Wełna”. Dotyczy to też różnych rodzajów drewna, murków, schodków itd.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję bloku, możesz na wiki sprawdzić, jakie bloki zostały dodane w tej wersji, co znacznie zawęzi poszukiwania."
+        }
+      }
+    },
+    "item": {
+      "title": "Tryb gry: Zgadnij dzisiejszy przedmiot!",
+      "sub_title_menus": {
+        "stats": {
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
+        },
+        "streak": {
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
+        },
+        "help": {
+          "tooltip": "Jak grać"
+        },
+        "bestiary": {
+          "tooltip": "Bestiariusz"
+        }
+      },
+      "table": {
+        "header": {
+          "title": "Przedmiot",
+          "initial_release": "Wydanie",
+          "stack_size": "Rozmiar stosu",
+          "rarity": "Rzadkość",
+          "inventory_categories": "Kategoria w ekwipunku kreatywnym",
+          "renewable": "Odnawialny",
+          "usage": "Liczba zastosowań",
+          "source": "Liczba źródeł",
+          "recipe": "Receptura",
+          "loot": "Łup"
+        },
+        "data": {
+          "rarity": {
+            "common": "Pospolity",
+            "uncommon": "Niepospolity",
+            "rare": "Rzadki",
+            "epic": "Epicki",
+            "mixed": "Mieszany"
+          },
+          "inventory_category": {
+            "tools_and_utilities": "Narzędzia i przedmioty użytkowe",
+            "redstone_blocks": "Bloki czerwonego kamienia",
+            "functional_blocks": "Bloki funkcjonalne",
+            "natural_blocks": "Bloki naturalne",
+            "ingredients": "Składniki",
+            "combat": "Walka",
+            "food_and_drinks": "Jedzenie i napoje",
+            "none": "Brak",
+            "spawn_eggs": "Jajka przywołujące",
+            "operator_utilities": "Narzędzia operatora"
+          },
+          "recipe": {
+            "crafting_table": "Stół rzemieślniczy",
+            "furnace": "Piec",
+            "brewing_stand": "Statyw alchemiczny",
+            "none": "Brak"
+          },
+          "loot": {
+            "container": "Pojemnik",
+            "mob": "Mob",
+            "fishing": "Wędkowanie",
+            "trading": "Handel",
+            "none": "Brak"
+          }
+        }
+      },
+      "loose": {
+        "title": "Nie udało Ci się odkryć dzisiejszego przedmiotu",
+        "subtitle": "Może jutro się uda! (albo wyłącz limit prób w ustawieniach)"
+      },
+      "win": {
+        "title": "Przedmiot odkryty!",
+        "subtitle": "Dzisiejszy przedmiot to {{name}}!"
+      },
+      "intro": {
+        "description": "Zgadnij dzisiejszy przedmiot z Minecrafta!",
+        "start_help": "Wpisz poniżej, aby zacząć!"
+      },
+      "limited_attempts": {
+        "warning": {
+          "zero": "Pozostało {{remaining}} prób!",
+          "one": "Pozostała {{remaining}} próba!",
+          "two-four": "Pozostały {{remaining}} próby!",
+          "many": "Pozostało {{remaining}} prób!"
+        }
+      },
+      "search": {
+        "placeholder": {
+          "initial": "Wyszukaj przedmiot",
+          "new_tomorrow": "Nowy przedmiot jutro!",
+          "no_more_guesses": "Skończyły się próby!"
+        },
+        "submit": {
+          "aria_label": "Wypróbuj ten przedmiot"
+        },
+        "ambiguous_result": {
+          "description": "Znaleziono niejednoznaczny przedmiot! Kolejne błędne niejednoznaczne przedmioty zostaną przekreślone na czerwono.",
+          "image_alt": "Łowca skarbów – niewiele brakowało"
+        }
+      },
+      "midnight_timer": {
+        "next_thing": "Odśwież stronę, aby zobaczyć następny!",
+        "next_in": "Następny przedmiot za {{time}}"
+      },
+      "yesterday_info": {
+        "description": "Wczorajszy przedmiot to {{name}}!"
+      },
+      "next_game": {
+        "name": "Przedmioty",
+        "description": "Gotowy zgadnąć też dzisiejszy przedmiot?"
+      },
+      "quick_help": {
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj ikony",
+        "tooltip": "Jak grać",
+        "click_here": "pod tytułem gry albo kliknij tutaj!"
+      },
+      "help": {
+        "title": "Jak grać",
+        "intro": {
+          "goal": "Celem gry jest odgadnięcie przedmiotu z Minecrafta. Każdego dnia wybierany jest nowy przedmiot, a odgadując przedmiot dnia dzień po dniu, możesz zbudować serię zwycięstw.",
+          "enter_guesses": "Zacznij od wpisania nazwy dowolnego przedmiotu w pole wyszukiwania. Na podstawie wpisanego tekstu pojawi się do 10 wyników. Kliknij któryś z tych przedmiotów albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego przedmiotu zostaną porównane z dzisiejszym przedmiotem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
+        },
+        "example": {
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym przedmiotem.",
+          "table_interpretation_1": "Dowiedzieliśmy się, że ten przedmiot, tak jak większość innych, układa się w stosy do 64 sztuk. Jest nowszy niż Beta 1.2, ma pospolitą rzadkość, jest odnawialny, nie można go wytworzyć, nie znajdziemy go w pojemnikach ani nie zdobędziemy w handlu. Jego kategoria w ekwipunku mówi nam, że nie szukamy przedmiotu z kategorii „Składniki”. Spróbujmy innego przedmiotu.",
+          "table_interpretation_2": "Znamy już wersję przedmiotu! Czas poszukać przedmiotu dodanego w Becie 1.8, który należy do kategorii „Jedzenie i napoje” w ekwipunku kreatywnym. Wiemy też, że nie można go zdobyć z receptury rzemieślniczej ani z wypalania i że nie wypada jako łup z mobów.",
+          "table_interpretation_3": "Udało się! Okazało się, że to kawałek arbuza, co za radość!"
+        },
+        "partial_matches": {
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. kategoria w ekwipunku). Jeśli wybrany przez Ciebie przedmiot należy do co najmniej jednej kategorii, która pasuje do szukanego przedmiotu, otrzymasz częściowe trafienie. Oto przykład dla nici:"
+        },
+        "tips": {
+          "title": "Wskazówki",
+          "not_all_items": "MCdle nie zawiera każdego rodzaju przedmiotu. Lista pochodzi z wiki Minecrafta, więc nie ma na niej przedmiotowych form różnych bloków ani zbyt podobnych przedmiotów, np. wszystkich wariantów zbroi i narzędzi.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję przedmiotu, możesz na wiki sprawdzić, jakie przedmioty zostały dodane w tej wersji, co znacznie zawęzi poszukiwania.",
+          "usage_and_source_explanation": "Jeśli ciekawi Cię, jak liczona jest liczba zastosowań i źródeł, wejdź na stronę przedmiotu na wiki i przewiń do sekcji „Obtaining” i „Usage”. Ich nagłówki posłużyły do zliczenia różnych sposobów użycia. Jeśli ich brakowało, ja, twórca, dodałem je ręcznie."
+        }
+      }
+    },
+    "mob": {
+      "title": "Tryb gry: Zgadnij dzisiejszego moba!",
+      "sub_title_menus": {
+        "stats": {
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
+        },
+        "streak": {
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
+        },
+        "help": {
+          "tooltip": "Jak grać"
+        },
+        "bestiary": {
+          "tooltip": "Bestiariusz"
+        }
+      },
+      "table": {
+        "header": {
+          "title": "Mob",
+          "initial_release": "Wydanie",
+          "health": "Zdrowie",
+          "height": "Wysokość",
+          "behavior": "Zachowanie",
+          "spawn": "Pojawianie się",
+          "classification": "Klasy<wbr>fikacja"
+        },
+        "data": {
+          "behavior": {
+            "passive": "Pasywny",
+            "neutral": "Neutralny",
+            "hostile": "Wrogi",
+            "defensive": "Obronny"
+          },
+          "classification": {
+            "none": "Brak",
+            "animal": "Zwierzę",
+            "aquatic": "Wodny",
+            "arthropod": "Stawonóg",
+            "undead": "Nieumarły",
+            "illager": "Illager",
+            "golem": "Golem",
+            "boss": "Boss"
+          },
+          "spawn": {
+            "structure": "Struktura",
+            "spawner": "Spawner",
+            "breeding": "Rozmnażanie",
+            "biome": "Biom",
+            "light_level": "Poziom światła",
+            "block": "Blok",
+            "grass": "Trawa",
+            "nether": "Nether",
+            "projectile": "Pocisk",
+            "conversion": "Przemiana",
+            "lightning": "Piorun",
+            "the_end": "Kres",
+            "summon": "Przywołanie",
+            "raids": "Najazdy",
+            "command": "Komenda",
+            "overworld": "Overworld",
+            "hatching": "Wylęganie",
+            "jockey": "Jeździec",
+            "duplication": "Powielanie",
+            "magic": "Magia",
+            "reinforcements": "Posiłki",
+            "sieges": "Oblężenia"
+          }
+        }
+      },
+      "loose": {
+        "title": "Nie udało Ci się odkryć dzisiejszego moba",
+        "subtitle": "Może jutro się uda! (albo wyłącz limit prób w ustawieniach)"
+      },
+      "win": {
+        "title": "Mob odkryty!",
+        "subtitle": "Dzisiejszy mob to {{name}}!"
+      },
+      "intro": {
+        "description": "Zgadnij dzisiejszego moba z Minecrafta!",
+        "start_help": "Wpisz poniżej, aby zacząć!"
+      },
+      "limited_attempts": {
+        "warning": {
+          "zero": "Pozostało {{remaining}} prób!",
+          "one": "Pozostała {{remaining}} próba!",
+          "two-four": "Pozostały {{remaining}} próby!",
+          "many": "Pozostało {{remaining}} prób!"
+        }
+      },
+      "search": {
+        "placeholder": {
+          "initial": "Wyszukaj moba",
+          "new_tomorrow": "Nowy mob jutro!",
+          "no_more_guesses": "Skończyły się próby!"
+        },
+        "submit": {
+          "aria_label": "Wypróbuj tego moba"
+        },
+        "ambiguous_result": {
+          "description": "Znaleziono niejednoznacznego moba! Kolejne błędne niejednoznaczne moby zostaną przekreślone na czerwono.",
+          "image_alt": "Łowca skarbów – niewiele brakowało"
+        }
+      },
+      "midnight_timer": {
+        "next_thing": "Odśwież stronę, aby zobaczyć następnego!",
+        "next_in": "Następny mob za {{time}}"
+      },
+      "yesterday_info": {
+        "description": "Wczorajszy mob to {{name}}!"
+      },
+      "next_game": {
+        "name": "Moby",
+        "description": "Chcesz spróbować odgadnąć dzisiejszego moba?"
+      },
+      "quick_help": {
+        "look_for": "Wciąż szukasz lepszego wyjaśnienia? Poszukaj ikony",
+        "tooltip": "Jak grać",
+        "click_here": "pod tytułem gry albo kliknij tutaj!"
+      },
+      "help": {
+        "title": "Jak grać",
+        "intro": {
+          "goal": "Celem gry jest odgadnięcie moba z Minecrafta. Każdego dnia wybierany jest nowy mob, a odgadując moba dnia dzień po dniu, możesz zbudować serię zwycięstw.",
+          "enter_guesses": "Zacznij od wpisania nazwy dowolnego moba w pole wyszukiwania. Na podstawie wpisanego tekstu pojawi się do 10 wyników. Kliknij któregoś z tych mobów albo przejdź do niego strzałkami na klawiaturze i naciśnij Enter, aby zatwierdzić swoją odpowiedź.",
+          "field_explanation": "Właściwości wybranego moba zostaną porównane z dzisiejszym mobem i oznaczone na zielono, jeśli się zgadzają, na żółto przy częściowej zgodności, a na czerwono, jeśli są niepoprawne. Przy niepoprawnych polach liczbowych lub wersji zobaczysz też strzałkę wskazującą, czy w kolejnej próbie należy podać wyższą, czy niższą wartość."
+        },
+        "example": {
+          "title": "Przykład",
+          "intro": "Spójrzmy na przykładową rozgrywkę. Najpierw spróbujemy z dowolnym mobem.",
+          "table_interpretation_1": "Z tej próby wynika, że szukany mob został dodany po wersji 1.6.1, nie ma dużo zdrowia, mierzy mniej niż 1,6 bloku wysokości i może być pasywny, wrogi albo mieć oba zachowania naraz. Nie jest przywoływany piorunem i nie jest też nieumarłym.",
+          "table_interpretation_2": "Dobrze, wciąż jest nowszy niż 1.13, ale mamy już zdrowie: szukamy moba z 10 punktami zdrowia, czyli 5 serduszkami. Ma mniej niż 0,6 bloku wysokości, więc szukamy małego moba. Jego zachowanie to nadal częściowe trafienie, więc bardzo prawdopodobnie jest pasywny, ale może też być wrogi i neutralny. Pola pojawiania się i klasyfikacji także dały częściowe trafienie, więc mob pojawia się w biomie i w jeszcze jakimś miejscu, a jego klasyfikacja to zwierzę albo wodny, a być może także coś jeszcze obok jednej z tych dwóch możliwości.",
+          "table_interpretation_3": "Jedziemy! Zobacz, kto wskoczył do tego samouczka. Znaleźliśmy małą żabkę!"
+        },
+        "partial_matches": {
+          "title": "Wyjaśnienie częściowego trafienia",
+          "intro": "Przyjrzyjmy się dokładniej częściowym trafieniom, bo to chyba najbardziej mylące z kolorów pól.",
+          "explanation": "Częściowe trafienie może pojawić się tylko w polach zawierających listę (np. pojawianie się, klasyfikacja lub zachowanie). Jeśli wybrany przez Ciebie mob ma co najmniej jeden element listy zgodny z szukanym mobem, otrzymasz częściowe trafienie. Oto przykład dla koni:"
+        },
+        "tips": {
+          "title": "Wskazówki",
+          "not_all_blocks": "MCdle nie zawiera każdego rodzaju bytu. Są tylko istoty żywe, takie jak świnie czy zombie. Stojaki na zbroję, pociski i podobne nieożywione byty nie są uwzględnione. Lista pochodzi z wiki Minecrafta, więc jeśli moba nie ma na niej na liście mobów, nie ma go też w tej grze.",
+          "utilize_the_search": "Korzystaj z wyszukiwarki! Przeglądanie podpowiedzi pomoże Ci zawęzić poszukiwania.",
+          "use_the_wiki": "Śmiało korzystaj z wiki Minecrafta. Gdy ustalisz wersję moba, możesz na wiki sprawdzić, jakie moby zostały dodane w tej wersji, co znacznie zawęzi poszukiwania.",
+          "health_measuring": "Pamiętaj, że zdrowie mierzy się w punktach zdrowia, czyli połówkach serduszek, więc 10 punktów zdrowia to 5 serduszek."
+        }
+      }
+    },
+    "crafting": {
+      "title": "Tryb gry: Crafting Bee",
+      "sub_title_menus": {
+        "stats": {
+          "title": "Statystyki",
+          "tooltip": "Statystyki"
+        },
+        "streak": {
+          "title": "Przenieś postęp",
+          "tooltip": "Seria zwycięstw"
+        },
+        "help": {
+          "tooltip": "Jak grać"
+        },
+        "bestiary": {
+          "tooltip": "Bestiariusz"
+        },
+        "editor": {
+          "tooltip": "Edytor"
+        }
+      },
+      "regular": {
+        "notifications": {
+          "already_crafted": "Przedmiot już wykonany!",
+          "other_game_running": {
+            "description": "Masz zapisaną inną grę, ale próbujesz zagrać w nową przez własny link",
+            "prev_game": "Twoja zapisana gra:",
+            "prev_game_discovered": "Odkryto już {{discoveredCount}}/{{availableRecipes}}.",
+            "overwrite": "Nadpisz",
+            "return": "Wróć do zapisanej gry"
+          }
+        },
+        "copy_message": {
+          "timer": {
+            "all": {
+              "long": "Odkryłem wszystkie {{discoveredCount}} receptury w {{time}} w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem wszystkie {{discoveredCount}} receptury w {{time}} #MCdle #CraftingBee"
+            },
+            "partial": {
+              "long": "Udało mi się odkryć {{discoveredCount}}/{{availableRecipes}} receptur w {{time}} w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem {{discoveredCount}}/{{availableRecipes}} receptur w {{time}} #MCdle #CraftingBee"
+            }
+          },
+          "no_timer": {
+            "all": {
+              "long": "Odkryłem wszystkie {{discoveredCount}} receptury w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem wszystkie {{discoveredCount}} receptury w tym #MCdle #CraftingBee"
+            },
+            "partial": {
+              "long": "Udało mi się odkryć {{discoveredCount}}/{{availableRecipes}} receptur w tej zagadce #MCdle #CraftingBee!",
+              "short": "Znalazłem {{discoveredCount}}/{{availableRecipes}} receptur w tym #MCdle #CraftingBee"
+            }
+          },
+          "copy_button": {
+            "copy": "Kopiuj zagadkę",
+            "copied": "Skopiowano!"
+          },
+          "share_button": {
+            "share": "Udostępnij zagadkę",
+            "shared": "Udostępniono!"
+          }
+        },
+        "game_state_box": {
+          "start_playing": "Zacznij od kliknięcia lub przeciągnięcia przedmiotów z dołu do siatki craftingu!",
+          "discover_status": "Odkryto {{discoveredCount}}/{{availableRecipes}}",
+          "timer": "{{remainingTime}}"
+        },
+        "game_complete_box": {
+          "congrats": "Gratulacje!",
+          "discovered": "Odkryłeś wszystkie {{discoveredCount}} receptury z obecnymi przedmiotami!",
+          "discovered_time": "Odkryłeś wszystkie {{discoveredCount}} receptury w {{time}} z obecnymi przedmiotami!",
+          "regenerate": {
+            "description": "Kliknij przycisk poniżej, aby zresetować grę i dostać nowe przedmioty.",
+            "button": "Wygeneruj ponownie",
+            "popup": {
+              "title": "Nowe losowe przedmioty?",
+              "hints": "Pokazać podpowiedzi o pozostałych recepturach?",
+              "description": "Kliknij poniżej, aby wylosować nowe przedmioty w heksagonach i zacząć nową grę!",
+              "confirm": "Potwierdź"
+            }
+          },
+          "more_crafting_riddles": "albo znajdź własne zagadki na naszym ",
+          "discord_link": "Discordzie",
+          "more_crafting_riddles_2": "!",
+          "replay": {
+            "button": "Zagraj ponownie",
+            "popup": {
+              "title": "Zagrać ponownie w obecną grę?",
+              "description": "Kliknij poniżej, aby zagrać jeszcze raz z tymi samymi przedmiotami!"
+            }
+          }
+        },
+        "tools": {
+          "eraser": "Gumka",
+          "clear": {
+            "button": "Wyczyść",
+            "popup": {
+              "title": "Wyczyścić stół rzemieślniczy?",
+              "description": "Kliknij poniżej, aby usunąć wszystkie przedmioty ze stołu rzemieślniczego.",
+              "confirm": "Potwierdź"
+            }
+          }
+        },
+        "quick_settings": {
+          "title": "Szybkie ustawienia",
+          "hints": "Pokazać podpowiedzi o pozostałych recepturach?",
+          "timer": "Dodać licznik czasu?",
+          "regenerate": "Wygeneruj nową zagadkę",
+          "auto_craft": "Automatyczny crafting?",
+          "shadow_hint": "Pokazać podpowiedź z sylwetkami?",
+          "hint_popup": {
+            "greeting": "Cześć, potrzebujesz ",
+            "hint": "podpowiedzi",
+            "closing": "?",
+            "pointing_to_hints": "Znajdziesz je też poniżej!"
+          }
+        },
+        "try_editor": "Wypróbuj edytor!"
+      },
+      "daily": {
+        "title": "Crafting Bee – codzienne",
+        "description": "Każdego dnia losowanych jest 7 przedmiotów. Czy zapamiętasz wszystko, co da się z nich wykonać?",
+        "game_complete_box": {
+          "more_tomorrow": "Wróć jutro po nową codzienną zagadkę albo zagraj ",
+          "infinite_link": "bez ograniczeń",
+          "more_tomorrow_2": "!",
+          "more_crafting_riddles": "Zagadki stworzone przez graczy znajdziesz też na naszym ",
+          "discord_link": "Discordzie",
+          "more_crafting_riddles_2": "!"
+        }
+      },
+      "index": {
+        "daily": {
+          "title": "Codzienne",
+          "description": "Codziennie 7 przedmiotów, z seriami zwycięstw"
+        },
+        "regular": {
+          "title": "Bez limitu",
+          "description": "7 przedmiotów, nieograniczone powtórki z własnymi grami i losowaniem."
+        },
+        "editor": {
+          "title": "Edytor",
+          "description": "Twórz własne zagadki Crafting Bee!"
+        }
+      },
+      "editor": {
+        "title": "Edytor Crafting Bee",
+        "description": "Edytor do trybu Crafting Bee",
+        "share_creation": {
+          "before_link": "Pochwal się swoim dziełem na naszym",
+          "link": "Discordzie",
+          "after_link": "!"
+        },
+        "test_creation": {
+          "before_link": "Gdy skończysz,",
+          "link": "przetestuj swoją zagadkę",
+          "after_link": "albo"
+        },
+        "copy_creation": {
+          "copy": "Kopiuj link do zagadki",
+          "copied": "Skopiowano!"
+        },
+        "search_items": "Szukaj przedmiotów...",
+        "table": {
+          "header": {
+            "item": "Przedmiot",
+            "individual_usage": "Użycie pojedynczego przedmiotu",
+            "recipes_with_item": "Receptury z tym przedmiotem"
+          }
+        },
+        "found_recipes": "Znalezione receptury: {{count}}",
+        "delete_item": "Usuń",
+        "import": {
+          "title": "Import gry",
+          "unlimited_button": "Importuj grę z trybu bez limitu",
+          "popup": {
+            "title": "Zaimportować grę z trybu bez limitu?",
+            "description": "Kliknij poniżej, aby zaimportować obecną grę z trybu bez limitu. Pamiętaj, że nadpisze to Twój obecny postęp w edytorze.",
+            "confirm": "Potwierdź"
+          }
+        },
+        "return_to_unlimited": "Wróć do gry!"
+      },
+      "midnight_timer": {
+        "next_thing": "Odśwież stronę, aby zobaczyć następne!",
+        "next_in": "Następne składniki za {{time}}"
+      },
+      "next_game": {
+        "name": "Crafting Bee",
+        "description": "Czy zapamiętasz wszystko, co da się wykonać z dzisiejszych składników?"
+      },
+      "help": {
+        "title": "Jak grać",
+        "intro": {
+          "goal": "Celem gry jest wykonanie jak największej liczby przedmiotów z 7 przedmiotów podanych w heksagonach. Ten tryb ma wersję codzienną oraz wersję bez limitu połączoną z edytorem. Ukończenie trybu codziennego pozwala zbudować serię zwycięstw. Grając bez limitu, nauczysz się grać, poznasz receptury i zagrasz w zagadki stworzone przez innych graczy w edytorze!",
+          "entering_items": "Aby zacząć grać, wybierz przedmiot w heksagonach, a następnie kliknij pole w siatce stołu rzemieślniczego. Kliknięcie kilku pól „zamaluje” je tym przedmiotem. Powtarzaj to, aż w polu wyniku zobaczysz wybraną recepturę. Potem kliknij powstały przedmiot, aby go wykonać! Możesz też przeciągać przedmioty z heksagonów albo z jednego pola na drugie. Możesz też zostać „Klawiaturowym Czarodziejem”: wybieraj heksagony klawiszami numerycznymi, poruszaj się po polach stołu rzemieślniczego za pomocą WASD lub strzałek, umieszczaj przedmioty spacją, a wykonuj je klawiszem Enter. Skróty klawiszowe można skonfigurować w ustawieniach, na lewo od tytułu MCdle."
+        },
+        "example": {
+          "title": "Przykład",
+          "intro": "Spójrzmy na kilka przykładów! Z jednego diamentu możemy wykonać aż 5 różnych przedmiotów!",
+          "try_example": "Wypróbuj ten przykład",
+          "hint_info": "Utknąłeś? Możesz włączyć podpowiedzi w polu pod przyciskami usuwania i czyszczenia. Podpowiedzi pojawią się nad poszczególnymi heksagonami i powiedzą, ile przedmiotów zostało jeszcze do wykonania z danego składnika! Stamtąd możesz zajrzeć na",
+          "mc_wiki": "wiki Minecrafta",
+          "hint_info_2": ", aby sprawdzić receptury.",
+          "test_hints": "Przetestuj włączanie systemu podpowiedzi"
+        },
+        "tips": {
+          "title": "Wskazówki",
+          "individual_results_only": "Gra liczy tylko poszczególne wyniki, a nie poszczególne receptury. Na przykład zarówno bambus, jak i deski dają patyki, ale gdy raz wykonasz patyki z któregokolwiek z nich, to już zaliczone!",
+          "where_help": "Skorzystaj z systemu podpowiedzi, jeśli utkniesz. Dobrze łączy się z wiki, wystarczy wyszukać przedmiot, którego brakuje!",
+          "not_all_recipes": "Crafting Bee nie zawiera wszystkich możliwych receptur. Uwzględniono tylko standardowe receptury z układem i bez układu wykonywane na stole rzemieślniczym. Niestandardowe receptury, takie jak własne fajerwerki, dekorowane dzbany i podobne, nie są uwzględnione."
+        }
+      }
+    },
+    "bestiary": {
+      "index": {
+        "title": "Bestiariusz",
+        "books": {
+          "blocks": {
+            "title": "Księga bloków",
+            "cover_alt_text": "Okładka księgi bloków"
+          },
+          "items": {
+            "title": "Księga przedmiotów",
+            "cover_alt_text": "Okładka księgi przedmiotów"
+          },
+          "mobs": {
+            "title": "Księga mobów",
+            "cover_alt_text": "Okładka księgi mobów"
+          },
+          "crafting": {
+            "title": "Księga craftingu",
+            "cover_alt_text": "Okładka księgi Crafting Bee"
+          }
+        }
+      },
+      "blocks": {
+        "title": "Bestiariusz bloków",
+        "description": "Wszystkie bloki, które możesz spotkać w MCdle."
+      },
+      "items": {
+        "title": "Bestiariusz przedmiotów",
+        "description": "Wszystkie przedmioty, które możesz spotkać w MCdle."
+      },
+      "mobs": {
+        "title": "Bestiariusz mobów",
+        "description": "Wszystkie moby, które możesz spotkać w MCdle."
+      },
+      "crafting": {
+        "title": "Bestiariusz Crafting Bee",
+        "description": "Wszystkie przedmioty, które możesz wykonać w Crafting Bee w MCdle.",
+        "entry": {
+          "discovered": {
+            "label": "Odkryto w",
+            "daily": "Wyzwaniu codziennym",
+            "random": "Grze losowej",
+            "custom": "Grze własnej"
+          },
+          "recipes": {
+            "label": "Receptury"
+          }
+        },
+        "filters": {
+          "unavailable": "Obecnie brak dostępnych filtrów."
+        }
+      },
+      "generic": {
+        "overview": {
+          "title": "Przegląd",
+          "library_back": "Wróć do biblioteki",
+          "explanation": "Kliknij wpis, aby zobaczyć jego stronę, użyj ikony wyszukiwania w prawym górnym rogu, aby znaleźć konkretny, albo zastosuj filtry, które obejmują całą stronę (a nie tylko wyniki wyszukiwania).",
+          "sorting": {
+            "alphabet_tooltip": "Sortuj alfabetycznie",
+            "alphabet_alt": "Sortowanie A–Z",
+            "release_tooltip": "Sortuj według wydania",
+            "release_alt": "Sortowanie według wydania"
+          }
+        },
+        "entry": {
+          "overview_back": "Przegląd",
+          "not_found": "Norbert nie znalazł pasujących wpisów na Twojej liście odkrytych =(",
+          "try_different": "Spróbuj innych filtrów!",
+          "discovered": {
+            "first_discovered": "Pierwszy raz odkryto:",
+            "in": "w",
+            "and": "i",
+            "more": "więcej!"
+          }
+        },
+        "filters": {
+          "applied": "Zastosowane filtry",
+          "search_placeholder": "Szukaj",
+          "search_alt": "Ikona wyszukiwania",
+          "clear": "Wyczyść filtry",
+          "open": "Filtry (globalne)",
+          "min": "Min",
+          "max": "Maks"
+        }
+      }
+    }
+  },
+  "components": {
+    "quick_help": {
+      "show_button": "Pokaż krótką pomoc",
+      "color_explanation": {
+        "title": "Znaczenie kolorów",
+        "correct": "Pole poprawne",
+        "incorrect": "Pole niepoprawne",
+        "partial": "Pole częściowo poprawne"
+      }
+    },
+    "stats": {
+      "copy_button": "Kopiuj",
+      "copied_confirmation": "Skopiowano!",
+      "share": "Udostępnij",
+      "copy_message": {
+        "header_block": "Moje statystyki bloków w #MCdle 🏆",
+        "header_item": "Moje statystyki przedmiotów w #MCdle 🏆",
+        "header_mob": "Moje statystyki mobów w #MCdle 🏆",
+        "total_wins": "🎉 Wygrane gry {{number}}",
+        "average_guesses": "🧮 Średnia liczba prób {{number}}",
+        "one_shots": "🎯 Za pierwszym razem {{number}}",
+        "current_streak": "🚀 Obecna seria {{number}}",
+        "max_streak": "📈 Najdłuższa seria {{number}}"
+      },
+      "stat_labels": {
+        "total_wins": "Wygrane gry",
+        "average_guesses": "Średnia liczba prób",
+        "one_shots": "Za pierwszym razem",
+        "current_streak": "Obecna seria",
+        "max_streak": "Najdłuższa seria"
+      },
+      "chart_labels": {
+        "guesses": "Próby"
+      }
+    },
+    "today_guesses": {
+      "loading": "Wczytywanie prób graczy...",
+      "already_guessed": {
+        "zero": "graczy już odgadło poprawnie!",
+        "one": "gracz już odgadł poprawnie!",
+        "two-four": "gracze już odgadli poprawnie!",
+        "many": "graczy już odgadło poprawnie!"
+      }
+    },
+    "share_win": {
+      "copy_button": "Kopiuj",
+      "copied_confirmation": "Skopiowano!",
+      "share": "Udostępnij",
+      "all_games": "Wszystkie gry",
+      "guess_type": {
+        "block": "blok",
+        "item": "przedmiot",
+        "mob": "mob"
+      },
+      "guess_line": {
+        "one": "Odkryłem #MCdle z dnia {{date}} ({{type}}) w {{number}} próbie! {{emoji}}",
+        "many": "Odkryłem #MCdle z dnia {{date}} ({{type}}) w {{number}} próbach! {{emoji}}"
+      },
+      "short_guess_line": {
+        "intro": "Odkryłem #MCdle z dnia {{date}}: ",
+        "one": "{{type}} w {{number}} próbie",
+        "many": "{{type}} w {{number}} próbach",
+        "conjunction": " oraz "
+      }
+    },
+    "hints": {
+      "in_x_guesses": {
+        "one": "w {{number}} próbie!",
+        "many": "w {{number}} próbach!"
+      },
+      "version": {
+        "description": "Podpowiedź: wersja wydania",
+        "solution": "Szukasz wydania z wersji {{version}}!"
+      },
+      "letter": {
+        "description": "Podpowiedź: pierwsza litera",
+        "solution": "Rozwiązanie zaczyna się na {{letter}}..."
+      },
+      "image": {
+        "description": "Podpowiedź: powiększony obraz",
+        "solution": "Czy widzisz, co kryje się na tym obrazku powiększonym 8 razy?"
+      }
+    },
+    "toasts": {
+      "patchnotes": {
+        "live": " są już dostępne! Sprawdź je!"
+      }
+    }
+  },
+  "blocks": {
+    "button": "Przycisk",
+    "door": "Drzwi",
+    "fence": "Płot",
+    "fence_gate": "Furtka",
+    "leaves": "Liście",
+    "log": "Pień",
+    "planks": "Deski",
+    "pressure_plate": "Płytka naciskowa",
+    "sapling": "Sadzonka",
+    "shelf": "Półka",
+    "sign": "Tabliczka",
+    "slab": "Płyta",
+    "stairs": "Schody",
+    "trapdoor": "Klapa",
+    "wood": "Drewno",
+    "activator_rail": "Tory aktywacyjne",
+    "flower": "Kwiat",
+    "amethyst_block": "Blok ametystu",
+    "amethyst_cluster": "Skupisko ametystu",
+    "ancient_debris": "Pradawne zgliszcza",
+    "andesite": "Andezyt",
+    "wall": "Murek",
+    "anvil": "Kowadło",
+    "azalea": "Azalia",
+    "bamboo": "Bambus",
+    "bamboo_block": "Blok bambusu",
+    "bamboo_mosaic": "Bambusowa mozaika",
+    "barrel": "Beczka",
+    "barrier": "Bariera",
+    "basalt": "Bazalt",
+    "beacon": "Magiczna latarnia",
+    "bedrock": "Skała macierzysta",
+    "bee_nest": "Gniazdo pszczół",
+    "beehive": "Ul",
+    "beetroots": "Buraki",
+    "bell": "Dzwon",
+    "big_dripleaf": "Wielki spadkoliść",
+    "banner": "Sztandar",
+    "bed": "Łóżko",
+    "candle": "Świeca",
+    "carpet": "Dywan",
+    "concrete": "Beton",
+    "concrete_powder": "Cement",
+    "black_concrete_slab": "Czarna betonowa płyta",
+    "black_concrete_stairs": "Czarne betonowe schody",
+    "glazed_terracotta": "Glazurowana terakota",
+    "shulker_box": "Shulkerowa skrzynia",
+    "glass": "Szkło",
+    "glass_pane": "Szyba",
+    "terracotta": "Terakota",
+    "wool": "Wełna",
+    "black_wool_slab": "Czarna wełniana płyta",
+    "black_wool_stairs": "Czarne wełniane schody",
+    "blackstone": "Czernit",
+    "blast_furnace": "Piec hutniczy",
+    "blue_concrete_slab": "Niebieska betonowa płyta",
+    "blue_concrete_stairs": "Niebieskie betonowe schody",
+    "blue_ice": "Niebieski lód lodowcowy",
+    "blue_wool_slab": "Niebieska wełniana płyta",
+    "blue_wool_stairs": "Niebieskie wełniane schody",
+    "bone_block": "Blok kości",
+    "bookshelf": "Biblioteczka",
+    "coral": "Koralowiec mózgowaty",
+    "coral_block": "Blok koralowca mózgowatego",
+    "coral_fan": "Wachlarz koralowca mózgowatego",
+    "brewing_stand": "Statyw alchemiczny",
+    "bricks": "Cegły",
+    "brittle_ice": "Kruchy lód",
+    "brown_concrete_slab": "Brązowa betonowa płyta",
+    "brown_concrete_stairs": "Brązowe betonowe schody",
+    "mushroom": "Grzyb",
+    "mushroom_block": "Blok grzyba",
+    "brown_wool_slab": "Brązowa wełniana płyta",
+    "brown_wool_stairs": "Brązowe wełniane schody",
+    "bush": "Krzew",
+    "cactus": "Kaktus",
+    "cactus_flower": "Kwiat kaktusa",
+    "cake": "Ciasto",
+    "calcite": "Kalcyt",
+    "calcite_pillar": "Kalcytowy filar",
+    "calcite_slab": "Kalcytowa płyta",
+    "calcite_stairs": "Kalcytowe schody",
+    "calcite_wall": "Kalcytowy murek",
+    "calibrated_sculk_sensor": "Skalibrowany sculkowy czujnik",
+    "campfire": "Ognisko",
+    "carrots": "Marchewki",
+    "cartography_table": "Stół kartograficzny",
+    "cauldron": "Kocioł",
+    "cave_vines": "Jaskiniowe pnącza",
+    "chain": "Łańcuch",
+    "chest": "Skrzynia",
+    "chiseled_bookshelf": "Rzeźbiona biblioteczka",
+    "chiseled_cinnabar": "Rzeźbiony cynober",
+    "chiseled_packed_ice": "Rzeźbiony zbity lód",
+    "chiseled_soulshale": "Rzeźbiony duszołupek",
+    "chiseled_sulfur": "Rzeźbiona siarka",
+    "chorus_flower": "Kwiat refrenusu",
+    "chorus_plant": "Łodyga refrenusu",
+    "cinnabar": "Cynober",
+    "cinnabar_brick_slab": "Cynobrowa ceglana płyta",
+    "cinnabar_brick_stairs": "Cynobrowe ceglane schody",
+    "cinnabar_brick_wall": "Cynobrowy ceglany murek",
+    "cinnabar_bricks": "Cynobrowe cegły",
+    "cinnabar_slab": "Cynobrowa płyta",
+    "cinnabar_stairs": "Cynobrowe schody",
+    "cinnabar_wall": "Cynobrowy murek",
+    "clay": "Glina",
+    "eyeblossom": "Okrotka",
+    "coal_block": "Blok węgla",
+    "coal_ore": "Złoże węgla",
+    "coarse_dirt": "Twarda ziemia",
+    "cobbled_deepslate": "Łupkowy bruk",
+    "cobblestone": "Bruk",
+    "cobweb": "Pajęczyna",
+    "cocoa": "Kakao",
+    "command_block": "Blok poleceń",
+    "comparator": "Komparator redstone",
+    "composter": "Kompostownik",
+    "conduit": "Przewodnia",
+    "copper_block": "Blok miedzi",
+    "copper_bulb": "Miedziana lampa",
+    "copper_chest": "Miedziana skrzynia",
+    "copper_door": "Miedziane drzwi",
+    "copper_golem_statue": "Posąg miedzianego golema",
+    "copper_grate": "Miedziana krata",
+    "copper_ore": "Złoże miedzi",
+    "copper_trapdoor": "Miedziana klapa",
+    "crafter": "Wytwarzacz",
+    "crafting_table": "Stół rzemieślniczy",
+    "creaking_heart": "Trzeszczące serce",
+    "head": "Głowa",
+    "fungus": "Szkarłatny grzyb",
+    "nylium": "Szkarłatne nylium",
+    "roots": "Szkarłatne korzenie",
+    "crying_obsidian": "Płaczący obsydian",
+    "cyan_concrete_slab": "Błękitna betonowa płyta",
+    "cyan_concrete_stairs": "Błękitne betonowe schody",
+    "cyan_wool_slab": "Błękitna wełniana płyta",
+    "cyan_wool_stairs": "Błękitne wełniane schody",
+    "daylight_detector": "Detektor światła dziennego",
+    "dead_bush": "Uschnięty krzak",
+    "decorated_pot": "Dekorowany garniec",
+    "deepslate": "Łupek",
+    "detector_rail": "Tory z czujnikiem",
+    "diamond_block": "Blok diamentu",
+    "diamond_ore": "Złoże diamentu",
+    "diorite": "Dioryt",
+    "dirt": "Ziemia",
+    "dirt_path": "Ścieżka",
+    "dispenser": "Dozownik",
+    "dragon_egg": "Smocze jajo",
+    "dried_ghast": "Wyschnięty ghast",
+    "dried_kelp_block": "Blok suszonych wodorostów",
+    "dripstone_block": "Blok nacieku",
+    "dropper": "Podajnik",
+    "emerald_block": "Blok szmaragdu",
+    "emerald_ore": "Złoże szmaragdu",
+    "enchanting_table": "Stół do zaklinania",
+    "end_portal_frame": "Rama portalu do Endu",
+    "end_rod": "Endowy słupek",
+    "end_stone": "Kamień Endu",
+    "end_stone_bricks": "Endowe kamienne cegły",
+    "ender_chest": "Skrzynia Endu",
+    "farmland": "Pole uprawne",
+    "fern": "Paproć",
+    "fire": "Ogień",
+    "firefly_bush": "Krzew świetlików",
+    "fletching_table": "Stół łuczarski",
+    "flower_pot": "Doniczka",
+    "frogspawn": "Żabi skrzek",
+    "furnace": "Piec",
+    "glow_lichen": "Świecący porost",
+    "glowstone": "Jasnogłaz",
+    "gold_block": "Blok złota",
+    "gold_ore": "Złoże złota",
+    "golden_dandelion": "Złoty mlecz",
+    "granite": "Granit",
+    "grass_block": "Blok trawy",
+    "gravel": "Żwir",
+    "gray_concrete_slab": "Szara betonowa płyta",
+    "gray_concrete_stairs": "Szare betonowe schody",
+    "gray_wool_slab": "Szara wełniana płyta",
+    "gray_wool_stairs": "Szare wełniane schody",
+    "green_concrete_slab": "Zielona betonowa płyta",
+    "green_concrete_stairs": "Zielone betonowe schody",
+    "green_wool_slab": "Zielona wełniana płyta",
+    "green_wool_stairs": "Zielone wełniane schody",
+    "grindstone": "Kamień szlifierski",
+    "hanging_roots": "Zwisające korzenie",
+    "hay_block": "Snop siana",
+    "heavy_core": "Ciężki rdzeń",
+    "heavy_weighted_pressure_plate": "Ciężka wagowa płytka naciskowa",
+    "honey_block": "Blok miodu",
+    "honeycomb_block": "Blok plastra miodu",
+    "hopper": "Lej",
+    "ice": "Lód",
+    "ice_crystal": "Lodowy kryształ",
+    "icicle": "Sopel",
+    "infested_block": "Zarobaczone rzeźbione kamienne cegły",
+    "iron_bars": "Żelazne kraty",
+    "iron_block": "Blok żelaza",
+    "iron_door": "Żelazne drzwi",
+    "iron_ore": "Złoże żelaza",
+    "iron_trapdoor": "Żelazna klapa",
+    "jack_o_lantern": "Latarnia dyniowa",
+    "jigsaw": "Blok konstrukcyjny",
+    "jukebox": "Szafa grająca",
+    "kelp": "Wodorost",
+    "ladder": "Drabina",
+    "lantern": "Latarnia",
+    "lapis_block": "Blok lazurytu",
+    "lapis_ore": "Złoże lazurytu",
+    "leaf_litter": "Ściółka",
+    "lectern": "Pulpit",
+    "lever": "Dźwignia",
+    "light": "Światło",
+    "light_blue_concrete_slab": "Jasnoniebieska betonowa płyta",
+    "light_blue_concrete_stairs": "Jasnoniebieskie betonowe schody",
+    "light_blue_wool_slab": "Jasnoniebieska wełniana płyta",
+    "light_blue_wool_stairs": "Jasnoniebieskie wełniane schody",
+    "light_gray_concrete_slab": "Jasnoszara betonowa płyta",
+    "light_gray_concrete_stairs": "Jasnoszare betonowe schody",
+    "light_gray_wool_slab": "Jasnoszara wełniana płyta",
+    "light_gray_wool_stairs": "Jasnoszare wełniane schody",
+    "lightning_rod": "Piorunochron",
+    "lily_pad": "Lilia wodna",
+    "lime_concrete_slab": "Jasnozielona betonowa płyta",
+    "lime_concrete_stairs": "Jasnozielone betonowe schody",
+    "lime_wool_slab": "Jasnozielona wełniana płyta",
+    "lime_wool_stairs": "Jasnozielone wełniane schody",
+    "lodestone": "Magnetyt",
+    "loom": "Krosno",
+    "magenta_concrete_slab": "Purpurowa betonowa płyta",
+    "magenta_concrete_stairs": "Purpurowe betonowe schody",
+    "magenta_wool_slab": "Purpurowa wełniana płyta",
+    "magenta_wool_stairs": "Purpurowe wełniane schody",
+    "magma_block": "Blok magmy",
+    "mangrove_propagule": "Siewka namorzynu",
+    "mangrove_roots": "Namorzynowe korzenie",
+    "melon": "Arbuz",
+    "melon_stem": "Łodyga arbuza",
+    "moss_block": "Blok mchu",
+    "moss_carpet": "Warstwa mchu",
+    "mossy_cobblestone": "Zamszony bruk",
+    "mud": "Błoto",
+    "mud_bricks": "Błotne cegły",
+    "muddy_mangrove_roots": "Zabłocone namorzynowe korzenie",
+    "mycelium": "Grzybnia",
+    "nether_bricks": "Netherowe cegły",
+    "nether_gold_ore": "Netherowe złoże złota",
+    "nether_quartz_ore": "Złoże netherowego kwarcu",
+    "nether_sprouts": "Netherowe kiełki",
+    "nether_wart": "Netherowa brodawka",
+    "nether_wart_block": "Blok netherowych brodawek",
+    "netherite_block": "Blok netherytu",
+    "netherrack": "Netherrack",
+    "note_block": "Blok dźwiękowy",
+    "observer": "Detektor",
+    "obsidian": "Obsydian",
+    "froglight": "Złocista żabia lampa",
+    "orange_concrete_slab": "Pomarańczowa betonowa płyta",
+    "orange_concrete_stairs": "Pomarańczowe betonowe schody",
+    "orange_poplar_leaves": "Pomarańczowe topolowe liście",
+    "orange_wool_slab": "Pomarańczowa wełniana płyta",
+    "orange_wool_stairs": "Pomarańczowe wełniane schody",
+    "packed_ice": "Zbity lód",
+    "packed_ice_brick_slab": "Zbita lodowa ceglana płyta",
+    "packed_ice_brick_stairs": "Zbite lodowe ceglane schody",
+    "packed_ice_brick_wall": "Zbity lodowy ceglany murek",
+    "packed_ice_bricks": "Zbite lodowe cegły",
+    "packed_mud": "Utwardzone błoto",
+    "pale_hanging_moss": "Zwisający blady mech",
+    "pale_moss_block": "Blok bladego mchu",
+    "pale_moss_carpet": "Warstwa bladego mchu",
+    "petrified_oak_slab": "Skamieniała dębowa płyta",
+    "pink_concrete_slab": "Różowa betonowa płyta",
+    "pink_concrete_stairs": "Różowe betonowe schody",
+    "pink_petals": "Różowe kwiatki",
+    "pink_wool_slab": "Różowa wełniana płyta",
+    "pink_wool_stairs": "Różowe wełniane schody",
+    "piston": "Tłok",
+    "pitcher_crop": "Plon dzbanecznika",
+    "pitcher_plant": "Dzbanecznik",
+    "podzol": "Bielica",
+    "pointed_dripstone": "Spiczasty naciek",
+    "polished_blackstone": "Wypolerowany czernit",
+    "polished_calcite": "Wypolerowany kalcyt",
+    "polished_calcite_brick_slab": "Wypolerowana kalcytowa ceglana płyta",
+    "polished_calcite_brick_stairs": "Wypolerowane kalcytowe ceglane schody",
+    "polished_calcite_brick_wall": "Wypolerowany kalcytowy ceglany murek",
+    "polished_calcite_bricks": "Wypolerowane kalcytowe cegły",
+    "polished_calcite_slab": "Wypolerowana kalcytowa płyta",
+    "polished_calcite_stairs": "Wypolerowane kalcytowe schody",
+    "polished_calcite_wall": "Wypolerowany kalcytowy murek",
+    "polished_cinnabar": "Wypolerowany cynober",
+    "polished_cinnabar_slab": "Wypolerowana cynobrowa płyta",
+    "polished_cinnabar_stairs": "Wypolerowane cynobrowe schody",
+    "polished_cinnabar_wall": "Wypolerowany cynobrowy murek",
+    "polished_sulfur": "Wypolerowana siarka",
+    "polished_sulfur_slab": "Wypolerowana siarkowa płyta",
+    "polished_sulfur_stairs": "Wypolerowane siarkowe schody",
+    "polished_sulfur_wall": "Wypolerowany siarkowy murek",
+    "poplar_button": "Topolowy przycisk",
+    "poplar_door": "Topolowe drzwi",
+    "poplar_fence": "Topolowy płot",
+    "poplar_fence_gate": "Topolowa furtka",
+    "poplar_hanging_sign": "Topolowa podwieszana tabliczka",
+    "poplar_leaves": "Topolowe liście",
+    "poplar_log": "Topolowy pień",
+    "poplar_planks": "Topolowe deski",
+    "poplar_pressure_plate": "Topolowa płyta naciskowa",
+    "poplar_sapling": "Sadzonka topoli",
+    "poplar_shelf": "Topolowa półka",
+    "poplar_sign": "Topolowa tabliczka",
+    "poplar_slab": "Topolowa płyta",
+    "poplar_stairs": "Topolowe schody",
+    "poplar_trapdoor": "Topolowa klapa",
+    "poplar_wall_hanging_sign": "Topolowa ścienna podwieszana tabliczka",
+    "poplar_wall_sign": "Topolowa ścienna tabliczka",
+    "poplar_wood": "Topolowe drewno",
+    "potatoes": "Ziemniaki",
+    "potent_sulfur": "Stężona siarka",
+    "potted_poplar_sapling": "Sadzonka topoli w doniczce",
+    "powder_snow": "Sypki śnieg",
+    "powered_rail": "Zasilane tory",
+    "prismarine": "Pryzmaryn",
+    "pumpkin": "Dynia",
+    "pumpkin_stem": "Łodyga dyni",
+    "purple_concrete_slab": "Fioletowa betonowa płyta",
+    "purple_concrete_stairs": "Fioletowe betonowe schody",
+    "purple_wool_slab": "Fioletowa wełniana płyta",
+    "purple_wool_stairs": "Fioletowe wełniane schody",
+    "purpur_block": "Blok purpuru",
+    "quartz_block": "Blok kwarcu",
+    "rail": "Tory",
+    "raw_copper_block": "Blok rudy miedzi",
+    "raw_gold_block": "Blok surowego złota",
+    "raw_iron_block": "Blok rudy żelaza",
+    "red_concrete_slab": "Czerwona betonowa płyta",
+    "red_concrete_stairs": "Czerwone betonowe schody",
+    "red_poplar_leaves": "Czerwone topolowe liście",
+    "red_shrub": "Czerwony krzew",
+    "red_wool_slab": "Czerwona wełniana płyta",
+    "red_wool_stairs": "Czerwone wełniane schody",
+    "redstone_block": "Blok redstone",
+    "redstone_lamp": "Lampa redstone",
+    "redstone_ore": "Złoże redstone",
+    "redstone_torch": "Pochodnia redstone",
+    "redstone_wire": "Przewód redstone",
+    "reinforced_deepslate": "Zbrojony łupek",
+    "repeater": "Przekaźnik redstone",
+    "resin_block": "Blok żywicy",
+    "resin_bricks": "Żywicowe cegły",
+    "resin_clump": "Gruda żywicy",
+    "respawn_anchor": "Kotwica odrodzenia",
+    "rooted_dirt": "Zakorzeniona ziemia",
+    "sand": "Piasek",
+    "sandstone": "Piaskowiec",
+    "scaffolding": "Rusztowanie",
+    "sculk": "Sculk",
+    "sculk_catalyst": "Sculkowy katalizator",
+    "sculk_sensor": "Sculkowy czujnik",
+    "sculk_shrieker": "Sculkowe wrzeszczydło",
+    "sculk_vein": "Żyły sculku",
+    "sea_lantern": "Latarnia morska",
+    "sea_pickle": "Iskrzyłuda",
+    "seagrass": "Trawa morska",
+    "shelf_mushroom": "Huba",
+    "dry_grass": "Sucha trawa",
+    "short_grass": "Niska trawa",
+    "shroomlight": "Światłogrzyb",
+    "slime_block": "Blok szlamu",
+    "small_dripleaf": "Mały spadkoliść",
+    "smithing_table": "Stół kowalski",
+    "smoker": "Wędzarka",
+    "smooth_quartz": "Gładki blok kwarcu",
+    "smooth_stone": "Gładki kamień",
+    "sniffer_egg": "Jajo niuchacza",
+    "snow": "Śnieg",
+    "snow_block": "Blok śniegu",
+    "snow_brick_slab": "Śnieżna ceglana płyta",
+    "snow_brick_stairs": "Śnieżne ceglane schody",
+    "snow_brick_wall": "Śnieżny ceglany murek",
+    "snow_bricks": "Śnieżne cegły",
+    "soul_sand": "Piasek dusz",
+    "soul_soil": "Gleba dusz",
+    "spawner": "Przyzywacz potworów",
+    "sponge": "Gąbka",
+    "spore_blossom": "Pylikwiat",
+    "stone": "Kamień",
+    "stone_bricks": "Kamienne cegły",
+    "stonecutter": "Przecinarka",
+    "straw_bed": "Słomiane łóżko",
+    "stripped_poplar_log": "Ociosany topolowy pień",
+    "stripped_poplar_wood": "Ociosane topolowe drewno",
+    "structure_block": "Blok struktur",
+    "structure_void": "Pustka strukturalna",
+    "sugar_cane": "Trzcina cukrowa",
+    "sulfur": "Siarka",
+    "sulfur_brick_slab": "Siarkowa ceglana płyta",
+    "sulfur_brick_stairs": "Siarkowe ceglane schody",
+    "sulfur_brick_wall": "Siarkowy ceglany murek",
+    "sulfur_bricks": "Siarkowe cegły",
+    "sulfur_slab": "Siarkowa płyta",
+    "sulfur_spike": "Siarkowy kolec",
+    "sulfur_stairs": "Siarkowe schody",
+    "sulfur_wall": "Siarkowy murek",
+    "suspicious_gravel": "Podejrzany żwir",
+    "sweet_berry_bush": "Krzew słodkich jagód",
+    "target": "Tarcza strzelecka",
+    "test_block": "Blok testowy",
+    "test_instance_block": "Blok instancji testowej",
+    "tinted_glass": "Przyciemnione szkło",
+    "tnt": "TNT",
+    "torch": "Pochodnia",
+    "torchflower": "Ognisty kwiat",
+    "trapped_chest": "Skrzynia-pułapka",
+    "trial_spawner": "Przyzywacz prób",
+    "tripwire": "Linka",
+    "tripwire_hook": "Zaczep na linkę",
+    "tuff": "Tuf",
+    "turtle_egg": "Żółwie jajko",
+    "twisting_vines": "Spaczone pnącza",
+    "vault": "Skarbiec",
+    "vine": "Pnącza",
+    "warped_wart_block": "Blok spaczonych brodawek",
+    "weeping_vines": "Płaczące pnącza",
+    "wheat": "Pszenica",
+    "white_concrete_slab": "Biała betonowa płyta",
+    "white_concrete_stairs": "Białe betonowe schody",
+    "white_wool_slab": "Biała wełniana płyta",
+    "white_wool_stairs": "Białe wełniane schody",
+    "wildflowers": "Polne kwiaty",
+    "wither_rose": "Witherowa róża",
+    "yellow_concrete_slab": "Żółta betonowa płyta",
+    "yellow_concrete_stairs": "Żółte betonowe schody",
+    "yellow_poplar_leaves": "Żółte topolowe liście",
+    "yellow_wool_slab": "Żółta wełniana płyta",
+    "yellow_wool_stairs": "Żółte wełniane schody"
+  },
+  "items": {
+    "abandoned_camp_map": "Mapa do opuszczonego obozowiska",
+    "abandoned_campsite_map": "Mapa do opuszczonego obozowiska",
+    "boat": "Łódka",
+    "chest_boat": "Łódka ze skrzynią",
+    "spawn_egg": "Jajo przyzywające",
+    "amethyst_shard": "Odłamek ametystu",
+    "ancient_city_map": "Mapa do pradawnego miasta",
+    "pottery_sherd": "Odłamek ceramiki",
+    "apple": "Jabłko",
+    "armadillo_scute": "Tarczka pancernika",
+    "armor_stand": "Stojak na zbroję",
+    "arrow": "Strzała",
+    "aquatic_mob_bucket": "Wiadro z rybą",
+    "baked_potato": "Pieczony ziemniak",
+    "beef": "Surowa wołowina",
+    "beetroot": "Burak",
+    "beetroot_seeds": "Nasiona buraka",
+    "beetroot_soup": "Barszcz czerwony",
+    "cushion": "Poduszka",
+    "blaze_powder": "Płomienny proszek",
+    "blaze_rod": "Płomienna różdżka",
+    "blue_cushion": "Niebieska poduszka",
+    "bone": "Kość",
+    "bone_meal": "Mączka kostna",
+    "book": "Książka",
+    "bow": "Łuk",
+    "bowl": "Miska",
+    "bread": "Chleb",
+    "breeze_rod": "Wichrowa różdżka",
+    "brick": "Cegła",
+    "brown_cushion": "Brązowa poduszka",
+    "brush": "Pędzel",
+    "bucket": "Wiadro",
+    "bundle": "Sakwa",
+    "buried_ancient_city_map": "Mapa do zakopanego pradawnego miasta",
+    "buried_mineshaft_map": "Mapa do opuszczonej kopalni",
+    "buried_treasure_map": "Mapa do ukrytego skarbu",
+    "buried_trial_chambers_map": "Mapa do zakopanej komnaty prób",
+    "carrot": "Marchewka",
+    "carrot_on_a_stick": "Marchewka na patyku",
+    "charcoal": "Węgiel drzewny",
+    "chest_minecart": "Wagonik ze skrzynią",
+    "chicken": "Surowy kurczak",
+    "chorus_fruit": "Owoc refrenusu",
+    "clay_ball": "Kulka gliny",
+    "clock": "Zegar",
+    "coal": "Węgiel",
+    "armor_trim_smithing_template": "Szablon kowalski",
+    "cocoa_beans": "Ziarna kakaowe",
+    "cod": "Surowy dorsz",
+    "command_block_minecart": "Wagonik z blokiem poleceń",
+    "compass": "Kompas",
+    "cooked_beef": "Pieczona wołowina",
+    "cooked_chicken": "Pieczony kurczak",
+    "cooked_cod": "Pieczony dorsz",
+    "cooked_mutton": "Pieczona baranina",
+    "cooked_porkchop": "Pieczona wieprzowina",
+    "cooked_rabbit": "Pieczony królik",
+    "cooked_salmon": "Pieczony łosoś",
+    "cookie": "Ciastko",
+    "copper_ingot": "Sztabka miedzi",
+    "copper_nugget": "Bryłka miedzi",
+    "banner_pattern": "Wzór sztandaru",
+    "crossbow": "Kusza",
+    "cyan_cushion": "Błękitna poduszka",
+    "dye": "Barwnik",
+    "debug_stick": "Patyk debugujący",
+    "desert_pyramid_map": "Mapa do piramidy na pustyni",
+    "desert_village_map": "Mapa do pustynnej wioski",
+    "diamond": "Diament",
+    "axe": "Siekiera",
+    "boots": "Buty",
+    "chestplate": "Napierśnik",
+    "helmet": "Hełm",
+    "hoe": "Motyka",
+    "horse_armor": "Zbroja końska",
+    "leggings": "Nogawice",
+    "pickaxe": "Kilof",
+    "shovel": "Łopata",
+    "sword": "Miecz",
+    "disc_fragment": "Fragment płyty",
+    "dragon_breath": "Oddech smoka",
+    "dried_kelp": "Suszony wodorost",
+    "echo_shard": "Odłamek echa",
+    "egg": "Jajko",
+    "elytra": "Elytry",
+    "emerald": "Szmaragd",
+    "enchanted_book": "Zaklęta książka",
+    "enchanted_golden_apple": "Zaklęte złote jabłko",
+    "end_crystal": "Kryształ Endu",
+    "ender_eye": "Oko Endera",
+    "ender_pearl": "Enderperła",
+    "experience_bottle": "Zaklęta butelka",
+    "feather": "Pióro",
+    "fermented_spider_eye": "Sfermentowane oko pająka",
+    "fire_charge": "Ognista kula",
+    "firework_rocket": "Fajerwerk",
+    "firework_rocket.flight_duration": "Czas lotu: %s",
+    "firework_star": "Gwiazdka pirotechniczna",
+    "fishing_rod": "Wędka",
+    "flint": "Krzemień",
+    "flint_and_steel": "Krzesiwo",
+    "frostbite_spawn_egg": "Jajo przyzywające zmarzlaka",
+    "furnace_minecart": "Napędzany wagonik",
+    "ghast_tear": "Łza ghasta",
+    "glass_bottle": "Szklana butelka",
+    "glistering_melon_slice": "Kawałek lśniącego arbuza",
+    "glow_berries": "Świecące jagody",
+    "glow_ink_sac": "Torbiel ze świecącym atramentem",
+    "glowstone_dust": "Jasnopył",
+    "goat_horn": "Kozi róg",
+    "gold_ingot": "Sztabka złota",
+    "gold_nugget": "Bryłka złota",
+    "golden_apple": "Złote jabłko",
+    "golden_carrot": "Złota marchewka",
+    "gray_cushion": "Szara poduszka",
+    "green_cushion": "Zielona poduszka",
+    "gunpowder": "Proch",
+    "harness": "Uprząż",
+    "heart_of_the_sea": "Serce oceanu",
+    "honey_bottle": "Butelka miodu",
+    "honeycomb": "Plaster miodu",
+    "hopper_minecart": "Wagonik z lejem",
+    "ice_ball": "Kula lodu",
+    "ink_sac": "Torbiel z atramentem",
+    "iron_ingot": "Sztabka żelaza",
+    "iron_nugget": "Bryłka żelaza",
+    "item_frame": "Ramka na przedmiot",
+    "jungle_explorer_map": "Mapa eksploracyjna do dżungli",
+    "jungle_pyramid_map": "Mapa do piramidy w dżungli",
+    "knowledge_book": "Księga wiedzy",
+    "lapis_lazuli": "Lazuryt",
+    "lava_bucket": "Wiadro lawy",
+    "lead": "Lina",
+    "leather": "Skóra",
+    "light_blue_cushion": "Jasnoniebieska poduszka",
+    "light_gray_cushion": "Jasnoszara poduszka",
+    "lime_cushion": "Jasnozielona poduszka",
+    "lingering_potion": "Trwała mikstura",
+    "lingering_potion.effect.freezing": "Trwała mikstura zamrożenia",
+    "mace": "Buzdygan",
+    "magenta_cushion": "Purpurowa poduszka",
+    "magma_cream": "Magmowy krem",
+    "map": "Pusta mapa",
+    "melon_seeds": "Nasiona arbuza",
+    "melon_slice": "Kawałek arbuza",
+    "milk_bucket": "Wiadro mleka",
+    "minecart": "Wagonik",
+    "mineshaft_map": "Mapa do opuszczonej kopalni",
+    "mushroom_stew": "Zupa grzybowa",
+    "music_disc": "Płyta muzyczna",
+    "music_disc_bounce": "Płyta muzyczna",
+    "music_disc_flurry": "Płyta muzyczna",
+    "mutton": "Surowa baranina",
+    "name_tag": "Plakietka",
+    "nautilus_shell": "Muszla łodzika",
+    "nether_brick": "Netherowa cegła",
+    "nether_star": "Netherowa gwiazda",
+    "nether_wart": "Netherowa brodawka",
+    "netherite_ingot": "Sztabka netherytu",
+    "nautilus_armor": "Zbroja łodzika",
+    "netherite_scrap": "Odłamek netherytu",
+    "netherite_upgrade_smithing_template": "Szablon kowalski",
+    "ocean_explorer_map": "Mapa eksploracyjna do oceanu",
+    "ocean_monument_map": "Mapa do podwodnej świątyni",
+    "ominous_bottle": "Złowieszcza butelka",
+    "orange_cushion": "Pomarańczowa poduszka",
+    "painting": "Obraz",
+    "paper": "Papier",
+    "phantom_membrane": "Błona fantoma",
+    "pink_cushion": "Różowa poduszka",
+    "pitcher_plant": "Dzbanecznik",
+    "pitcher_pod": "Strąk dzbanecznika",
+    "plains_village_map": "Mapa do równinnej wioski",
+    "poisonous_potato": "Trujący ziemniak",
+    "poplar_boat": "Topolowa łódka",
+    "poplar_chest_boat": "Topolowa łódka ze skrzynią",
+    "popped_chorus_fruit": "Prażony owoc refrenusu",
+    "porkchop": "Surowa wieprzowina",
+    "potato": "Ziemniak",
+    "potion": "Mikstura",
+    "potion.effect.freezing": "Mikstura zamrożenia",
+    "powder_snow_bucket": "Wiadro sypkiego śniegu",
+    "prismarine_crystals": "Kryształy pryzmarynu",
+    "prismarine_shard": "Odłamek pryzmarynu",
+    "pufferfish": "Rozdymka",
+    "pumpkin_pie": "Placek dyniowy",
+    "pumpkin_seeds": "Nasiona dyni",
+    "purple_cushion": "Fioletowa poduszka",
+    "quartz": "Netherowy kwarc",
+    "rabbit": "Surowy królik",
+    "rabbit_foot": "Królicza łapka",
+    "rabbit_hide": "Królicza skóra",
+    "rabbit_stew": "Potrawka z królika",
+    "raw_copper": "Ruda miedzi",
+    "raw_gold": "Surowe złoto",
+    "raw_iron": "Ruda żelaza",
+    "recovery_compass": "Kompas powrotny",
+    "red_cushion": "Czerwona poduszka",
+    "redstone": "Sproszkowany redstone",
+    "resin_brick": "Żywicowa cegła",
+    "rotten_flesh": "Zgniłe mięso",
+    "saddle": "Siodło",
+    "salmon": "Surowy łosoś",
+    "savanna_village_map": "Mapa do sawannowej wioski",
+    "shears": "Nożyce",
+    "shield": "Tarcza",
+    "shulker_shell": "Skorupa shulkera",
+    "slime_ball": "Kula szlamu",
+    "snowball": "Śnieżka",
+    "snowy_village_map": "Mapa do śnieżnej wioski",
+    "spectral_arrow": "Widmowa strzała",
+    "spider_eye": "Oko pająka",
+    "splash_potion": "Mikstura miotana",
+    "splash_potion.effect.freezing": "Miotana mikstura zamrożenia",
+    "spyglass": "Luneta",
+    "stick": "Patyk",
+    "straw_bed": "Słomiane łóżko",
+    "string": "Nić",
+    "sugar": "Cukier",
+    "bucket_of_sulfur_cube": "Wiadro z kostką siarki",
+    "sulfur_cube_spawn_egg": "Jajo przyzywające kostkę siarki",
+    "suspicious_stew": "Podejrzana potrawka",
+    "explorer_map": "Mapa eksploracyjna",
+    "swamp_hut_map": "Mapa do chatki na bagnach",
+    "sweet_berries": "Słodkie jagody",
+    "taiga_village_map": "Mapa do tajgowej wioski",
+    "tipped_arrow": "Strzała z miksturą",
+    "tipped_arrow.effect.freezing": "Strzała zamrożenia",
+    "tnt_minecart": "Wagonik z TNT",
+    "torchflower_seeds": "Nasiona ognistego kwiatu",
+    "totem_of_undying": "Totem nieśmiertelności",
+    "trial_explorer_map": "Mapa eksploracyjna do komnaty prób",
+    "trial_key": "Klucz próby",
+    "trident": "Trójząb",
+    "tropical_fish": "Ryba tropikalna",
+    "turtle_scute": "Tarczka żółwia",
+    "warm_ocean_ruins_map": "Mapa do podwodnych ruin",
+    "warped_fungus_on_a_stick": "Spaczony grzyb na patyku",
+    "water_bucket": "Wiadro wody",
+    "wheat": "Pszenica",
+    "wheat_seeds": "Nasiona pszenicy",
+    "white_cushion": "Biała poduszka",
+    "wind_charge": "Wietrzna kula",
+    "wolf_armor": "Wilcza zbroja",
+    "spear": "Włócznia",
+    "woodland_explorer_map": "Mapa eksploracyjna do leśnego dworu",
+    "woodland_mansion_map": "Mapa do leśnego dworu",
+    "writable_book": "Książka z piórem",
+    "written_book": "Zapisana książka",
+    "yellow_cushion": "Żółta poduszka",
+    "kelp": "Wodorost"
+  },
+  "mobs": {
+    "allay": "Otuszek",
+    "armadillo": "Pancernik",
+    "axolotl": "Aksolotl",
+    "bat": "Nietoperz",
+    "bee": "Pszczoła",
+    "blaze": "Płomyk",
+    "bogged": "Bagniak",
+    "breeze": "Wichrzyk",
+    "camel": "Wielbłąd",
+    "camel_husk": "Wielbłąd-posuch",
+    "cat": "Kot",
+    "cave_spider": "Pająk jaskiniowy",
+    "chicken": "Kura",
+    "cod": "Dorsz",
+    "copper_golem": "Miedziany golem",
+    "cow": "Krowa",
+    "creaking": "Trzeszcz",
+    "creeper": "Creeper",
+    "cushion": "Poduszka",
+    "dolphin": "Delfin",
+    "donkey": "Osioł",
+    "drowned": "Utopiec",
+    "elder_guardian": "Prastrażnik",
+    "ender_dragon": "Smok Endu",
+    "enderman": "Enderman",
+    "endermite": "Endermit",
+    "evoker": "Przywoływacz",
+    "fox": "Lis",
+    "frog": "Żaba",
+    "frostbite": "Zmarzlak",
+    "ghast": "Ghast",
+    "giant": "Olbrzym",
+    "glow_squid": "Świecąca kałamarnica",
+    "goat": "Koza",
+    "guardian": "Strażnik",
+    "happy_ghast": "Wesoły ghast",
+    "hoglin": "Hoglin",
+    "horse": "Koń",
+    "husk": "Posuch",
+    "ice_ball": "Kula lodu",
+    "illusioner": "Iluzjoner",
+    "iron_golem": "Żelazny golem",
+    "llama": "Lama",
+    "magma_cube": "Kostka magmy",
+    "mooshroom": "Mooshroom",
+    "mule": "Muł",
+    "nautilus": "Łodzik",
+    "ocelot": "Ocelot",
+    "panda": "Panda",
+    "parched": "Oschlak",
+    "parrot": "Papuga",
+    "phantom": "Fantom",
+    "pig": "Świnia",
+    "piglin": "Piglin",
+    "piglin_brute": "Piglin okrutnik",
+    "pillager": "Rozbójnik",
+    "polar_bear": "Niedźwiedź polarny",
+    "poplar_boat": "Topolowa łódka",
+    "poplar_chest_boat": "Topolowa łódka ze skrzynią",
+    "pufferfish": "Rozdymka",
+    "rabbit": "Królik",
+    "ravager": "Dewastator",
+    "salmon": "Łosoś",
+    "sheep": "Owca",
+    "shulker": "Shulker",
+    "silverfish": "Rybik cukrowy",
+    "skeleton": "Szkielet",
+    "skeleton_horse": "Koń-szkielet",
+    "slime": "Szlam",
+    "sniffer": "Niuchacz",
+    "snow_golem": "Śnieżny golem",
+    "spider": "Pająk",
+    "squid": "Kałamarnica",
+    "stray": "Tułacz",
+    "strider": "Magmołaz",
+    "sulfur_cube": "Kostka siarki",
+    "sulfur_cube.content": "Zawiera: %s",
+    "tadpole": "Kijanka",
+    "tropical_fish": "Ryba tropikalna",
+    "turtle": "Żółw",
+    "vex": "Dręczyciel",
+    "villager": "Osadnik",
+    "vindicator": "Obrońca",
+    "wandering_trader": "Wędrowny handlarz",
+    "warden": "Nadzorca",
+    "witch": "Wiedźma",
+    "wither": "Wither",
+    "wither_skeleton": "Witherowy szkielet",
+    "wolf": "Wilk",
+    "zoglin": "Zoglin",
+    "zombie": "Zombie",
+    "zombie_horse": "Koń-zombie",
+    "zombie_nautilus": "Łodzik-zombie",
+    "zombie_villager": "Osadnik-zombie",
+    "zombified_piglin": "Zzombifikowany piglin"
+  }
 }
