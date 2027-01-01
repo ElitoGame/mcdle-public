@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Відро із сіркокубом",
 		"cushion": "Чорна подушка TODO",
 		"explorer_map": "Мапа дослідника болота TODO",
-		"straw_bed": "Солом'яне ліжко",
 		"ice_ball": "Льодяна куля"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Засушень",
 		"zombie_nautilus": "Зомбонавтилус",
 		"sulfur_cube": "Сіркокуб",
-		"frostbite": "Заморозень",
-		"ice_ball": "Льодяна куля"
+		"frostbite": "Заморозень"
 	}
 }

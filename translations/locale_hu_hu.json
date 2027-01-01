@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Kénkocka vödörben",
 		"cushion": "Fekete párna TODO",
 		"explorer_map": "Mocsári kunyhó térképe TODO",
-		"straw_bed": "Szalmaágy",
 		"ice_ball": "Jéggolyó"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Perzselt",
 		"zombie_nautilus": "Zautilusz",
 		"sulfur_cube": "Kénkocka",
-		"frostbite": "Dermedt",
-		"ice_ball": "Jéggolyó"
+		"frostbite": "Dermedt"
 	}
 }

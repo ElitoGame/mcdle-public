@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Cube de soufre dans un seau",
 		"cushion": "Coussin",
 		"explorer_map": "Carte d'exploration",
-		"straw_bed": "Lit de paille",
 		"ice_ball": "Boule de glace"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Desséché",
 		"zombie_nautilus": "Nautile-zombie",
 		"sulfur_cube": "Cube de soufre",
-		"frostbite": "Givré",
-		"ice_ball": "Boule de glace"
+		"frostbite": "Givré"
 	}
 }

@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Balde com Cubo de Enxofre",
 		"cushion": "Almofada Preta TODO",
 		"explorer_map": "Mapa de Exploração do Pântano TODO",
-		"straw_bed": "Cama de Palha",
 		"ice_ball": "Bola de Gelo"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Ressecado",
 		"zombie_nautilus": "Náutilo-Zumbi",
 		"sulfur_cube": "Cubo de Enxofre",
-		"frostbite": "Gélido",
-		"ice_ball": "Bola de Gelo"
+		"frostbite": "Gélido"
 	}
 }

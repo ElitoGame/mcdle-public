@@ -407,7 +407,9 @@
 					"inventory_categories": "Categoría en creativo",
 					"renewable": "Reno-<wbr>vable",
 					"recipe": "Fabricable en",
-					"loot": "Botín"
+					"loot": "Botín",
+					"source": "Source count",
+					"usage": "Usage count"
 				},
 				"data": {
 					"rarity": {
@@ -1569,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Cubo con cubo de azufre",
 		"cushion": "Cojín",
 		"explorer_map": "Mapa de explotación",
-		"straw_bed": "Cama de paja",
 		"ice_ball": "Bola de hielo"
 	},
 	"mobs": {
@@ -1662,7 +1663,6 @@
 		"parched": "Momificado",
 		"zombie_nautilus": "Nautilo zombi",
 		"sulfur_cube": "Cubo de azufre",
-		"frostbite": "Escarchado",
-		"ice_ball": "Bola de hielo"
+		"frostbite": "Escarchado"
 	}
 }

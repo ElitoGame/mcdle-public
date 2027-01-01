@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Bucket of Sulfur Cube",
 		"cushion": "Cushion",
 		"explorer_map": "Explorer Map",
-		"straw_bed": "Straw Bed",
 		"ice_ball": "Ice Ball"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Parched",
 		"zombie_nautilus": "Zombie Nautilus",
 		"sulfur_cube": "Sulfur Cube",
-		"frostbite": "Frostbite",
-		"ice_ball": "Ice Ball"
+		"frostbite": "Frostbite"
 	}
 }

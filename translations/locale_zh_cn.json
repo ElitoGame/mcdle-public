@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "硫方怪桶",
 		"cushion": "黑色坐垫 TODO",
 		"explorer_map": "沼泽探险家地图 TODO",
-		"straw_bed": "麦秆床",
 		"ice_ball": "冰球"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "焦骸",
 		"zombie_nautilus": "僵尸鹦鹉螺",
 		"sulfur_cube": "硫方怪",
-		"frostbite": "冻尸",
-		"ice_ball": "冰球"
+		"frostbite": "冻尸"
 	}
 }

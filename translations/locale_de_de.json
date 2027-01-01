@@ -441,7 +441,7 @@
 						"container": "Container",
 						"mob": "Mob",
 						"fishing": "Fischen",
-						"trading": "Angebote",
+						"trading": "Handeln",
 						"none": "Keins"
 					}
 				}
@@ -572,7 +572,7 @@
 					"spawn": {
 						"structure": "Struktur",
 						"spawner": "Spawner",
-						"breeding": "Brüten",
+						"breeding": "Züchten",
 						"biome": "Biom",
 						"light_level": "Licht level",
 						"block": "Block",
@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Schwefelwürfeleimer",
 		"cushion": "Kissen",
 		"explorer_map": "Entdeckerkarte",
-		"straw_bed": "Strohbett",
 		"ice_ball": "Eiskugel"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Vertrockneter",
 		"zombie_nautilus": "Zombienautilus",
 		"sulfur_cube": "Schwefelwürfel",
-		"frostbite": "Erfrorener",
-		"ice_ball": "Eisklumpen"
+		"frostbite": "Erfrorener"
 	}
 }

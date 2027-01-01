@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Galleda amb cub de sofre",
 		"cushion": "Coixí",
 		"explorer_map": "Mapa d'exploració",
-		"straw_bed": "Llit de palla",
 		"ice_ball": "Bola de gel"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Assedegat",
 		"zombie_nautilus": "Zombie Nautilus",
 		"sulfur_cube": "Cub de Sofre",
-		"frostbite": "Zombi gebre",
-		"ice_ball": "Bola de gel"
+		"frostbite": "Zombi gebre"
 	}
 }

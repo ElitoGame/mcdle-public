@@ -1571,7 +1571,6 @@
 		"bucket_of_sulfur_cube": "Серный куб в ведре",
 		"cushion": "Чёрная подушка TODO",
 		"explorer_map": "Карта исследователя болот TODO",
-		"straw_bed": "Соломенная кровать",
 		"ice_ball": "Ледышка"
 	},
 	"mobs": {
@@ -1664,7 +1663,6 @@
 		"parched": "Пустынник",
 		"zombie_nautilus": "Наутилус-зомби",
 		"sulfur_cube": "Серный куб",
-		"frostbite": "Мерзляк",
-		"ice_ball": "Ледышка"
+		"frostbite": "Мерзляк"
 	}
 }
